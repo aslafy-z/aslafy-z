@@ -34,7 +34,7 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 
 and more...
 
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) - Self-hosted media manager for movies, TV, music and books. One Go binary replaces Radarr, Sonarr, Lidarr, Readarr and Seerr: web UI, REST API, requests, SSO, a built-in BitTorrent client, and WebAssembly extensions for the Streamline Player, Subsonic and OPDS. (6 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) - Self-hosted media manager for movies, TV, music and books. One Go binary replaces Radarr, Sonarr, Lidarr, Readarr and Seerr: web UI, REST API, requests, SSO, a built-in BitTorrent client, and WebAssembly extensions for the Streamline Player, Subsonic and OPDS. (15 hours ago)
 - [cloudnativelabs/kube-router](https://github.com/cloudnativelabs/kube-router) - Kube-router, a turnkey solution for Kubernetes networking. (1 day ago)
 - [Jackett/Jackett](https://github.com/Jackett/Jackett) - API Support for your favorite torrent trackers (5 days ago)
 - [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - OWASP CRS plugins as a minimal, signed OCI image for Coraza/Envoy WAFs. (5 days ago)
@@ -47,13 +47,13 @@ and more...
 
 ## 🔭 Latest releases I've contributed to
 
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) ([chart-v3.1.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.1.0), 25 minutes ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) ([chart-v3.1.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.1.0), 9 hours ago)
 - [Jackett/Jackett](https://github.com/Jackett/Jackett) ([v0.25.39](https://github.com/Jackett/Jackett/releases/tag/v0.25.39), 4 days ago)
-- [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) ([2026.11.3](https://github.com/aslafy-z/coreruleset-plugins-image/releases/tag/2026.11.3), 4 days ago)
+- [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) ([2026.11.3](https://github.com/aslafy-z/coreruleset-plugins-image/releases/tag/2026.11.3), 5 days ago)
 - [namecheap/terraform-provider-jenkins](https://github.com/namecheap/terraform-provider-jenkins) ([v1.5.0](https://github.com/namecheap/terraform-provider-jenkins/releases/tag/v1.5.0), 1 week ago)
 - [aslafy-z/plein](https://github.com/aslafy-z/plein) ([release-2026-11-18](https://github.com/aslafy-z/plein/releases/tag/release-2026-11-18), 1 week ago)
 - [anacrolix/torrent](https://github.com/anacrolix/torrent) ([v1.62.0](https://github.com/anacrolix/torrent/releases/tag/v1.62.0), 1 week ago)
-- [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) ([v4.9.0](https://github.com/recloudstream/cloudstream/releases/tag/v4.9.0), 2 weeks ago)
+- [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) ([v4.9.0](https://github.com/recloudstream/cloudstream/releases/tag/v4.9.0), 3 weeks ago)
 - [stakater/application](https://github.com/stakater/application) ([v9.3.2](https://github.com/stakater/application/releases/tag/v9.3.2), 2 months ago)
 - [aslafy-z/hauth](https://github.com/aslafy-z/hauth) ([v0.1.15](https://github.com/aslafy-z/hauth/releases/tag/v0.1.15), 3 months ago)
 - [martabal/qbittorrent-exporter](https://github.com/martabal/qbittorrent-exporter) ([v2.0.2](https://github.com/martabal/qbittorrent-exporter/releases/tag/v2.0.2), 3 months ago)
@@ -62,19 +62,20 @@ and more...
 
 - [perf(player): show the video layer only while something plays](https://github.com/Streamline-HQ/streamline-player/pull/9) on [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) (3 days ago)
 - [feat(account): let an account turn title logos off](https://github.com/DataHearth/streamline/pull/364) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (3 days ago)
-- [perf(home): a still backdrop and a stepped progress bar where the webview draws on the CPU](https://github.com/Streamline-HQ/streamline-player/pull/8) on [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) (3 days ago)
-- [refactor(imagecache): rename the posters package and hand posters out](https://github.com/DataHearth/streamline/pull/362) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (3 days ago)
-- [fix(posters): count fetch failures and unknown kinds as such](https://github.com/DataHearth/streamline/pull/361) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (3 days ago)
-- [fix(web): move a series&apos; status and network under its title](https://github.com/DataHearth/streamline/pull/360) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (3 days ago)
-- [refactor(web): name the movie poster URL helper after movies](https://github.com/DataHearth/streamline/pull/359) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (3 days ago)
-- [fix(web): keep detail page actions on one line, in one order](https://github.com/DataHearth/streamline/pull/358) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (3 days ago)
-- [build(codegen): regenerate gen.go and check generated code in CI](https://github.com/DataHearth/streamline/pull/357) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (3 days ago)
+- [perf(home): a still backdrop and a stepped progress bar where the webview draws on the CPU](https://github.com/Streamline-HQ/streamline-player/pull/8) on [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) (4 days ago)
+- [refactor(imagecache): rename the posters package and hand posters out](https://github.com/DataHearth/streamline/pull/362) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (4 days ago)
+- [fix(posters): count fetch failures and unknown kinds as such](https://github.com/DataHearth/streamline/pull/361) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (4 days ago)
+- [fix(web): move a series&apos; status and network under its title](https://github.com/DataHearth/streamline/pull/360) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (4 days ago)
+- [refactor(web): name the movie poster URL helper after movies](https://github.com/DataHearth/streamline/pull/359) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (4 days ago)
+- [fix(web): keep detail page actions on one line, in one order](https://github.com/DataHearth/streamline/pull/358) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (4 days ago)
+- [build(codegen): regenerate gen.go and check generated code in CI](https://github.com/DataHearth/streamline/pull/357) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (4 days ago)
 - [docs(guides): bring guides and subsystem docs in line with the code](https://github.com/DataHearth/streamline/pull/350) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (4 days ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
 ## ⭐ Recent Stars
 
+- [openstyles/stylus](https://github.com/openstyles/stylus) - Stylus - Userstyles Manager (4 hours ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - A small, fast DNS resolver and ad blocker that explains every answer. Per-device rules, encrypted DNS, and clustering across a Raspberry Pi and Kubernetes. (5 days ago)
 - [labstack/pitot](https://github.com/labstack/pitot) - Single-binary observability platform. Ingest OTLP, store as Parquet, query with DuckDB. (1 week ago)
 - [lukashankeln/glint](https://github.com/lukashankeln/glint) - lint ArgoCD Applications, FluxCD HelmReleases and plain Resources using custom CEL Policies (3 weeks ago)
@@ -84,7 +85,6 @@ and more...
 - [rayfish/rayfish](https://github.com/rayfish/rayfish) - Peer-to-peer mesh VPN over iroh. Connect computers, phones, and servers without an account or control server. (1 month ago)
 - [GrowlyX/tailmux](https://github.com/GrowlyX/tailmux) - Stay on multiple Tailscale tailnets at once! (1 month ago)
 - [PimpinPumpkin/Vela](https://github.com/PimpinPumpkin/Vela) - Maps and turn-by-turn navigation for Android without Google Play Services: the best of open map data, with Google lookups by choice. Runs on degoogled phones and can avoid Flock cameras (1 month ago)
-- [bookorbit/bookorbit](https://github.com/bookorbit/bookorbit) - BookOrbit: Your Reading Space (1 month ago)
 
 [View all stars →](https://github.com/aslafy-z?tab=stars)
 
