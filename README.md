@@ -34,20 +34,20 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 
 and more...
 
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) - Self-hosted media manager for movies, TV, music and books. One Go binary replaces Radarr, Sonarr, Lidarr, Readarr and Seerr: web UI, REST API, requests, SSO, a built-in BitTorrent client, and WebAssembly extensions for the Streamline Player, Subsonic and OPDS. (15 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) - Self-hosted media manager for movies, TV, music and books. One Go binary replaces Radarr, Sonarr, Lidarr, Readarr and Seerr: web UI, REST API, requests, SSO, a built-in BitTorrent client, and WebAssembly extensions for the Streamline Player, Subsonic and OPDS. (20 hours ago)
 - [cloudnativelabs/kube-router](https://github.com/cloudnativelabs/kube-router) - Kube-router, a turnkey solution for Kubernetes networking. (1 day ago)
 - [Jackett/Jackett](https://github.com/Jackett/Jackett) - API Support for your favorite torrent trackers (5 days ago)
 - [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - OWASP CRS plugins as a minimal, signed OCI image for Coraza/Envoy WAFs. (5 days ago)
 - [aslafy-z/plein](https://github.com/aslafy-z/plein) - A full tank at the right price — PWA that finds the cheapest fuel stations around you and along your routes (France · Spain · Andorra · Portugal) (1 week ago)
 - [aslafy-z/cloudstream-plugins](https://github.com/aslafy-z/cloudstream-plugins) - CloudStream plugins for French replay TV. (3 weeks ago)
-- [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) - Android app for streaming and downloading media. (1 month ago)
 - [recloudstream/cs-repos](https://github.com/recloudstream/cs-repos) - Cloudstream plugin repositories (1 month ago)
+- [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) - Android app for streaming and downloading media. (1 month ago)
 - [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - Packer plugin for Scaleway Builder (1 month ago)
 - [aslafy-z/aur-packages](https://github.com/aslafy-z/aur-packages) - AUR packages collection (1 month ago)
 
 ## 🔭 Latest releases I've contributed to
 
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) ([chart-v3.1.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.1.0), 9 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) ([chart-v3.1.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.1.0), 14 hours ago)
 - [Jackett/Jackett](https://github.com/Jackett/Jackett) ([v0.25.39](https://github.com/Jackett/Jackett/releases/tag/v0.25.39), 4 days ago)
 - [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) ([2026.11.3](https://github.com/aslafy-z/coreruleset-plugins-image/releases/tag/2026.11.3), 5 days ago)
 - [namecheap/terraform-provider-jenkins](https://github.com/namecheap/terraform-provider-jenkins) ([v1.5.0](https://github.com/namecheap/terraform-provider-jenkins/releases/tag/v1.5.0), 1 week ago)
@@ -60,8 +60,8 @@ and more...
 
 ## 🔨 Recent Pull Requests
 
-- [perf(player): show the video layer only while something plays](https://github.com/Streamline-HQ/streamline-player/pull/9) on [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) (3 days ago)
-- [feat(account): let an account turn title logos off](https://github.com/DataHearth/streamline/pull/364) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (3 days ago)
+- [perf(player): show the video layer only while something plays](https://github.com/Streamline-HQ/streamline-player/pull/9) on [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) (4 days ago)
+- [feat(account): let an account turn title logos off](https://github.com/DataHearth/streamline/pull/364) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (4 days ago)
 - [perf(home): a still backdrop and a stepped progress bar where the webview draws on the CPU](https://github.com/Streamline-HQ/streamline-player/pull/8) on [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) (4 days ago)
 - [refactor(imagecache): rename the posters package and hand posters out](https://github.com/DataHearth/streamline/pull/362) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (4 days ago)
 - [fix(posters): count fetch failures and unknown kinds as such](https://github.com/DataHearth/streamline/pull/361) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (4 days ago)
@@ -75,7 +75,7 @@ and more...
 
 ## ⭐ Recent Stars
 
-- [openstyles/stylus](https://github.com/openstyles/stylus) - Stylus - Userstyles Manager (4 hours ago)
+- [openstyles/stylus](https://github.com/openstyles/stylus) - Stylus - Userstyles Manager (9 hours ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - A small, fast DNS resolver and ad blocker that explains every answer. Per-device rules, encrypted DNS, and clustering across a Raspberry Pi and Kubernetes. (5 days ago)
 - [labstack/pitot](https://github.com/labstack/pitot) - Single-binary observability platform. Ingest OTLP, store as Parquet, query with DuckDB. (1 week ago)
 - [lukashankeln/glint](https://github.com/lukashankeln/glint) - lint ArgoCD Applications, FluxCD HelmReleases and plain Resources using custom CEL Policies (3 weeks ago)
