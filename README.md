@@ -34,24 +34,24 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 
 and more...
 
-- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - A small, fast DNS resolver and ad blocker that explains every answer. Per-device rules, encrypted DNS, and clustering across a Raspberry Pi and Kubernetes. (2 days ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) - Self-hosted media manager for movies, TV, music and books. One Go binary replaces Radarr, Sonarr, Lidarr, Readarr and Seerr: web UI, REST API, requests, SSO, a built-in BitTorrent client, and WebAssembly extensions for the Streamline Player, Subsonic and OPDS. (3 days ago)
-- [cloudnativelabs/kube-router](https://github.com/cloudnativelabs/kube-router) - Kube-router, a turnkey solution for Kubernetes networking. (4 days ago)
+- [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - OWASP CRS plugins as a minimal, signed OCI image for Coraza/Envoy WAFs. (6 hours ago)
+- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - A small, fast DNS resolver and ad blocker that explains every answer. Per-device rules, encrypted DNS, and clustering across a Raspberry Pi and Kubernetes. (3 days ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) - Self-hosted media manager for movies, TV, music and books. One Go binary replaces Radarr, Sonarr, Lidarr, Readarr and Seerr: web UI, REST API, requests, SSO, a built-in BitTorrent client, and WebAssembly extensions for the Streamline Player, Subsonic and OPDS. (4 days ago)
+- [cloudnativelabs/kube-router](https://github.com/cloudnativelabs/kube-router) - Kube-router, a turnkey solution for Kubernetes networking. (5 days ago)
+- [kubernetes-sigs/kro](https://github.com/kubernetes-sigs/kro) - kro | Kube Resource Orchestrator (6 days ago)
 - [Jackett/Jackett](https://github.com/Jackett/Jackett) - API Support for your favorite torrent trackers (1 week ago)
-- [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - OWASP CRS plugins as a minimal, signed OCI image for Coraza/Envoy WAFs. (1 week ago)
 - [aslafy-z/plein](https://github.com/aslafy-z/plein) - A full tank at the right price — PWA that finds the cheapest fuel stations around you and along your routes (France · Spain · Andorra · Portugal) (2 weeks ago)
-- [aslafy-z/cloudstream-plugins](https://github.com/aslafy-z/cloudstream-plugins) - CloudStream plugins for French replay TV. (3 weeks ago)
-- [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) - Android app for streaming and downloading media. (1 month ago)
+- [aslafy-z/cloudstream-plugins](https://github.com/aslafy-z/cloudstream-plugins) - CloudStream plugins for French replay TV. (4 weeks ago)
 - [recloudstream/cs-repos](https://github.com/recloudstream/cs-repos) - Cloudstream plugin repositories (1 month ago)
-- [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - Packer plugin for Scaleway Builder (1 month ago)
+- [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) - Android app for streaming and downloading media. (1 month ago)
 
 ## 🔭 Latest releases I've contributed to
 
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) ([chart-v3.1.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.1.0), 2 days ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) ([chart-v3.1.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.1.0), 3 days ago)
 - [Jackett/Jackett](https://github.com/Jackett/Jackett) ([v0.25.39](https://github.com/Jackett/Jackett/releases/tag/v0.25.39), 1 week ago)
 - [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) ([2026.11.3](https://github.com/aslafy-z/coreruleset-plugins-image/releases/tag/2026.11.3), 1 week ago)
 - [namecheap/terraform-provider-jenkins](https://github.com/namecheap/terraform-provider-jenkins) ([v1.5.0](https://github.com/namecheap/terraform-provider-jenkins/releases/tag/v1.5.0), 1 week ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) ([release-2026-11-18](https://github.com/aslafy-z/plein/releases/tag/release-2026-11-18), 1 week ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) ([release-2026-11-18](https://github.com/aslafy-z/plein/releases/tag/release-2026-11-18), 2 weeks ago)
 - [anacrolix/torrent](https://github.com/anacrolix/torrent) ([v1.62.0](https://github.com/anacrolix/torrent/releases/tag/v1.62.0), 2 weeks ago)
 - [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) ([v4.9.0](https://github.com/recloudstream/cloudstream/releases/tag/v4.9.0), 3 weeks ago)
 - [stakater/application](https://github.com/stakater/application) ([v9.3.2](https://github.com/stakater/application/releases/tag/v9.3.2), 2 months ago)
@@ -60,31 +60,31 @@ and more...
 
 ## 🔨 Recent Pull Requests
 
-- [test(e2e): probe TCP ports for the API and metrics [OPS-007, CLU-008]](https://github.com/paimonsoror/telltaledns/pull/142) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (1 day ago)
-- [perf(player): show the video layer only while something plays](https://github.com/Streamline-HQ/streamline-player/pull/9) on [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) (6 days ago)
-- [feat(account): let an account turn title logos off](https://github.com/DataHearth/streamline/pull/364) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (6 days ago)
-- [perf(home): a still backdrop and a stepped progress bar where the webview draws on the CPU](https://github.com/Streamline-HQ/streamline-player/pull/8) on [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) (6 days ago)
-- [refactor(imagecache): rename the posters package and hand posters out](https://github.com/DataHearth/streamline/pull/362) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (6 days ago)
-- [fix(posters): count fetch failures and unknown kinds as such](https://github.com/DataHearth/streamline/pull/361) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (6 days ago)
-- [fix(web): move a series&apos; status and network under its title](https://github.com/DataHearth/streamline/pull/360) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (6 days ago)
-- [refactor(web): name the movie poster URL helper after movies](https://github.com/DataHearth/streamline/pull/359) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (6 days ago)
-- [fix(web): keep detail page actions on one line, in one order](https://github.com/DataHearth/streamline/pull/358) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (6 days ago)
-- [build(codegen): regenerate gen.go and check generated code in CI](https://github.com/DataHearth/streamline/pull/357) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (6 days ago)
+- [feat(helm): resolver pods as a DaemonSet in scaled mode](https://github.com/paimonsoror/telltaledns/pull/171) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (14 minutes ago)
+- [feat(helm): resolvers.site with value and valueFrom [CLU-009]](https://github.com/paimonsoror/telltaledns/pull/169) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (1 hour ago)
+- [fix(config): ignore an empty TELLTALE_CLUSTER_SITE [CLU-009]](https://github.com/paimonsoror/telltaledns/pull/168) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (2 hours ago)
+- [test(e2e): probe TCP ports for the API and metrics [OPS-007, CLU-008]](https://github.com/paimonsoror/telltaledns/pull/142) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (2 days ago)
+- [perf(player): show the video layer only while something plays](https://github.com/Streamline-HQ/streamline-player/pull/9) on [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) (1 week ago)
+- [feat(account): let an account turn title logos off](https://github.com/DataHearth/streamline/pull/364) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (1 week ago)
+- [perf(home): a still backdrop and a stepped progress bar where the webview draws on the CPU](https://github.com/Streamline-HQ/streamline-player/pull/8) on [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) (1 week ago)
+- [refactor(imagecache): rename the posters package and hand posters out](https://github.com/DataHearth/streamline/pull/362) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (1 week ago)
+- [fix(posters): count fetch failures and unknown kinds as such](https://github.com/DataHearth/streamline/pull/361) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (1 week ago)
+- [fix(web): move a series&apos; status and network under its title](https://github.com/DataHearth/streamline/pull/360) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (1 week ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
 ## ⭐ Recent Stars
 
-- [raine/draftmux](https://github.com/raine/draftmux) - Draft GitHub, Slack, rich-text and plain-text messages with an agent, next to a live preview (10 hours ago)
-- [s2-streamstore/s2](https://github.com/s2-streamstore/s2) - Durable Streams API (10 hours ago)
-- [openstyles/stylus](https://github.com/openstyles/stylus) - Stylus - Userstyles Manager (2 days ago)
+- [hickory-dns/hickory-dns](https://github.com/hickory-dns/hickory-dns) - A Rust based DNS client, server, and resolver (2 hours ago)
+- [raine/draftmux](https://github.com/raine/draftmux) - Draft GitHub, Slack, rich-text and plain-text messages with an agent, next to a live preview (1 day ago)
+- [s2-streamstore/s2](https://github.com/s2-streamstore/s2) - Durable Streams API (1 day ago)
+- [openstyles/stylus](https://github.com/openstyles/stylus) - Stylus - Userstyles Manager (3 days ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - A small, fast DNS resolver and ad blocker that explains every answer. Per-device rules, encrypted DNS, and clustering across a Raspberry Pi and Kubernetes. (1 week ago)
-- [labstack/pitot](https://github.com/labstack/pitot) - Single-binary observability platform. Ingest OTLP, store as Parquet, query with DuckDB. (1 week ago)
+- [labstack/pitot](https://github.com/labstack/pitot) - Single-binary observability platform. Ingest OTLP, store as Parquet, query with DuckDB. (2 weeks ago)
 - [lukashankeln/glint](https://github.com/lukashankeln/glint) - lint ArgoCD Applications, FluxCD HelmReleases and plain Resources using custom CEL Policies (4 weeks ago)
 - [stablyai/orca](https://github.com/stablyai/orca) - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. (1 month ago)
 - [Fluepke/emudrahahahahaha](https://github.com/Fluepke/emudrahahahahaha) - Private Keys (1 month ago)
 - [argoproj-labs/argocd-agent](https://github.com/argoproj-labs/argocd-agent) - Redefining the multi cluster story of Argo CD (1 month ago)
-- [rayfish/rayfish](https://github.com/rayfish/rayfish) - Peer-to-peer mesh VPN over iroh. Connect computers, phones, and servers without an account or control server. (1 month ago)
 
 [View all stars →](https://github.com/aslafy-z?tab=stars)
 
