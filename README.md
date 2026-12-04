@@ -47,40 +47,40 @@ and more...
 
 ## 🔭 Latest releases I've contributed to
 
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) ([chart-v3.1.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.1.0), 4 days ago)
+- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) ([v0.10.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.10.0), 6 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) ([chart-v3.1.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.1.0), 5 days ago)
 - [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) ([2026.11.3](https://github.com/aslafy-z/coreruleset-plugins-image/releases/tag/2026.11.3), 1 week ago)
-- [namecheap/terraform-provider-jenkins](https://github.com/namecheap/terraform-provider-jenkins) ([v1.5.0](https://github.com/namecheap/terraform-provider-jenkins/releases/tag/v1.5.0), 1 week ago)
+- [namecheap/terraform-provider-jenkins](https://github.com/namecheap/terraform-provider-jenkins) ([v1.5.0](https://github.com/namecheap/terraform-provider-jenkins/releases/tag/v1.5.0), 2 weeks ago)
 - [aslafy-z/plein](https://github.com/aslafy-z/plein) ([release-2026-11-18](https://github.com/aslafy-z/plein/releases/tag/release-2026-11-18), 2 weeks ago)
 - [anacrolix/torrent](https://github.com/anacrolix/torrent) ([v1.62.0](https://github.com/anacrolix/torrent/releases/tag/v1.62.0), 2 weeks ago)
 - [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) ([v4.9.0](https://github.com/recloudstream/cloudstream/releases/tag/v4.9.0), 3 weeks ago)
 - [stakater/application](https://github.com/stakater/application) ([v9.3.2](https://github.com/stakater/application/releases/tag/v9.3.2), 2 months ago)
 - [aslafy-z/hauth](https://github.com/aslafy-z/hauth) ([v0.1.15](https://github.com/aslafy-z/hauth/releases/tag/v0.1.15), 3 months ago)
 - [martabal/qbittorrent-exporter](https://github.com/martabal/qbittorrent-exporter) ([v2.0.2](https://github.com/martabal/qbittorrent-exporter/releases/tag/v2.0.2), 3 months ago)
-- [aslafy-z/k8s-dashboard-impersonation-proxy](https://github.com/aslafy-z/k8s-dashboard-impersonation-proxy) ([v0.5.0](https://github.com/aslafy-z/k8s-dashboard-impersonation-proxy/releases/tag/v0.5.0), 3 months ago)
 
 ## 🔨 Recent Pull Requests
 
-- [fix(ui): language pack build check and its test race [API-013]](https://github.com/paimonsoror/telltaledns/pull/173) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (18 hours ago)
-- [fix(cluster): an ephemeral member opens no cluster port [CLU-009]](https://github.com/paimonsoror/telltaledns/pull/172) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (19 hours ago)
-- [feat(helm): resolver pods as a DaemonSet in scaled mode [OPS-002]](https://github.com/paimonsoror/telltaledns/pull/171) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (19 hours ago)
-- [feat(helm): resolvers.site with value and valueFrom [CLU-009]](https://github.com/paimonsoror/telltaledns/pull/169) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (20 hours ago)
-- [fix(config): ignore an empty TELLTALE_CLUSTER_SITE [CLU-009]](https://github.com/paimonsoror/telltaledns/pull/168) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (21 hours ago)
-- [test(e2e): probe TCP ports for the API and metrics [OPS-007, CLU-008]](https://github.com/paimonsoror/telltaledns/pull/142) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (3 days ago)
+- [feat(streamline-player-git): add package](https://github.com/aslafy-z/aur-packages/pull/86) on [aslafy-z/aur-packages](https://github.com/aslafy-z/aur-packages) (42 minutes ago)
+- [fix(ui): language pack build check and its test race [API-013]](https://github.com/paimonsoror/telltaledns/pull/173) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (1 day ago)
+- [fix(cluster): an ephemeral member opens no cluster port [CLU-009]](https://github.com/paimonsoror/telltaledns/pull/172) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (1 day ago)
+- [feat(helm): resolver pods as a DaemonSet in scaled mode [OPS-002]](https://github.com/paimonsoror/telltaledns/pull/171) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (1 day ago)
+- [feat(helm): resolvers.site with value and valueFrom [CLU-009]](https://github.com/paimonsoror/telltaledns/pull/169) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (1 day ago)
+- [fix(config): ignore an empty TELLTALE_CLUSTER_SITE [CLU-009]](https://github.com/paimonsoror/telltaledns/pull/168) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (1 day ago)
+- [test(e2e): probe TCP ports for the API and metrics [OPS-007, CLU-008]](https://github.com/paimonsoror/telltaledns/pull/142) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (4 days ago)
 - [perf(player): show the video layer only while something plays](https://github.com/Streamline-HQ/streamline-player/pull/9) on [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) (1 week ago)
 - [feat(account): let an account turn title logos off](https://github.com/DataHearth/streamline/pull/364) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (1 week ago)
 - [perf(home): a still backdrop and a stepped progress bar where the webview draws on the CPU](https://github.com/Streamline-HQ/streamline-player/pull/8) on [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) (1 week ago)
-- [refactor(imagecache): rename the posters package and hand posters out](https://github.com/DataHearth/streamline/pull/362) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (1 week ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
 ## ⭐ Recent Stars
 
-- [A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme](https://github.com/A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme) - Dépôt de code du &quot;Dictionnaire amoureux du franco maximalisme technologique&quot; (18 hours ago)
-- [ferriskey/ferriskey](https://github.com/ferriskey/ferriskey) - FerrisKey is an open-source IAM solution designed for modern cloud-native environments, high-performance and written in Rust. (18 hours ago)
-- [hickory-dns/hickory-dns](https://github.com/hickory-dns/hickory-dns) - A Rust based DNS client, server, and resolver (21 hours ago)
+- [A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme](https://github.com/A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme) - Dépôt de code du &quot;Dictionnaire amoureux du franco maximalisme technologique&quot; (1 day ago)
+- [ferriskey/ferriskey](https://github.com/ferriskey/ferriskey) - FerrisKey is an open-source IAM solution designed for modern cloud-native environments, high-performance and written in Rust. (1 day ago)
+- [hickory-dns/hickory-dns](https://github.com/hickory-dns/hickory-dns) - A Rust based DNS client, server, and resolver (1 day ago)
 - [raine/draftmux](https://github.com/raine/draftmux) - Draft GitHub, Slack, rich-text and plain-text messages with an agent, next to a live preview (2 days ago)
 - [s2-streamstore/s2](https://github.com/s2-streamstore/s2) - Durable Streams API (2 days ago)
-- [openstyles/stylus](https://github.com/openstyles/stylus) - Stylus - Userstyles Manager (4 days ago)
+- [openstyles/stylus](https://github.com/openstyles/stylus) - Stylus - Userstyles Manager (5 days ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - A small, fast DNS resolver and ad blocker that explains every answer. Per-device rules, encrypted DNS, and clustering across a Raspberry Pi and Kubernetes. (1 week ago)
 - [labstack/pitot](https://github.com/labstack/pitot) - Single-binary observability platform. Ingest OTLP, store as Parquet, query with DuckDB. (2 weeks ago)
 - [lukashankeln/glint](https://github.com/lukashankeln/glint) - lint ArgoCD Applications, FluxCD HelmReleases and plain Resources using custom CEL Policies (1 month ago)
