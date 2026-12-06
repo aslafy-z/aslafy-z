@@ -34,7 +34,7 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 
 and more...
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - Android client for Kubernetes with first-class Talos support (15 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - Android client for Kubernetes with first-class Talos support (now)
 - [jellyfin/jellyfin-web](https://github.com/jellyfin/jellyfin-web) - The Free Software Media System - Official Web Client (2 days ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - A small, fast DNS resolver and ad blocker that explains every answer. Per-device rules, encrypted DNS, and clustering across a Raspberry Pi and Kubernetes. (2 days ago)
 - [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - OWASP CRS plugins as a minimal, signed OCI image for Coraza/Envoy WAFs. (2 days ago)
@@ -47,8 +47,8 @@ and more...
 
 ## 🔭 Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) ([edge](https://github.com/aslafy-z/lookout/releases/tag/edge), 4 hours ago)
-- [bndr/gojenkins](https://github.com/bndr/gojenkins) ([v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0), 11 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) ([edge](https://github.com/aslafy-z/lookout/releases/tag/edge), 10 hours ago)
+- [bndr/gojenkins](https://github.com/bndr/gojenkins) ([v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0), 16 hours ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) ([v0.10.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.10.0), 1 day ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) ([chart-v3.1.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.1.0), 6 days ago)
 - [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) ([2026.11.3](https://github.com/aslafy-z/coreruleset-plugins-image/releases/tag/2026.11.3), 1 week ago)
