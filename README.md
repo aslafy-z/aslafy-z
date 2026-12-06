@@ -34,7 +34,7 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 
 and more...
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - Android client for Kubernetes with first-class Talos support (6 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - Android client for Kubernetes with first-class Talos support (15 hours ago)
 - [jellyfin/jellyfin-web](https://github.com/jellyfin/jellyfin-web) - The Free Software Media System - Official Web Client (3 days ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - A small, fast DNS resolver and ad blocker that explains every answer. Per-device rules, encrypted DNS, and clustering across a Raspberry Pi and Kubernetes. (3 days ago)
 - [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - OWASP CRS plugins as a minimal, signed OCI image for Coraza/Envoy WAFs. (3 days ago)
@@ -47,7 +47,7 @@ and more...
 
 ## 🔭 Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) ([edge](https://github.com/aslafy-z/lookout/releases/tag/edge), 20 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) ([edge](https://github.com/aslafy-z/lookout/releases/tag/edge), 1 day ago)
 - [bndr/gojenkins](https://github.com/bndr/gojenkins) ([v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0), 1 day ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) ([v0.10.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.10.0), 2 days ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) ([chart-v3.1.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.1.0), 1 week ago)
@@ -55,32 +55,32 @@ and more...
 - [namecheap/terraform-provider-jenkins](https://github.com/namecheap/terraform-provider-jenkins) ([v1.5.0](https://github.com/namecheap/terraform-provider-jenkins/releases/tag/v1.5.0), 2 weeks ago)
 - [aslafy-z/plein](https://github.com/aslafy-z/plein) ([release-2026-11-18](https://github.com/aslafy-z/plein/releases/tag/release-2026-11-18), 2 weeks ago)
 - [anacrolix/torrent](https://github.com/anacrolix/torrent) ([v1.62.0](https://github.com/anacrolix/torrent/releases/tag/v1.62.0), 2 weeks ago)
-- [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) ([v4.9.0](https://github.com/recloudstream/cloudstream/releases/tag/v4.9.0), 3 weeks ago)
+- [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) ([v4.9.0](https://github.com/recloudstream/cloudstream/releases/tag/v4.9.0), 4 weeks ago)
 - [stakater/application](https://github.com/stakater/application) ([v9.3.2](https://github.com/stakater/application/releases/tag/v9.3.2), 2 months ago)
 
 ## 🔨 Recent Pull Requests
 
-- [fix(engine): size transcodes from the video&apos;s bit rate](https://github.com/Streamline-HQ/streamline-player/pull/19) on [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) (1 day ago)
-- [fix(engine): tag transcoded frames with the colors the encoder writes](https://github.com/Streamline-HQ/streamline-player/pull/18) on [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) (1 day ago)
-- [feat(streamline-player-git): add package](https://github.com/aslafy-z/aur-packages/pull/86) on [aslafy-z/aur-packages](https://github.com/aslafy-z/aur-packages) (1 day ago)
-- [fix(ui): language pack build check and its test race [API-013]](https://github.com/paimonsoror/telltaledns/pull/173) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (2 days ago)
+- [fix(engine): size transcodes from the video&apos;s bit rate](https://github.com/Streamline-HQ/streamline-player/pull/19) on [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) (2 days ago)
+- [fix(engine): tag transcoded frames with the colors the encoder writes](https://github.com/Streamline-HQ/streamline-player/pull/18) on [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) (2 days ago)
+- [feat(streamline-player-git): add package](https://github.com/aslafy-z/aur-packages/pull/86) on [aslafy-z/aur-packages](https://github.com/aslafy-z/aur-packages) (2 days ago)
+- [fix(ui): language pack build check and its test race [API-013]](https://github.com/paimonsoror/telltaledns/pull/173) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (3 days ago)
 - [fix(cluster): an ephemeral member opens no cluster port [CLU-009]](https://github.com/paimonsoror/telltaledns/pull/172) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (3 days ago)
 - [feat(helm): resolver pods as a DaemonSet in scaled mode [OPS-002]](https://github.com/paimonsoror/telltaledns/pull/171) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (3 days ago)
 - [feat(helm): resolvers.site with value and valueFrom [CLU-009]](https://github.com/paimonsoror/telltaledns/pull/169) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (3 days ago)
 - [fix(config): ignore an empty TELLTALE_CLUSTER_SITE [CLU-009]](https://github.com/paimonsoror/telltaledns/pull/168) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (3 days ago)
-- [test(e2e): probe TCP ports for the API and metrics [OPS-007, CLU-008]](https://github.com/paimonsoror/telltaledns/pull/142) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (5 days ago)
+- [test(e2e): probe TCP ports for the API and metrics [OPS-007, CLU-008]](https://github.com/paimonsoror/telltaledns/pull/142) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (6 days ago)
 - [perf(player): show the video layer only while something plays](https://github.com/Streamline-HQ/streamline-player/pull/9) on [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) (1 week ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
 ## ⭐ Recent Stars
 
-- [A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme](https://github.com/A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme) - Dépôt de code du &quot;Dictionnaire amoureux du franco maximalisme technologique&quot; (2 days ago)
-- [ferriskey/ferriskey](https://github.com/ferriskey/ferriskey) - FerrisKey is an open-source IAM solution designed for modern cloud-native environments, high-performance and written in Rust. (2 days ago)
+- [A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme](https://github.com/A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme) - Dépôt de code du &quot;Dictionnaire amoureux du franco maximalisme technologique&quot; (3 days ago)
+- [ferriskey/ferriskey](https://github.com/ferriskey/ferriskey) - FerrisKey is an open-source IAM solution designed for modern cloud-native environments, high-performance and written in Rust. (3 days ago)
 - [hickory-dns/hickory-dns](https://github.com/hickory-dns/hickory-dns) - A Rust based DNS client, server, and resolver (3 days ago)
-- [raine/draftmux](https://github.com/raine/draftmux) - Draft GitHub, Slack, rich-text and plain-text messages with an agent, next to a live preview (4 days ago)
-- [s2-streamstore/s2](https://github.com/s2-streamstore/s2) - Durable Streams API (4 days ago)
-- [openstyles/stylus](https://github.com/openstyles/stylus) - Stylus - Userstyles Manager (6 days ago)
+- [raine/draftmux](https://github.com/raine/draftmux) - Draft GitHub, Slack, rich-text and plain-text messages with an agent, next to a live preview (5 days ago)
+- [s2-streamstore/s2](https://github.com/s2-streamstore/s2) - Durable Streams API (5 days ago)
+- [openstyles/stylus](https://github.com/openstyles/stylus) - Stylus - Userstyles Manager (1 week ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - A small, fast DNS resolver and ad blocker that explains every answer. Per-device rules, encrypted DNS, and clustering across a Raspberry Pi and Kubernetes. (1 week ago)
 - [labstack/pitot](https://github.com/labstack/pitot) - Single-binary observability platform. Ingest OTLP, store as Parquet, query with DuckDB. (2 weeks ago)
 - [lukashankeln/glint](https://github.com/lukashankeln/glint) - lint ArgoCD Applications, FluxCD HelmReleases and plain Resources using custom CEL Policies (1 month ago)
