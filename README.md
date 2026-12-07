@@ -34,10 +34,10 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 
 and more...
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - Android client for Kubernetes and Talos that opens on what needs attention: failing workloads, alerts, machines. Logs, shell, rollouts, Argo CD, Flux, Helm, Ceph. (now)
-- [jellyfin/jellyfin-web](https://github.com/jellyfin/jellyfin-web) - The Free Software Media System - Official Web Client (3 days ago)
-- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - A small, fast DNS resolver and ad blocker that explains every answer. Per-device rules, encrypted DNS, and clustering across a Raspberry Pi and Kubernetes. (3 days ago)
-- [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - OWASP CRS plugins as a minimal, signed OCI image for Coraza/Envoy WAFs. (3 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - Android client for Kubernetes and Talos that opens on what needs attention: failing workloads, alerts, machines. Logs, shell, rollouts, Argo CD, Flux, Helm, Ceph. (9 hours ago)
+- [jellyfin/jellyfin-web](https://github.com/jellyfin/jellyfin-web) - The Free Software Media System - Official Web Client (4 days ago)
+- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - A small, fast DNS resolver and ad blocker that explains every answer. Per-device rules, encrypted DNS, and clustering across a Raspberry Pi and Kubernetes. (4 days ago)
+- [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - OWASP CRS plugins as a minimal, signed OCI image for Coraza/Envoy WAFs. (4 days ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) - Self-hosted media manager for movies, TV, music and books. One Go binary replaces Radarr, Sonarr, Lidarr, Readarr and Seerr: web UI, REST API, requests, SSO, a built-in BitTorrent client, and WebAssembly extensions for the Streamline Player, Subsonic and OPDS. (1 week ago)
 - [cloudnativelabs/kube-router](https://github.com/cloudnativelabs/kube-router) - Kube-router, a turnkey solution for Kubernetes networking. (1 week ago)
 - [kubernetes-sigs/kro](https://github.com/kubernetes-sigs/kro) - kro | Kube Resource Orchestrator (1 week ago)
@@ -47,9 +47,9 @@ and more...
 
 ## 🔭 Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) ([edge](https://github.com/aslafy-z/lookout/releases/tag/edge), 1 day ago)
-- [bndr/gojenkins](https://github.com/bndr/gojenkins) ([v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0), 1 day ago)
-- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) ([v0.10.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.10.0), 2 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) ([edge](https://github.com/aslafy-z/lookout/releases/tag/edge), 3 minutes ago)
+- [bndr/gojenkins](https://github.com/bndr/gojenkins) ([v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0), 2 days ago)
+- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) ([v0.10.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.10.0), 3 days ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) ([chart-v3.1.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.1.0), 1 week ago)
 - [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) ([2026.11.3](https://github.com/aslafy-z/coreruleset-plugins-image/releases/tag/2026.11.3), 1 week ago)
 - [namecheap/terraform-provider-jenkins](https://github.com/namecheap/terraform-provider-jenkins) ([v1.5.0](https://github.com/namecheap/terraform-provider-jenkins/releases/tag/v1.5.0), 2 weeks ago)
@@ -60,25 +60,25 @@ and more...
 
 ## 🔨 Recent Pull Requests
 
-- [fix(engine): size transcodes from the video&apos;s bit rate](https://github.com/Streamline-HQ/streamline-player/pull/19) on [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) (2 days ago)
-- [fix(engine): tag transcoded frames with the colors the encoder writes](https://github.com/Streamline-HQ/streamline-player/pull/18) on [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) (2 days ago)
-- [feat(streamline-player-git): add package](https://github.com/aslafy-z/aur-packages/pull/86) on [aslafy-z/aur-packages](https://github.com/aslafy-z/aur-packages) (2 days ago)
-- [fix(ui): language pack build check and its test race [API-013]](https://github.com/paimonsoror/telltaledns/pull/173) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (3 days ago)
-- [fix(cluster): an ephemeral member opens no cluster port [CLU-009]](https://github.com/paimonsoror/telltaledns/pull/172) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (3 days ago)
-- [feat(helm): resolver pods as a DaemonSet in scaled mode [OPS-002]](https://github.com/paimonsoror/telltaledns/pull/171) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (3 days ago)
-- [feat(helm): resolvers.site with value and valueFrom [CLU-009]](https://github.com/paimonsoror/telltaledns/pull/169) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (3 days ago)
-- [fix(config): ignore an empty TELLTALE_CLUSTER_SITE [CLU-009]](https://github.com/paimonsoror/telltaledns/pull/168) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (3 days ago)
-- [test(e2e): probe TCP ports for the API and metrics [OPS-007, CLU-008]](https://github.com/paimonsoror/telltaledns/pull/142) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (6 days ago)
-- [perf(player): show the video layer only while something plays](https://github.com/Streamline-HQ/streamline-player/pull/9) on [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) (1 week ago)
+- [feat(demo): Helm releases in the demo homelab and the in-app demo](https://github.com/aslafy-z/lookout/pull/36) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (5 minutes ago)
+- [feat(navigation): list and detail side by side on wide windows](https://github.com/aslafy-z/lookout/pull/35) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (29 minutes ago)
+- [fix(machines): red for a machine that is down, amber for a look](https://github.com/aslafy-z/lookout/pull/34) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (31 minutes ago)
+- [docs(readme): re-record the demo loop with the calmer colors](https://github.com/aslafy-z/lookout/pull/33) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (1 hour ago)
+- [feat(kubernetes): resolver ready once it has the workload table [FLT-017]](https://github.com/paimonsoror/telltaledns/pull/190) on [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) (1 hour ago)
+- [feat(talos): read types that hold secrets behind the device unlock](https://github.com/aslafy-z/lookout/pull/32) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 hours ago)
+- [feat(objects): list containers, pods, jobs and routes as rows](https://github.com/aslafy-z/lookout/pull/31) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 hours ago)
+- [feat(ui): calmer colors, gray until something needs a person](https://github.com/aslafy-z/lookout/pull/30) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (3 hours ago)
+- [fix(dev): scroll the Files list to the file the shots open](https://github.com/aslafy-z/lookout/pull/29) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (4 hours ago)
+- [feat(talos): open files that hold credentials behind the unlock](https://github.com/aslafy-z/lookout/pull/28) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (4 hours ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
 ## ⭐ Recent Stars
 
-- [anomalyco/browse](https://github.com/anomalyco/browse) - Let your AI agents use your real browser: an MCP server and a Chromium extension (2 hours ago)
-- [A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme](https://github.com/A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme) - Dépôt de code du &quot;Dictionnaire amoureux du franco maximalisme technologique&quot; (3 days ago)
-- [ferriskey/ferriskey](https://github.com/ferriskey/ferriskey) - FerrisKey is an open-source IAM solution designed for modern cloud-native environments, high-performance and written in Rust. (3 days ago)
-- [hickory-dns/hickory-dns](https://github.com/hickory-dns/hickory-dns) - A Rust based DNS client, server, and resolver (3 days ago)
+- [anomalyco/browse](https://github.com/anomalyco/browse) - Let your AI agents use your real browser: an MCP server and a Chromium extension (14 hours ago)
+- [A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme](https://github.com/A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme) - Dépôt de code du &quot;Dictionnaire amoureux du franco maximalisme technologique&quot; (4 days ago)
+- [ferriskey/ferriskey](https://github.com/ferriskey/ferriskey) - FerrisKey is an open-source IAM solution designed for modern cloud-native environments, high-performance and written in Rust. (4 days ago)
+- [hickory-dns/hickory-dns](https://github.com/hickory-dns/hickory-dns) - A Rust based DNS client, server, and resolver (4 days ago)
 - [raine/draftmux](https://github.com/raine/draftmux) - Draft GitHub, Slack, rich-text and plain-text messages with an agent, next to a live preview (5 days ago)
 - [s2-streamstore/s2](https://github.com/s2-streamstore/s2) - Durable Streams API (5 days ago)
 - [openstyles/stylus](https://github.com/openstyles/stylus) - Stylus - Userstyles Manager (1 week ago)
