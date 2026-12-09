@@ -34,11 +34,11 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 
 and more...
 
-- [aslafy-z/remarkable-apps](https://github.com/aslafy-z/remarkable-apps) - AppLoad apps, tooling and notes for the reMarkable 2 (9 hours ago)
-- [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) - The app for watching your Streamline library on Android TV, desktop and the web, and the Rust HLS engine that streams it, transcoding with ffmpeg and VAAPI. (9 hours ago)
-- [aslafy-z/aur-packages](https://github.com/aslafy-z/aur-packages) - AUR packages collection (9 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) - Self-hosted media manager for movies, TV, music and books. One Go binary replaces Radarr, Sonarr, Lidarr, Readarr and Seerr: web UI, REST API, requests, SSO, a built-in BitTorrent client, and WebAssembly extensions for the Streamline Player, Subsonic and OPDS. (9 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - Android client for Kubernetes and Talos that opens on what needs attention: failing workloads, alerts, machines. Logs, shell, rollouts, Argo CD, Flux, Helm, Ceph. (9 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - Android client for Kubernetes and Talos that opens on what needs attention: failing workloads, alerts, machines. Logs, shell, rollouts, Argo CD, Flux, Helm, Ceph. (now)
+- [aslafy-z/remarkable-apps](https://github.com/aslafy-z/remarkable-apps) - AppLoad apps, tooling and notes for the reMarkable 2 (18 hours ago)
+- [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) - The app for watching your Streamline library on Android TV, desktop and the web, and the Rust HLS engine that streams it, transcoding with ffmpeg and VAAPI. (18 hours ago)
+- [aslafy-z/aur-packages](https://github.com/aslafy-z/aur-packages) - AUR packages collection (18 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) - Self-hosted media manager for movies, TV, music and books. One Go binary replaces Radarr, Sonarr, Lidarr, Readarr and Seerr: web UI, REST API, requests, SSO, a built-in BitTorrent client, and WebAssembly extensions for the Streamline Player, Subsonic and OPDS. (18 hours ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - A small, fast DNS resolver and ad blocker that explains every answer. Per-device rules, encrypted DNS, and clustering across a Raspberry Pi and Kubernetes. (1 day ago)
 - [jellyfin/jellyfin-web](https://github.com/jellyfin/jellyfin-web) - The Free Software Media System - Official Web Client (5 days ago)
 - [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - OWASP CRS plugins as a minimal, signed OCI image for Coraza/Envoy WAFs. (5 days ago)
@@ -47,40 +47,40 @@ and more...
 
 ## 🔭 Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) ([edge](https://github.com/aslafy-z/lookout/releases/tag/edge), 26 minutes ago)
-- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) ([v0.11.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.11.0), 17 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) ([edge](https://github.com/aslafy-z/lookout/releases/tag/edge), 19 minutes ago)
+- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) ([v0.11.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.11.0), 1 day ago)
 - [bndr/gojenkins](https://github.com/bndr/gojenkins) ([v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0), 3 days ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) ([chart-v3.1.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.1.0), 1 week ago)
 - [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) ([2026.11.3](https://github.com/aslafy-z/coreruleset-plugins-image/releases/tag/2026.11.3), 2 weeks ago)
 - [namecheap/terraform-provider-jenkins](https://github.com/namecheap/terraform-provider-jenkins) ([v1.5.0](https://github.com/namecheap/terraform-provider-jenkins/releases/tag/v1.5.0), 2 weeks ago)
 - [aslafy-z/plein](https://github.com/aslafy-z/plein) ([release-2026-11-18](https://github.com/aslafy-z/plein/releases/tag/release-2026-11-18), 2 weeks ago)
 - [anacrolix/torrent](https://github.com/anacrolix/torrent) ([v1.62.0](https://github.com/anacrolix/torrent/releases/tag/v1.62.0), 3 weeks ago)
-- [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) ([v4.9.0](https://github.com/recloudstream/cloudstream/releases/tag/v4.9.0), 4 weeks ago)
+- [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) ([v4.9.0](https://github.com/recloudstream/cloudstream/releases/tag/v4.9.0), 1 month ago)
 - [stakater/application](https://github.com/stakater/application) ([v9.3.2](https://github.com/stakater/application/releases/tag/v9.3.2), 2 months ago)
 
 ## 🔨 Recent Pull Requests
 
-- [fix(web): keep episode number and size cells on one line](https://github.com/DataHearth/streamline/pull/401) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (6 minutes ago)
-- [fix(argo): banner by sync policy, trouble first, no dead helm chip](https://github.com/aslafy-z/lookout/pull/84) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (11 minutes ago)
-- [test(bulkimport): mock the edition the hydration worker may fetch](https://github.com/DataHearth/streamline/pull/399) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (21 minutes ago)
-- [feat(talos): list machines and open etcd with the Kubernetes API down](https://github.com/aslafy-z/lookout/pull/83) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (51 minutes ago)
-- [feat(argo): show refresh and sync progress live on the app page](https://github.com/aslafy-z/lookout/pull/82) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (1 hour ago)
-- [fix(importer): store the release&apos;s group when the file names none](https://github.com/DataHearth/streamline/pull/398) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (1 hour ago)
-- [fix(machines): keep Talos answers that arrive before the rows](https://github.com/aslafy-z/lookout/pull/81) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (1 hour ago)
-- [feat(web): filter and fold a title&apos;s history tab](https://github.com/DataHearth/streamline/pull/397) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (2 hours ago)
-- [docs(readme): film the on-call journey through Argo CD](https://github.com/aslafy-z/lookout/pull/80) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 hours ago)
-- [fix(app): polish batch of five small backlog items](https://github.com/aslafy-z/lookout/pull/79) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 hours ago)
+- [fix(ui): show reads on their way on charts, logs and sections](https://github.com/aslafy-z/lookout/pull/103) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (1 minute ago)
+- [feat(ui): show a line along the top of a page while it updates](https://github.com/aslafy-z/lookout/pull/102) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (1 hour ago)
+- [feat(kopiur): pages, Now items, coming up and actions for Kopiur](https://github.com/aslafy-z/lookout/pull/100) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (1 hour ago)
+- [feat(argo): tell syncs and Progressing apps under way on Now](https://github.com/aslafy-z/lookout/pull/99) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (1 hour ago)
+- [feat(importer): re-verify held downloads by hand and after upgrades](https://github.com/DataHearth/streamline/pull/408) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (2 hours ago)
+- [fix(extension): hold library changes until the first reconcile](https://github.com/DataHearth/streamline/pull/407) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (2 hours ago)
+- [fix(importer): put a replaced file back when its success write fails](https://github.com/DataHearth/streamline/pull/406) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (2 hours ago)
+- [feat(scheduler): jobs that run once, ahead of the scheduled ones](https://github.com/DataHearth/streamline/pull/405) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (3 hours ago)
+- [test(e2e): wait for Prowlarr&apos;s app profile before adding indexers](https://github.com/DataHearth/streamline/pull/404) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (3 hours ago)
+- [feat(ui): tablet and foldable layout with a compact list and a dock](https://github.com/aslafy-z/lookout/pull/98) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (3 hours ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
 ## ⭐ Recent Stars
 
-- [anomalyco/browse](https://github.com/anomalyco/browse) - Let your AI agents use your real browser: an MCP server and a Chromium extension (1 day ago)
+- [anomalyco/browse](https://github.com/anomalyco/browse) - Let your AI agents use your real browser: an MCP server and a Chromium extension (2 days ago)
 - [A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme](https://github.com/A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme) - Dépôt de code du &quot;Dictionnaire amoureux du franco maximalisme technologique&quot; (5 days ago)
 - [ferriskey/ferriskey](https://github.com/ferriskey/ferriskey) - FerrisKey is an open-source IAM solution designed for modern cloud-native environments, high-performance and written in Rust. (5 days ago)
 - [hickory-dns/hickory-dns](https://github.com/hickory-dns/hickory-dns) - A Rust based DNS client, server, and resolver (5 days ago)
-- [raine/draftmux](https://github.com/raine/draftmux) - Draft GitHub, Slack, rich-text and plain-text messages with an agent, next to a live preview (6 days ago)
-- [s2-streamstore/s2](https://github.com/s2-streamstore/s2) - Durable Streams API (6 days ago)
+- [raine/draftmux](https://github.com/raine/draftmux) - Draft GitHub, Slack, rich-text and plain-text messages with an agent, next to a live preview (1 week ago)
+- [s2-streamstore/s2](https://github.com/s2-streamstore/s2) - Durable Streams API (1 week ago)
 - [openstyles/stylus](https://github.com/openstyles/stylus) - Stylus - Userstyles Manager (1 week ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - A small, fast DNS resolver and ad blocker that explains every answer. Per-device rules, encrypted DNS, and clustering across a Raspberry Pi and Kubernetes. (2 weeks ago)
 - [labstack/pitot](https://github.com/labstack/pitot) - Single-binary observability platform. Ingest OTLP, store as Parquet, query with DuckDB. (2 weeks ago)
