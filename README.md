@@ -34,21 +34,21 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 
 and more...
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - Android client for Kubernetes and Talos that opens on what needs attention: failing workloads, alerts, machines. Logs, shell, rollouts, Argo CD, Flux, Helm, Ceph. (11 hours ago)
-- [aslafy-z/remarkable-apps](https://github.com/aslafy-z/remarkable-apps) - AppLoad apps, tooling and notes for the reMarkable 2 (1 day ago)
-- [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) - The app for watching your Streamline library on Android TV, desktop and the web, and the Rust HLS engine that streams it, transcoding with ffmpeg and VAAPI. (1 day ago)
-- [aslafy-z/aur-packages](https://github.com/aslafy-z/aur-packages) - AUR packages collection (1 day ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) - Self-hosted media manager for movies, TV, music and books. One Go binary replaces Radarr, Sonarr, Lidarr, Readarr and Seerr: web UI, REST API, requests, SSO, a built-in BitTorrent client, and WebAssembly extensions for the Streamline Player, Subsonic and OPDS. (1 day ago)
-- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - A small, fast DNS resolver and ad blocker that explains every answer. Per-device rules, encrypted DNS, and clustering across a Raspberry Pi and Kubernetes. (2 days ago)
-- [jellyfin/jellyfin-web](https://github.com/jellyfin/jellyfin-web) - The Free Software Media System - Official Web Client (6 days ago)
-- [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - OWASP CRS plugins as a minimal, signed OCI image for Coraza/Envoy WAFs. (6 days ago)
-- [cloudnativelabs/kube-router](https://github.com/cloudnativelabs/kube-router) - Kube-router, a turnkey solution for Kubernetes networking. (1 week ago)
-- [kubernetes-sigs/kro](https://github.com/kubernetes-sigs/kro) - kro | Kube Resource Orchestrator (1 week ago)
+- [aslafy-z/proton-drive-webdav-image](https://github.com/aslafy-z/proton-drive-webdav-image) - Container image of rclone-proton-drive-webdav, a WebDAV gateway on Proton&apos;s official Drive SDK (3 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - Android client for Kubernetes and Talos that opens on what needs attention: failing workloads, alerts, machines. Logs, shell, rollouts, Argo CD, Flux, Helm, Ceph. (3 hours ago)
+- [aslafy-z/athanor-images](https://github.com/aslafy-z/athanor-images) -  (1 day ago)
+- [aslafy-z/remarkable-apps](https://github.com/aslafy-z/remarkable-apps) - AppLoad apps, tooling and notes for the reMarkable 2 (2 days ago)
+- [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) - The app for watching your Streamline library on Android TV, desktop and the web, and the Rust HLS engine that streams it, transcoding with ffmpeg and VAAPI. (2 days ago)
+- [aslafy-z/aur-packages](https://github.com/aslafy-z/aur-packages) - AUR packages collection (2 days ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) - Self-hosted media manager for movies, TV, music and books. One Go binary replaces Radarr, Sonarr, Lidarr, Readarr and Seerr: web UI, REST API, requests, SSO, a built-in BitTorrent client, and WebAssembly extensions for the Streamline Player, Subsonic and OPDS. (2 days ago)
+- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - A small, fast DNS resolver and ad blocker that explains every answer. Per-device rules, encrypted DNS, and clustering across a Raspberry Pi and Kubernetes. (3 days ago)
+- [jellyfin/jellyfin-web](https://github.com/jellyfin/jellyfin-web) - The Free Software Media System - Official Web Client (1 week ago)
+- [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - OWASP CRS plugins as a minimal, signed OCI image for Coraza/Envoy WAFs. (1 week ago)
 
 ## 🔭 Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) ([edge](https://github.com/aslafy-z/lookout/releases/tag/edge), 1 hour ago)
-- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) ([v0.11.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.11.0), 1 day ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) ([edge](https://github.com/aslafy-z/lookout/releases/tag/edge), 17 minutes ago)
+- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) ([v0.11.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.11.0), 2 days ago)
 - [bndr/gojenkins](https://github.com/bndr/gojenkins) ([v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0), 4 days ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) ([chart-v3.1.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.1.0), 1 week ago)
 - [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) ([2026.11.3](https://github.com/aslafy-z/coreruleset-plugins-image/releases/tag/2026.11.3), 2 weeks ago)
@@ -60,31 +60,31 @@ and more...
 
 ## 🔨 Recent Pull Requests
 
-- [fix(access): carry a refused list as refused, never as empty](https://github.com/aslafy-z/lookout/pull/124) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (1 hour ago)
-- [fix(drain): tell a partial or failed drain apart from a done one](https://github.com/aslafy-z/lookout/pull/123) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (1 hour ago)
-- [fix(writes): scale from the live count, held to its version](https://github.com/aslafy-z/lookout/pull/122) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (1 hour ago)
-- [fix(logs): say waiting for new lines when the log shows some](https://github.com/aslafy-z/lookout/pull/121) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (5 hours ago)
-- [fix(logs): read a JSON ts shorter than a clock without throwing](https://github.com/aslafy-z/lookout/pull/120) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (6 hours ago)
-- [fix(logs): go back from a log to the object it belongs to](https://github.com/aslafy-z/lookout/pull/119) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (7 hours ago)
-- [feat(logs): tint lines as they arrive in a followed log](https://github.com/aslafy-z/lookout/pull/116) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (12 hours ago)
-- [fix(test): surface and retry failed container image pulls](https://github.com/DataHearth/streamline/pull/411) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (12 hours ago)
-- [fix(web): keep separator spaces Svelte trims at tag edges](https://github.com/DataHearth/streamline/pull/410) on [DataHearth/streamline](https://github.com/DataHearth/streamline) (12 hours ago)
-- [feat(ui): five patterns for failures](https://github.com/aslafy-z/lookout/pull/115) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (12 hours ago)
+- [fix(logs): draw the replay a Talos log opens on in one batch](https://github.com/aslafy-z/lookout/pull/170) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (38 minutes ago)
+- [fix(ui): draw a broken state&apos;s pill gray with its red glyph](https://github.com/aslafy-z/lookout/pull/169) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (41 minutes ago)
+- [feat(logs): lay lines out by minute with a bar per source](https://github.com/aslafy-z/lookout/pull/168) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (43 minutes ago)
+- [fix(logs): follow again once scrolled back to the newest line](https://github.com/aslafy-z/lookout/pull/167) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (59 minutes ago)
+- [fix(logs): follow docs/ui.md in the selector and lines](https://github.com/aslafy-z/lookout/pull/166) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (1 hour ago)
+- [feat(ui): tell each state once, with its glyph or a notice](https://github.com/aslafy-z/lookout/pull/165) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (1 hour ago)
+- [fix(ui): guard the rules of docs/ui.md](https://github.com/aslafy-z/lookout/pull/162) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (3 hours ago)
+- [feat(logs): put every control of a log in one bar at its foot](https://github.com/aslafy-z/lookout/pull/161) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (3 hours ago)
+- [fix(copy): say device, not phone, for the device Lookout runs on](https://github.com/aslafy-z/lookout/pull/160) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (3 hours ago)
+- [fix(ui): center one line in endpoint rows and beside a read&apos;s Retry](https://github.com/aslafy-z/lookout/pull/159) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (3 hours ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
 ## ⭐ Recent Stars
 
-- [anomalyco/browse](https://github.com/anomalyco/browse) - Let your AI agents use your real browser: an MCP server and a Chromium extension (2 days ago)
+- [jlruedab/clifr](https://github.com/jlruedab/clifr) - clifr is a Linux System Flight Recorder (SFR) that continuously captures processes, connections, open files and system counters, then shows accurate ps, ss, lsof, top (and 30+ other) tools&apos; full-output for any point in the past; tamper-proof and with very low-overhead. (14 minutes ago)
+- [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) - Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. (1 hour ago)
+- [anomalyco/browse](https://github.com/anomalyco/browse) - Let your AI agents use your real browser: an MCP server and a Chromium extension (3 days ago)
 - [A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme](https://github.com/A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme) - Dépôt de code du &quot;Dictionnaire amoureux du franco maximalisme technologique&quot; (6 days ago)
 - [ferriskey/ferriskey](https://github.com/ferriskey/ferriskey) - FerrisKey is an open-source IAM solution designed for modern cloud-native environments, high-performance and written in Rust. (6 days ago)
-- [hickory-dns/hickory-dns](https://github.com/hickory-dns/hickory-dns) - A Rust based DNS client, server, and resolver (6 days ago)
+- [hickory-dns/hickory-dns](https://github.com/hickory-dns/hickory-dns) - A Rust based DNS client, server, and resolver (1 week ago)
 - [raine/draftmux](https://github.com/raine/draftmux) - Draft GitHub, Slack, rich-text and plain-text messages with an agent, next to a live preview (1 week ago)
 - [s2-streamstore/s2](https://github.com/s2-streamstore/s2) - Durable Streams API (1 week ago)
 - [openstyles/stylus](https://github.com/openstyles/stylus) - Stylus - Userstyles Manager (1 week ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - A small, fast DNS resolver and ad blocker that explains every answer. Per-device rules, encrypted DNS, and clustering across a Raspberry Pi and Kubernetes. (2 weeks ago)
-- [labstack/pitot](https://github.com/labstack/pitot) - Single-binary observability platform. Ingest OTLP, store as Parquet, query with DuckDB. (2 weeks ago)
-- [lukashankeln/glint](https://github.com/lukashankeln/glint) - lint ArgoCD Applications, FluxCD HelmReleases and plain Resources using custom CEL Policies (1 month ago)
 
 [View all stars →](https://github.com/aslafy-z?tab=stars)
 
