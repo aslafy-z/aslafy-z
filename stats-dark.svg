@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Zadkiel AHARONIAN&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 528, Total Commits  (last year) : 4556, Total PRs: 1653, Total Issues: 776, Contributed to (last year): 82</desc>
+        <desc id="descId">Total Stars Earned: 528, Total Commits  (last year) : 4637, Total PRs: 1662, Total Issues: 776, Contributed to (last year): 82</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 8.23986291209843;
+        stroke-dashoffset: 8.239835392198115;
       }
     }
   
