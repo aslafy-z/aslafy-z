@@ -31,7 +31,6 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 ## 👷 What I'm currently working on
 
 * Cloud-native and edge platforms for next-generation onboard aircraft systems at **Airbus**
-* **ROS2 Dashcam**: a Jetson-powered computer vision system for edge video processing
 * **Homelab**: a multi-zone Talos Linux Kubernetes cluster, fully GitOps-driven with Argo CD, Cilium, Rook-Ceph storage, Keycloak SSO, and self-hosted services
 * Kubernetes compliance, self-service platform tooling, and GitOps workflows at **CCL Consulting**
 * Maintaining open-source tools and Helm plugins for the Cloud Native ecosystem
