@@ -14,7 +14,7 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 * 🎓 MSc in Cybersecurity (University of Kent) and Engineering degree (EPITECH)
 * 🌍 Toulouse, France, open to full remote
 
-## Projects I maintain
+## Open source I work on
 
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - Android client for Kubernetes and Talos that opens on what needs attention: failing workloads, alerts, machines
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) - Self-hosted media manager for movies, TV, music and books in one Go binary, as contributor
