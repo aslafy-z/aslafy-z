@@ -37,9 +37,9 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 
 and more...
 
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - Android client for Kubernetes and Talos that opens on what needs attention: failing workloads, alerts, machines. Logs, shell, rollouts, Argo CD, Flux, Helm, Ceph. (13 hours ago)
 - [aslafy-z/telltaledns-qlog-scrub](https://github.com/aslafy-z/telltaledns-qlog-scrub) - Remove a domain&apos;s rows from TelltaleDNS query-log segments (2 days ago)
 - [aslafy-z/proton-drive-webdav-image](https://github.com/aslafy-z/proton-drive-webdav-image) - Container image of rclone-proton-drive-webdav, a WebDAV gateway on Proton&apos;s official Drive SDK (2 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - Android client for Kubernetes and Talos that opens on what needs attention: failing workloads, alerts, machines. Logs, shell, rollouts, Argo CD, Flux, Helm, Ceph. (2 days ago)
 - [aslafy-z/athanor-images](https://github.com/aslafy-z/athanor-images) -  (3 days ago)
 - [aslafy-z/remarkable-apps](https://github.com/aslafy-z/remarkable-apps) - AppLoad apps, tooling and notes for the reMarkable 2 (4 days ago)
 - [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) - The app for watching your Streamline library on Android TV, desktop and the web, and the Rust HLS engine that streams it, transcoding with ffmpeg and VAAPI. (4 days ago)
@@ -50,8 +50,8 @@ and more...
 
 ## 🔭 Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) ([edge](https://github.com/aslafy-z/lookout/releases/tag/edge), 1 day ago)
-- [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) ([v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0), 1 day ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) ([edge](https://github.com/aslafy-z/lookout/releases/tag/edge), now)
+- [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) ([v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0), 2 days ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) ([v0.11.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.11.0), 4 days ago)
 - [bndr/gojenkins](https://github.com/bndr/gojenkins) ([v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0), 1 week ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) ([chart-v3.1.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.1.0), 1 week ago)
@@ -63,27 +63,27 @@ and more...
 
 ## 🔨 Recent Pull Requests
 
-- [fix(tabs): dim disabled tabs, fit the row or show that it scrolls](https://github.com/aslafy-z/lookout/pull/183) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (1 day ago)
-- [docs(ui): a read a role may not make is gray, not red](https://github.com/aslafy-z/lookout/pull/182) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (1 day ago)
-- [fix(logs): day words in minute rules, restart marker order, parse cost](https://github.com/aslafy-z/lookout/pull/181) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (1 day ago)
-- [fix(netpol): tell pods that cannot be read as a failed read](https://github.com/aslafy-z/lookout/pull/180) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (1 day ago)
-- [fix(logs): name a source in the pinned rule only mid-run](https://github.com/aslafy-z/lookout/pull/179) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (1 day ago)
-- [feat(logs): jump to the oldest line, count waiting lines on Follow](https://github.com/aslafy-z/lookout/pull/177) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (1 day ago)
-- [fix(logs): show the full time on lines of a sparse log](https://github.com/aslafy-z/lookout/pull/176) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (1 day ago)
+- [docs(readme): say that everything stays on the device](https://github.com/aslafy-z/lookout/pull/187) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (11 minutes ago)
+- [fix(machines): group by the node label chosen for the cluster](https://github.com/aslafy-z/lookout/pull/186) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (12 minutes ago)
+- [fix(tabs): dim disabled tabs, fit the row or show that it scrolls](https://github.com/aslafy-z/lookout/pull/183) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 days ago)
+- [docs(ui): a read a role may not make is gray, not red](https://github.com/aslafy-z/lookout/pull/182) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 days ago)
+- [fix(logs): day words in minute rules, restart marker order, parse cost](https://github.com/aslafy-z/lookout/pull/181) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 days ago)
+- [fix(netpol): tell pods that cannot be read as a failed read](https://github.com/aslafy-z/lookout/pull/180) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 days ago)
+- [fix(logs): name a source in the pinned rule only mid-run](https://github.com/aslafy-z/lookout/pull/179) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 days ago)
+- [feat(logs): jump to the oldest line, count waiting lines on Follow](https://github.com/aslafy-z/lookout/pull/177) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 days ago)
+- [fix(logs): show the full time on lines of a sparse log](https://github.com/aslafy-z/lookout/pull/176) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 days ago)
 - [feat(ui): show empty states as notes and gray empty count tabs](https://github.com/aslafy-z/lookout/pull/175) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 days ago)
-- [fix(dev): point the screenshot scripts at the log bar](https://github.com/aslafy-z/lookout/pull/174) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 days ago)
-- [fix(logs): draw a Talos log&apos;s recent lines in one batch](https://github.com/aslafy-z/lookout/pull/170) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 days ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
 ## ⭐ Recent Stars
 
-- [peteonrails/voxtype](https://github.com/peteonrails/voxtype) - Voice-to-text with push-to-talk for Wayland compositors (5 hours ago)
-- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. (18 hours ago)
+- [peteonrails/voxtype](https://github.com/peteonrails/voxtype) - Voice-to-text with push-to-talk for Wayland compositors (14 hours ago)
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. (1 day ago)
 - [jordond/dfdu](https://github.com/jordond/dfdu) - A fast disk usage browser for the terminal: browse, sort and delete, with a treemap and cleanup recommendations. (1 day ago)
 - [strands-agents/box](https://github.com/strands-agents/box) - Run AI agents in a sandbox that restricts what they can execute, read, write, and reach on the network. Box combines OS isolation with default-deny Dogwood policies and credential injection that keeps secrets outside the agent. Written in Rust. Supports macOS on Apple silicon and Linux. (1 day ago)
 - [dropshelf/dropshelf](https://github.com/dropshelf/dropshelf) - dropshelf - one shelf for your agents&apos; artifacts (1 day ago)
-- [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) - Operator to streamline renovate executions in Kubernetes (1 day ago)
+- [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) - Operator to streamline renovate executions in Kubernetes (2 days ago)
 - [jlruedab/clifr](https://github.com/jlruedab/clifr) - clifr is a Linux System Flight Recorder (SFR) that continuously captures processes, connections, open files and system counters, then shows accurate ps, ss, lsof, top (and 30+ other) tools&apos; full-output for any point in the past; tamper-proof and with very low-overhead. (2 days ago)
 - [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) - Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. (2 days ago)
 - [anomalyco/browse](https://github.com/anomalyco/browse) - Let your AI agents use your real browser: an MCP server and a Chromium extension (5 days ago)
