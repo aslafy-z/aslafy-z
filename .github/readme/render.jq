@@ -28,7 +28,7 @@ def shipped:
 
 .data.user
 | ([.pullRequests.nodes[] | select(.repository | listed and (own_fork | not))][:10]
-   | map("- [\(.title | text)](\(.url)) on \(.repository | link) (\(.createdAt | ago))") | lines) as $prs
+   | map("- \(.repository | link) / [\(.title | text)](\(.url)) (\(.createdAt | ago))") | lines) as $prs
 | ([.contributionsCollection.commitContributionsByRepository[] | select(.repository | listed)
     # Repositories the template already links are not repeated.
     | select(.repository.url as $u | $template | contains("(\($u))") | not)
