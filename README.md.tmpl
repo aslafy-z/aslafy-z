@@ -16,6 +16,10 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 
 ## Projects I maintain
 
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - Android client for Kubernetes and Talos that opens on what needs attention: failing workloads, alerts, machines
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) - Self-hosted media manager for movies, TV, music and books in one Go binary, as contributor
+- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - Small, fast DNS resolver and ad blocker that explains every answer, as contributor
+- [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - OWASP CRS plugins as a minimal, signed OCI image for Coraza/Envoy WAFs
 - [aslafy-z/helm-git](https://github.com/aslafy-z/helm-git) - Helm Plugin - Install Helm Charts straight from Git repositories
 - [stakater/application](https://github.com/stakater/application) - Generic helm chart for all kind of applications
 - [aslafy-z/plein](https://github.com/aslafy-z/plein) - Multi-country PWA that finds the cheapest fuel stations around you and along your route
