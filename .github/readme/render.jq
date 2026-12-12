@@ -8,6 +8,8 @@ def ago: (now - fromdate) as $s
 def link: "[\(.nameWithOwner)](\(.url))";
 # Titles and descriptions are third-party text, so HTML is escaped.
 def text: . // "" | @html;
+# " - description", or nothing when the repository has none.
+def desc: if (.description // "") == "" then "" else " - \(.description | text)" end;
 def listed: (.isPrivate or .nameWithOwner == "\($login)/\($login)") | not;
 # Pull requests on my own forks are drafts for upstream.
 def own_fork: .isFork and .owner.login == $login;
@@ -28,10 +30,12 @@ def shipped:
 | ([.pullRequests.nodes[] | select(.repository | listed and (own_fork | not))][:10]
    | map("- [\(.title | text)](\(.url)) on \(.repository | link) (\(.createdAt | ago))") | lines) as $prs
 | ([.contributionsCollection.commitContributionsByRepository[] | select(.repository | listed)
+    # Repositories the template already links are not repeated.
+    | select(.repository.url as $u | $template | contains("(\($u))") | not)
     | .repository + {at: .contributions.nodes[0].occurredAt}] | sort_by(.at) | reverse | .[:10]
-   | map("- \(link) - \(.description | text) (\(.at | ago))") | lines) as $contributions
+   | map("- \(link)\(desc) (\(.at | ago))") | lines) as $contributions
 | ([.starredRepositories.edges[] | select(.node | .isPrivate | not)]
-   | map("- \(.node | link) - \(.node.description | text) (\(.starredAt | ago))") | lines) as $stars
+   | map("- \(.node | link)\(.node | desc) (\(.starredAt | ago))") | lines) as $stars
 | ([$releases[0][].data.user.repositoriesContributedTo.nodes[] | select(listed and (own_fork | not))
     | . + {release: shipped} | select(.release)] | sort_by(.release.publishedAt) | reverse | .[:10]
    | map("- \(link) ([\(.release.tagName | text)](\(.release.url)), \(.release.publishedAt | ago))") | lines) as $shipped
