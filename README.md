@@ -1,9 +1,11 @@
 # Hi there, I am Zadkiel 👋
 
-Linux lover, cloud native builder and open source maintainer from Toulouse, France. I work on developer platforms, mostly making Kubernetes, GitOps and delivery a bit less painful for the teams using them. Currently Cloud Specialist at **Airbus Aircraft** and DevOps consultant at **CCL Consulting**.
+Linux lover, cloud native builder and open source maintainer from Toulouse, France. I work on developer platforms, mostly making Kubernetes, GitOps and delivery a bit less painful for the teams using them.
 
 ## About me
 
+* ✈️ Cloud Specialist at **Airbus Aircraft**: cloud-native and edge platforms for next-generation onboard aircraft systems
+* 🛠️ DevOps consultant at **CCL Consulting**: Kubernetes compliance, self-service platform tooling and GitOps workflows
 * 💼 Full-stack developer turned platform engineer
 * ☁️ Kubernetes across public and sovereign clouds, on-prem and the edge
 * 🧰 Specialized in developer experience, GitOps, and multi-cloud automation
@@ -13,6 +15,7 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 * 🏢 10 years across aerospace, retail, and consulting
 * 🎓 MSc in Cybersecurity (University of Kent) and Engineering degree (EPITECH)
 * 🌍 Toulouse, France, open to full remote
+* 🏠 Homelab: a multi-zone Talos Linux Kubernetes cluster, fully GitOps-driven with Argo CD, Cilium, Rook-Ceph storage, Keycloak SSO, and self-hosted services
 
 ## Open source I work on
 
@@ -27,13 +30,6 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 - [swapagarwal/swag-for-dev](https://github.com/swapagarwal/swag-for-dev) - 😎 swag opportunities for developers
 - [aslafy-z/aur-packages](https://github.com/aslafy-z/aur-packages) - Collection of Arch Linux AUR packages
 - [kube-logging/logging-operator](https://github.com/kube-logging/logging-operator) - Logging operator for Kubernetes, as core contributor
-
-## 👷 What I'm currently working on
-
-* Cloud-native and edge platforms for next-generation onboard aircraft systems at **Airbus**
-* **Homelab**: a multi-zone Talos Linux Kubernetes cluster, fully GitOps-driven with Argo CD, Cilium, Rook-Ceph storage, Keycloak SSO, and self-hosted services
-* Kubernetes compliance, self-service platform tooling, and GitOps workflows at **CCL Consulting**
-* Maintaining open-source tools and Helm plugins for the Cloud Native ecosystem
 
 and more...
 
@@ -50,7 +46,7 @@ and more...
 
 ## 🔭 Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) ([edge](https://github.com/aslafy-z/lookout/releases/tag/edge), now)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) ([edge](https://github.com/aslafy-z/lookout/releases/tag/edge), 3 minutes ago)
 - [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) ([v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0), 2 days ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) ([v0.11.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.11.0), 4 days ago)
 - [bndr/gojenkins](https://github.com/bndr/gojenkins) ([v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0), 1 week ago)
@@ -63,8 +59,8 @@ and more...
 
 ## 🔨 Recent Pull Requests
 
-- [docs(readme): say that everything stays on the device](https://github.com/aslafy-z/lookout/pull/187) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (11 minutes ago)
-- [fix(machines): group by the node label chosen for the cluster](https://github.com/aslafy-z/lookout/pull/186) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (12 minutes ago)
+- [docs(readme): say that everything stays on the device](https://github.com/aslafy-z/lookout/pull/187) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (15 minutes ago)
+- [fix(machines): group by the node label chosen for the cluster](https://github.com/aslafy-z/lookout/pull/186) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (15 minutes ago)
 - [fix(tabs): dim disabled tabs, fit the row or show that it scrolls](https://github.com/aslafy-z/lookout/pull/183) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 days ago)
 - [docs(ui): a read a role may not make is gray, not red](https://github.com/aslafy-z/lookout/pull/182) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 days ago)
 - [fix(logs): day words in minute rules, restart marker order, parse cost](https://github.com/aslafy-z/lookout/pull/181) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 days ago)
