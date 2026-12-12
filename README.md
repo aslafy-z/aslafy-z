@@ -42,22 +42,22 @@ Recently committed to:
 
 ## Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) ([edge](https://github.com/aslafy-z/lookout/releases/tag/edge), 16 minutes ago)
-- [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) ([v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0), 2 days ago)
-- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) ([v0.11.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.11.0), 4 days ago)
-- [bndr/gojenkins](https://github.com/bndr/gojenkins) ([v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0), 1 week ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) ([chart-v3.1.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.1.0), 1 week ago)
-- [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) ([2026.11.3](https://github.com/aslafy-z/coreruleset-plugins-image/releases/tag/2026.11.3), 2 weeks ago)
-- [namecheap/terraform-provider-jenkins](https://github.com/namecheap/terraform-provider-jenkins) ([v1.5.0](https://github.com/namecheap/terraform-provider-jenkins/releases/tag/v1.5.0), 3 weeks ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) ([release-2026-11-18](https://github.com/aslafy-z/plein/releases/tag/release-2026-11-18), 3 weeks ago)
-- [anacrolix/torrent](https://github.com/anacrolix/torrent) ([v1.62.0](https://github.com/anacrolix/torrent/releases/tag/v1.62.0), 3 weeks ago)
-- [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) ([v4.9.0](https://github.com/recloudstream/cloudstream/releases/tag/v4.9.0), 1 month ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (21 minutes ago)
+- [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (2 days ago)
+- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.11.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.11.0) (4 days ago)
+- [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (1 week ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.1.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.1.0) (1 week ago)
+- [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - [2026.11.3](https://github.com/aslafy-z/coreruleset-plugins-image/releases/tag/2026.11.3) (2 weeks ago)
+- [namecheap/terraform-provider-jenkins](https://github.com/namecheap/terraform-provider-jenkins) - [v1.5.0](https://github.com/namecheap/terraform-provider-jenkins/releases/tag/v1.5.0) (3 weeks ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) - [release-2026-11-18](https://github.com/aslafy-z/plein/releases/tag/release-2026-11-18) (3 weeks ago)
+- [anacrolix/torrent](https://github.com/anacrolix/torrent) - [v1.62.0](https://github.com/anacrolix/torrent/releases/tag/v1.62.0) (3 weeks ago)
+- [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) - [v4.9.0](https://github.com/recloudstream/cloudstream/releases/tag/v4.9.0) (1 month ago)
 
 ## Recent pull requests
 
-- [design(cluster): options for naming the current cluster](https://github.com/aslafy-z/lookout/pull/188) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (10 minutes ago)
-- [docs(readme): say that everything stays on the device](https://github.com/aslafy-z/lookout/pull/187) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (28 minutes ago)
-- [fix(machines): group by the node label chosen for the cluster](https://github.com/aslafy-z/lookout/pull/186) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (29 minutes ago)
+- [design(cluster): options for naming the current cluster](https://github.com/aslafy-z/lookout/pull/188) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (15 minutes ago)
+- [docs(readme): say that everything stays on the device](https://github.com/aslafy-z/lookout/pull/187) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (33 minutes ago)
+- [fix(machines): group by the node label chosen for the cluster](https://github.com/aslafy-z/lookout/pull/186) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (33 minutes ago)
 - [fix(tabs): dim disabled tabs, fit the row or show that it scrolls](https://github.com/aslafy-z/lookout/pull/183) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 days ago)
 - [docs(ui): a read a role may not make is gray, not red](https://github.com/aslafy-z/lookout/pull/182) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 days ago)
 - [fix(logs): day words in minute rules, restart marker order, parse cost](https://github.com/aslafy-z/lookout/pull/181) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 days ago)
