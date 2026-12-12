@@ -42,7 +42,7 @@ Recently committed to:
 
 ## Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (21 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (23 minutes ago)
 - [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (2 days ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.11.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.11.0) (4 days ago)
 - [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (1 week ago)
@@ -55,16 +55,16 @@ Recently committed to:
 
 ## Recent pull requests
 
-- [design(cluster): options for naming the current cluster](https://github.com/aslafy-z/lookout/pull/188) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (15 minutes ago)
-- [docs(readme): say that everything stays on the device](https://github.com/aslafy-z/lookout/pull/187) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (33 minutes ago)
-- [fix(machines): group by the node label chosen for the cluster](https://github.com/aslafy-z/lookout/pull/186) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (33 minutes ago)
-- [fix(tabs): dim disabled tabs, fit the row or show that it scrolls](https://github.com/aslafy-z/lookout/pull/183) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 days ago)
-- [docs(ui): a read a role may not make is gray, not red](https://github.com/aslafy-z/lookout/pull/182) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 days ago)
-- [fix(logs): day words in minute rules, restart marker order, parse cost](https://github.com/aslafy-z/lookout/pull/181) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 days ago)
-- [fix(netpol): tell pods that cannot be read as a failed read](https://github.com/aslafy-z/lookout/pull/180) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 days ago)
-- [fix(logs): name a source in the pinned rule only mid-run](https://github.com/aslafy-z/lookout/pull/179) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 days ago)
-- [feat(logs): jump to the oldest line, count waiting lines on Follow](https://github.com/aslafy-z/lookout/pull/177) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 days ago)
-- [fix(logs): show the full time on lines of a sparse log](https://github.com/aslafy-z/lookout/pull/176) on [aslafy-z/lookout](https://github.com/aslafy-z/lookout) (2 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(cluster): options for naming the current cluster](https://github.com/aslafy-z/lookout/pull/188) (17 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [docs(readme): say that everything stays on the device](https://github.com/aslafy-z/lookout/pull/187) (34 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(machines): group by the node label chosen for the cluster](https://github.com/aslafy-z/lookout/pull/186) (35 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(tabs): dim disabled tabs, fit the row or show that it scrolls](https://github.com/aslafy-z/lookout/pull/183) (2 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [docs(ui): a read a role may not make is gray, not red](https://github.com/aslafy-z/lookout/pull/182) (2 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(logs): day words in minute rules, restart marker order, parse cost](https://github.com/aslafy-z/lookout/pull/181) (2 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(netpol): tell pods that cannot be read as a failed read](https://github.com/aslafy-z/lookout/pull/180) (2 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(logs): name a source in the pinned rule only mid-run](https://github.com/aslafy-z/lookout/pull/179) (2 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(logs): jump to the oldest line, count waiting lines on Follow](https://github.com/aslafy-z/lookout/pull/177) (2 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(logs): show the full time on lines of a sparse log](https://github.com/aslafy-z/lookout/pull/176) (2 days ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
