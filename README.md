@@ -42,9 +42,9 @@ Recently committed to:
 
 ## Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (23 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (34 minutes ago)
 - [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (2 days ago)
-- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.11.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.11.0) (4 days ago)
+- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.11.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.11.0) (5 days ago)
 - [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (1 week ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.1.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.1.0) (1 week ago)
 - [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - [2026.11.3](https://github.com/aslafy-z/coreruleset-plugins-image/releases/tag/2026.11.3) (2 weeks ago)
@@ -55,22 +55,22 @@ Recently committed to:
 
 ## Recent pull requests
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(cluster): options for naming the current cluster](https://github.com/aslafy-z/lookout/pull/188) (17 minutes ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [docs(readme): say that everything stays on the device](https://github.com/aslafy-z/lookout/pull/187) (34 minutes ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(machines): group by the node label chosen for the cluster](https://github.com/aslafy-z/lookout/pull/186) (35 minutes ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(tabs): dim disabled tabs, fit the row or show that it scrolls](https://github.com/aslafy-z/lookout/pull/183) (2 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [docs(ui): a read a role may not make is gray, not red](https://github.com/aslafy-z/lookout/pull/182) (2 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(logs): day words in minute rules, restart marker order, parse cost](https://github.com/aslafy-z/lookout/pull/181) (2 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(netpol): tell pods that cannot be read as a failed read](https://github.com/aslafy-z/lookout/pull/180) (2 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(logs): name a source in the pinned rule only mid-run](https://github.com/aslafy-z/lookout/pull/179) (2 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(logs): jump to the oldest line, count waiting lines on Follow](https://github.com/aslafy-z/lookout/pull/177) (2 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(logs): show the full time on lines of a sparse log](https://github.com/aslafy-z/lookout/pull/176) (2 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(conditions): options for the Conditions section](https://github.com/aslafy-z/lookout/pull/205) (11 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(kube): act as another user or group, show the assumed AWS role](https://github.com/aslafy-z/lookout/pull/204) (26 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(objects): show container requests and limits on their rows](https://github.com/aslafy-z/lookout/pull/203) (38 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(tabs): swipe past a disabled tab](https://github.com/aslafy-z/lookout/pull/202) (59 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(onboarding): first run and add-cluster wizard options](https://github.com/aslafy-z/lookout/pull/201) (1 hour ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(helm): link a release&apos;s storage Secret or ConfigMap to it](https://github.com/aslafy-z/lookout/pull/200) (1 hour ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(alerts): options for alert colors by severity](https://github.com/aslafy-z/lookout/pull/199) (1 hour ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(objects): draw only the start of a huge value](https://github.com/aslafy-z/lookout/pull/198) (1 hour ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(search): suggestions replace the word being typed](https://github.com/aslafy-z/lookout/pull/197) (1 hour ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(navigation): material 3 predictive back on pages and panes](https://github.com/aslafy-z/lookout/pull/196) (1 hour ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
 ## Recent stars
 
-- [peteonrails/voxtype](https://github.com/peteonrails/voxtype) - Voice-to-text with push-to-talk for Wayland compositors (14 hours ago)
+- [peteonrails/voxtype](https://github.com/peteonrails/voxtype) - Voice-to-text with push-to-talk for Wayland compositors (23 hours ago)
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. (1 day ago)
 - [jordond/dfdu](https://github.com/jordond/dfdu) - A fast disk usage browser for the terminal: browse, sort and delete, with a treemap and cleanup recommendations. (1 day ago)
 - [strands-agents/box](https://github.com/strands-agents/box) - Run AI agents in a sandbox that restricts what they can execute, read, write, and reach on the network. Box combines OS isolation with default-deny Dogwood policies and credential injection that keeps secrets outside the agent. Written in Rust. Supports macOS on Apple silicon and Linux. (1 day ago)
@@ -78,7 +78,7 @@ Recently committed to:
 - [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) - Operator to streamline renovate executions in Kubernetes (2 days ago)
 - [jlruedab/clifr](https://github.com/jlruedab/clifr) - clifr is a Linux System Flight Recorder (SFR) that continuously captures processes, connections, open files and system counters, then shows accurate ps, ss, lsof, top (and 30+ other) tools&apos; full-output for any point in the past; tamper-proof and with very low-overhead. (2 days ago)
 - [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) - Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. (2 days ago)
-- [anomalyco/browse](https://github.com/anomalyco/browse) - Let your AI agents use your real browser: an MCP server and a Chromium extension (5 days ago)
+- [anomalyco/browse](https://github.com/anomalyco/browse) - Let your AI agents use your real browser: an MCP server and a Chromium extension (6 days ago)
 - [A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme](https://github.com/A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme) - Dépôt de code du &quot;Dictionnaire amoureux du franco maximalisme technologique&quot; (1 week ago)
 
 [View all stars →](https://github.com/aslafy-z?tab=stars)
