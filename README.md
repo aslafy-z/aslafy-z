@@ -42,44 +42,44 @@ Recently committed to:
 
 ## Latest releases I've contributed to
 
-- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (9 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (2 days ago)
-- [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (5 days ago)
+- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (22 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (3 days ago)
+- [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (6 days ago)
 - [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (1 week ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.1.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.1.0) (2 weeks ago)
 - [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - [2026.11.3](https://github.com/aslafy-z/coreruleset-plugins-image/releases/tag/2026.11.3) (3 weeks ago)
 - [namecheap/terraform-provider-jenkins](https://github.com/namecheap/terraform-provider-jenkins) - [v1.5.0](https://github.com/namecheap/terraform-provider-jenkins/releases/tag/v1.5.0) (3 weeks ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) - [release-2026-11-18](https://github.com/aslafy-z/plein/releases/tag/release-2026-11-18) (3 weeks ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) - [release-2026-11-18](https://github.com/aslafy-z/plein/releases/tag/release-2026-11-18) (4 weeks ago)
 - [anacrolix/torrent](https://github.com/anacrolix/torrent) - [v1.62.0](https://github.com/anacrolix/torrent/releases/tag/v1.62.0) (4 weeks ago)
 - [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) - [v4.9.0](https://github.com/recloudstream/cloudstream/releases/tag/v4.9.0) (1 month ago)
 
 ## Recent pull requests
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(build): install edge and PR builds as apps of their own](https://github.com/aslafy-z/lookout/pull/233) (2 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(admission): webhooks and policies of an object on a last tab](https://github.com/aslafy-z/lookout/pull/232) (2 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(argo): list an app&apos;s orphans on its Resources tab](https://github.com/aslafy-z/lookout/pull/231) (2 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(argo): rework an app&apos;s Overview around its tab and last sync](https://github.com/aslafy-z/lookout/pull/230) (2 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(notice): fill notices with their tone, one anatomy](https://github.com/aslafy-z/lookout/pull/229) (2 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(machines): chart what node-exporter tells of a machine](https://github.com/aslafy-z/lookout/pull/228) (2 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(argo): an app&apos;s resources on their own tab, one row each](https://github.com/aslafy-z/lookout/pull/227) (2 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(metrics): finer windows, scrub and zoom on charts and logs](https://github.com/aslafy-z/lookout/pull/226) (2 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(demo): a busy Argo CD app behind the demo_busy extra](https://github.com/aslafy-z/lookout/pull/225) (2 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(metrics): draw a ceiling only within reach of the peak](https://github.com/aslafy-z/lookout/pull/224) (2 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(build): install edge and PR builds as apps of their own](https://github.com/aslafy-z/lookout/pull/233) (3 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(admission): webhooks and policies of an object on a last tab](https://github.com/aslafy-z/lookout/pull/232) (3 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(argo): list an app&apos;s orphans on its Resources tab](https://github.com/aslafy-z/lookout/pull/231) (3 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(argo): rework an app&apos;s Overview around its tab and last sync](https://github.com/aslafy-z/lookout/pull/230) (3 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(notice): fill notices with their tone, one anatomy](https://github.com/aslafy-z/lookout/pull/229) (3 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(machines): chart what node-exporter tells of a machine](https://github.com/aslafy-z/lookout/pull/228) (3 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(argo): an app&apos;s resources on their own tab, one row each](https://github.com/aslafy-z/lookout/pull/227) (3 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(metrics): finer windows, scrub and zoom on charts and logs](https://github.com/aslafy-z/lookout/pull/226) (3 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(demo): a busy Argo CD app behind the demo_busy extra](https://github.com/aslafy-z/lookout/pull/225) (3 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(metrics): draw a ceiling only within reach of the peak](https://github.com/aslafy-z/lookout/pull/224) (3 days ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
 ## Recent stars
 
-- [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) - The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale &amp; LAN. (1 day ago)
-- [slatedb/slatedb-etcd](https://github.com/slatedb/slatedb-etcd) - Experimental etcd v3 service built with Raft and SlateDB (1 day ago)
-- [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) - Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. (1 day ago)
-- [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) - The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu (1 day ago)
+- [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) - The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale &amp; LAN. (2 days ago)
+- [slatedb/slatedb-etcd](https://github.com/slatedb/slatedb-etcd) - Experimental etcd v3 service built with Raft and SlateDB (2 days ago)
+- [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) - Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. (2 days ago)
+- [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) - The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu (2 days ago)
 - [peteonrails/voxtype](https://github.com/peteonrails/voxtype) - Voice-to-text with push-to-talk for Wayland compositors (4 days ago)
-- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. (4 days ago)
-- [jordond/dfdu](https://github.com/jordond/dfdu) - A fast disk usage browser for the terminal: browse, sort and delete, with a treemap and cleanup recommendations. (4 days ago)
-- [strands-agents/box](https://github.com/strands-agents/box) - Run AI agents in a sandbox that restricts what they can execute, read, write, and reach on the network. Box combines OS isolation with default-deny Dogwood policies and credential injection that keeps secrets outside the agent. Written in Rust. Supports macOS on Apple silicon and Linux. (4 days ago)
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. (5 days ago)
+- [jordond/dfdu](https://github.com/jordond/dfdu) - A fast disk usage browser for the terminal: browse, sort and delete, with a treemap and cleanup recommendations. (5 days ago)
+- [strands-agents/box](https://github.com/strands-agents/box) - Run AI agents in a sandbox that restricts what they can execute, read, write, and reach on the network. Box combines OS isolation with default-deny Dogwood policies and credential injection that keeps secrets outside the agent. Written in Rust. Supports macOS on Apple silicon and Linux. (5 days ago)
 - [dropshelf/dropshelf](https://github.com/dropshelf/dropshelf) - dropshelf - one shelf for your agents&apos; artifacts (5 days ago)
-- [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) - Operator to streamline renovate executions in Kubernetes (5 days ago)
+- [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) - Operator to streamline renovate executions in Kubernetes (6 days ago)
 
 [View all stars →](https://github.com/aslafy-z?tab=stars)
 
