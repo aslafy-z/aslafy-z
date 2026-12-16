@@ -29,9 +29,9 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 
 Recently committed to:
 
-- [aslafy-z/telltaledns-qlog-scrub](https://github.com/aslafy-z/telltaledns-qlog-scrub) - Remove a domain&apos;s rows from TelltaleDNS query-log segments (5 days ago)
-- [aslafy-z/proton-drive-webdav-image](https://github.com/aslafy-z/proton-drive-webdav-image) - Container image of rclone-proton-drive-webdav, a WebDAV gateway on Proton&apos;s official Drive SDK (5 days ago)
-- [aslafy-z/athanor-images](https://github.com/aslafy-z/athanor-images) - Container images for Athanor (u2p-node, the U2P indexer and curator node on Nostr), its curator and Tor, built daily from upstream (6 days ago)
+- [aslafy-z/telltaledns-qlog-scrub](https://github.com/aslafy-z/telltaledns-qlog-scrub) - Remove a domain&apos;s rows from TelltaleDNS query-log segments (6 days ago)
+- [aslafy-z/proton-drive-webdav-image](https://github.com/aslafy-z/proton-drive-webdav-image) - Container image of rclone-proton-drive-webdav, a WebDAV gateway on Proton&apos;s official Drive SDK (6 days ago)
+- [aslafy-z/athanor-images](https://github.com/aslafy-z/athanor-images) - Container images for Athanor (u2p-node, the U2P indexer and curator node on Nostr), its curator and Tor, built daily from upstream (1 week ago)
 - [aslafy-z/remarkable-apps](https://github.com/aslafy-z/remarkable-apps) - AppLoad apps, tooling and notes for the reMarkable 2 (1 week ago)
 - [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) - The app for watching your Streamline library on Android TV, desktop and the web, and the Rust HLS engine that streams it, transcoding with ffmpeg and VAAPI. (1 week ago)
 - [jellyfin/jellyfin-web](https://github.com/jellyfin/jellyfin-web) - The Free Software Media System - Official Web Client (1 week ago)
@@ -42,9 +42,9 @@ Recently committed to:
 
 ## Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (1 day ago)
+- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (9 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (2 days ago)
 - [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (5 days ago)
-- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.11.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.11.0) (1 week ago)
 - [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (1 week ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.1.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.1.0) (2 weeks ago)
 - [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - [2026.11.3](https://github.com/aslafy-z/coreruleset-plugins-image/releases/tag/2026.11.3) (3 weeks ago)
@@ -55,7 +55,7 @@ Recently committed to:
 
 ## Recent pull requests
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(build): install edge and PR builds as apps of their own](https://github.com/aslafy-z/lookout/pull/233) (1 day ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(build): install edge and PR builds as apps of their own](https://github.com/aslafy-z/lookout/pull/233) (2 days ago)
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(admission): webhooks and policies of an object on a last tab](https://github.com/aslafy-z/lookout/pull/232) (2 days ago)
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(argo): list an app&apos;s orphans on its Resources tab](https://github.com/aslafy-z/lookout/pull/231) (2 days ago)
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(argo): rework an app&apos;s Overview around its tab and last sync](https://github.com/aslafy-z/lookout/pull/230) (2 days ago)
@@ -74,12 +74,12 @@ Recently committed to:
 - [slatedb/slatedb-etcd](https://github.com/slatedb/slatedb-etcd) - Experimental etcd v3 service built with Raft and SlateDB (1 day ago)
 - [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) - Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. (1 day ago)
 - [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) - The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu (1 day ago)
-- [peteonrails/voxtype](https://github.com/peteonrails/voxtype) - Voice-to-text with push-to-talk for Wayland compositors (3 days ago)
-- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. (3 days ago)
+- [peteonrails/voxtype](https://github.com/peteonrails/voxtype) - Voice-to-text with push-to-talk for Wayland compositors (4 days ago)
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. (4 days ago)
 - [jordond/dfdu](https://github.com/jordond/dfdu) - A fast disk usage browser for the terminal: browse, sort and delete, with a treemap and cleanup recommendations. (4 days ago)
 - [strands-agents/box](https://github.com/strands-agents/box) - Run AI agents in a sandbox that restricts what they can execute, read, write, and reach on the network. Box combines OS isolation with default-deny Dogwood policies and credential injection that keeps secrets outside the agent. Written in Rust. Supports macOS on Apple silicon and Linux. (4 days ago)
-- [dropshelf/dropshelf](https://github.com/dropshelf/dropshelf) - dropshelf - one shelf for your agents&apos; artifacts (4 days ago)
-- [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) - Operator to streamline renovate executions in Kubernetes (4 days ago)
+- [dropshelf/dropshelf](https://github.com/dropshelf/dropshelf) - dropshelf - one shelf for your agents&apos; artifacts (5 days ago)
+- [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) - Operator to streamline renovate executions in Kubernetes (5 days ago)
 
 [View all stars →](https://github.com/aslafy-z?tab=stars)
 
