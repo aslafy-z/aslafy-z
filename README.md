@@ -42,7 +42,7 @@ Recently committed to:
 
 ## Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (40 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (4 hours ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (1 day ago)
 - [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (1 week ago)
 - [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (1 week ago)
@@ -55,16 +55,16 @@ Recently committed to:
 
 ## Recent pull requests
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [perf(yaml): lay out only the lines around the screen in the editor](https://github.com/aslafy-z/lookout/pull/255) (1 hour ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [perf(yaml): color only the lines around the screen in the editor](https://github.com/aslafy-z/lookout/pull/254) (2 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(ui): health glyphs as circles with their mark (D2)](https://github.com/aslafy-z/lookout/pull/253) (3 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(ui): keep words whole at font 2.0 in field details and kind menu](https://github.com/aslafy-z/lookout/pull/252) (4 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(talos): show the memory cache and swap in Right now](https://github.com/aslafy-z/lookout/pull/251) (5 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(health): options for the health glyph colors and shapes](https://github.com/aslafy-z/lookout/pull/250) (5 hours ago)
-- [aslafy-z/aur-packages](https://github.com/aslafy-z/aur-packages) / [chore(codex-desktop-git): drop deprecated package](https://github.com/aslafy-z/aur-packages/pull/96) (5 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(charts): let a screen reader scrub a chart point by point](https://github.com/aslafy-z/lookout/pull/249) (5 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(logs): count a failure once, keep its traceback, demo stamps follow](https://github.com/aslafy-z/lookout/pull/248) (6 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(ui): make every status pill gray, its glyph telling the state](https://github.com/aslafy-z/lookout/pull/247) (7 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(logs): options for one picker of a log&apos;s run and window](https://github.com/aslafy-z/lookout/pull/256) (3 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [perf(yaml): lay out only the lines around the screen in the editor](https://github.com/aslafy-z/lookout/pull/255) (4 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [perf(yaml): color only the lines around the screen in the editor](https://github.com/aslafy-z/lookout/pull/254) (6 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(ui): health glyphs as circles with their mark (D2)](https://github.com/aslafy-z/lookout/pull/253) (7 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(ui): keep words whole at font 2.0 in field details and kind menu](https://github.com/aslafy-z/lookout/pull/252) (8 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(talos): show the memory cache and swap in Right now](https://github.com/aslafy-z/lookout/pull/251) (9 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(health): options for the health glyph colors and shapes](https://github.com/aslafy-z/lookout/pull/250) (9 hours ago)
+- [aslafy-z/aur-packages](https://github.com/aslafy-z/aur-packages) / [chore(codex-desktop-git): drop deprecated package](https://github.com/aslafy-z/aur-packages/pull/96) (9 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(charts): let a screen reader scrub a chart point by point](https://github.com/aslafy-z/lookout/pull/249) (9 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(logs): count a failure once, keep its traceback, demo stamps follow](https://github.com/aslafy-z/lookout/pull/248) (10 hours ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
@@ -75,11 +75,11 @@ Recently committed to:
 - [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) - Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. (3 days ago)
 - [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) - The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu (3 days ago)
 - [peteonrails/voxtype](https://github.com/peteonrails/voxtype) - Voice-to-text with push-to-talk for Wayland compositors (5 days ago)
-- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. (5 days ago)
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. (6 days ago)
 - [jordond/dfdu](https://github.com/jordond/dfdu) - A fast disk usage browser for the terminal: browse, sort and delete, with a treemap and cleanup recommendations. (6 days ago)
 - [strands-agents/box](https://github.com/strands-agents/box) - Run AI agents in a sandbox that restricts what they can execute, read, write, and reach on the network. Box combines OS isolation with default-deny Dogwood policies and credential injection that keeps secrets outside the agent. Written in Rust. Supports macOS on Apple silicon and Linux. (6 days ago)
 - [dropshelf/dropshelf](https://github.com/dropshelf/dropshelf) - dropshelf - one shelf for your agents&apos; artifacts (6 days ago)
-- [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) - Operator to streamline renovate executions in Kubernetes (6 days ago)
+- [mogenius/renovate-operator](https://github.com/mogenius/renovate-operator) - Operator to streamline renovate executions in Kubernetes (1 week ago)
 
 [View all stars →](https://github.com/aslafy-z?tab=stars)
 
