@@ -42,8 +42,8 @@ Recently committed to:
 
 ## Latest releases I've contributed to
 
-- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (22 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (3 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (1 hour ago)
+- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (1 day ago)
 - [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (6 days ago)
 - [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (1 week ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.1.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.1.0) (2 weeks ago)
@@ -55,16 +55,16 @@ Recently committed to:
 
 ## Recent pull requests
 
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(yaml): describe the field of a line in the YAML tab and editor](https://github.com/aslafy-z/lookout/pull/237) (2 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(schema): find the field a line of YAML stands for](https://github.com/aslafy-z/lookout/pull/236) (2 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(demo): serve the upstream schemas of CRDs and built-in groups](https://github.com/aslafy-z/lookout/pull/235) (2 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(metrics): name the day of a chart reading over several days](https://github.com/aslafy-z/lookout/pull/234) (3 hours ago)
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(build): install edge and PR builds as apps of their own](https://github.com/aslafy-z/lookout/pull/233) (3 days ago)
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(admission): webhooks and policies of an object on a last tab](https://github.com/aslafy-z/lookout/pull/232) (3 days ago)
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(argo): list an app&apos;s orphans on its Resources tab](https://github.com/aslafy-z/lookout/pull/231) (3 days ago)
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(argo): rework an app&apos;s Overview around its tab and last sync](https://github.com/aslafy-z/lookout/pull/230) (3 days ago)
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(notice): fill notices with their tone, one anatomy](https://github.com/aslafy-z/lookout/pull/229) (3 days ago)
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(machines): chart what node-exporter tells of a machine](https://github.com/aslafy-z/lookout/pull/228) (3 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(argo): an app&apos;s resources on their own tab, one row each](https://github.com/aslafy-z/lookout/pull/227) (3 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(metrics): finer windows, scrub and zoom on charts and logs](https://github.com/aslafy-z/lookout/pull/226) (3 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(demo): a busy Argo CD app behind the demo_busy extra](https://github.com/aslafy-z/lookout/pull/225) (3 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(metrics): draw a ceiling only within reach of the peak](https://github.com/aslafy-z/lookout/pull/224) (3 days ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
