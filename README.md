@@ -42,7 +42,7 @@ Recently committed to:
 
 ## Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (23 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (1 day ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (2 days ago)
 - [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (1 week ago)
 - [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (1 week ago)
@@ -55,7 +55,7 @@ Recently committed to:
 
 ## Recent pull requests
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(logs): options for one picker of a log&apos;s run and window](https://github.com/aslafy-z/lookout/pull/256) (22 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(logs): options for one picker of a log&apos;s run and window](https://github.com/aslafy-z/lookout/pull/256) (1 day ago)
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [perf(yaml): lay out only the lines around the screen in the editor](https://github.com/aslafy-z/lookout/pull/255) (1 day ago)
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [perf(yaml): color only the lines around the screen in the editor](https://github.com/aslafy-z/lookout/pull/254) (1 day ago)
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(ui): health glyphs as circles with their mark (D2)](https://github.com/aslafy-z/lookout/pull/253) (1 day ago)
@@ -70,14 +70,14 @@ Recently committed to:
 
 ## Recent stars
 
-- [storytold/pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust (48 minutes ago)
-- [home-operations/kritika](https://github.com/home-operations/kritika) - Repository-aware AI pull request reviewer for GitHub, Forgejo, Gitea and GitLab (5 hours ago)
+- [storytold/pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust (5 hours ago)
+- [home-operations/kritika](https://github.com/home-operations/kritika) - Repository-aware AI pull request reviewer for GitHub, Forgejo, Gitea and GitLab (9 hours ago)
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) - The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale &amp; LAN. (4 days ago)
 - [slatedb/slatedb-etcd](https://github.com/slatedb/slatedb-etcd) - Experimental etcd v3 service built with Raft and SlateDB (4 days ago)
 - [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) - Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. (4 days ago)
 - [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) - The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu (4 days ago)
 - [peteonrails/voxtype](https://github.com/peteonrails/voxtype) - Voice-to-text with push-to-talk for Wayland compositors (6 days ago)
-- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. (6 days ago)
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. (1 week ago)
 - [jordond/dfdu](https://github.com/jordond/dfdu) - A fast disk usage browser for the terminal: browse, sort and delete, with a treemap and cleanup recommendations. (1 week ago)
 - [strands-agents/box](https://github.com/strands-agents/box) - Run AI agents in a sandbox that restricts what they can execute, read, write, and reach on the network. Box combines OS isolation with default-deny Dogwood policies and credential injection that keeps secrets outside the agent. Written in Rust. Supports macOS on Apple silicon and Linux. (1 week ago)
 
