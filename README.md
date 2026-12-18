@@ -42,8 +42,8 @@ Recently committed to:
 
 ## Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (4 hours ago)
-- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (1 day ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (9 hours ago)
+- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (2 days ago)
 - [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (1 week ago)
 - [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (1 week ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.1.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.1.0) (2 weeks ago)
@@ -55,16 +55,16 @@ Recently committed to:
 
 ## Recent pull requests
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(logs): options for one picker of a log&apos;s run and window](https://github.com/aslafy-z/lookout/pull/256) (3 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [perf(yaml): lay out only the lines around the screen in the editor](https://github.com/aslafy-z/lookout/pull/255) (4 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [perf(yaml): color only the lines around the screen in the editor](https://github.com/aslafy-z/lookout/pull/254) (6 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(ui): health glyphs as circles with their mark (D2)](https://github.com/aslafy-z/lookout/pull/253) (7 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(ui): keep words whole at font 2.0 in field details and kind menu](https://github.com/aslafy-z/lookout/pull/252) (8 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(talos): show the memory cache and swap in Right now](https://github.com/aslafy-z/lookout/pull/251) (9 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(health): options for the health glyph colors and shapes](https://github.com/aslafy-z/lookout/pull/250) (9 hours ago)
-- [aslafy-z/aur-packages](https://github.com/aslafy-z/aur-packages) / [chore(codex-desktop-git): drop deprecated package](https://github.com/aslafy-z/aur-packages/pull/96) (9 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(charts): let a screen reader scrub a chart point by point](https://github.com/aslafy-z/lookout/pull/249) (9 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(logs): count a failure once, keep its traceback, demo stamps follow](https://github.com/aslafy-z/lookout/pull/248) (10 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(logs): options for one picker of a log&apos;s run and window](https://github.com/aslafy-z/lookout/pull/256) (8 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [perf(yaml): lay out only the lines around the screen in the editor](https://github.com/aslafy-z/lookout/pull/255) (10 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [perf(yaml): color only the lines around the screen in the editor](https://github.com/aslafy-z/lookout/pull/254) (11 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(ui): health glyphs as circles with their mark (D2)](https://github.com/aslafy-z/lookout/pull/253) (12 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(ui): keep words whole at font 2.0 in field details and kind menu](https://github.com/aslafy-z/lookout/pull/252) (13 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(talos): show the memory cache and swap in Right now](https://github.com/aslafy-z/lookout/pull/251) (14 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(health): options for the health glyph colors and shapes](https://github.com/aslafy-z/lookout/pull/250) (14 hours ago)
+- [aslafy-z/aur-packages](https://github.com/aslafy-z/aur-packages) / [chore(codex-desktop-git): drop deprecated package](https://github.com/aslafy-z/aur-packages/pull/96) (15 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(charts): let a screen reader scrub a chart point by point](https://github.com/aslafy-z/lookout/pull/249) (15 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(logs): count a failure once, keep its traceback, demo stamps follow](https://github.com/aslafy-z/lookout/pull/248) (15 hours ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
