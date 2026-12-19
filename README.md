@@ -42,10 +42,10 @@ Recently committed to:
 
 ## Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (4 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (9 hours ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (3 days ago)
 - [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (1 week ago)
-- [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (1 week ago)
+- [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (2 weeks ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.1.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.1.0) (2 weeks ago)
 - [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - [2026.11.3](https://github.com/aslafy-z/coreruleset-plugins-image/releases/tag/2026.11.3) (3 weeks ago)
 - [namecheap/terraform-provider-jenkins](https://github.com/namecheap/terraform-provider-jenkins) - [v1.5.0](https://github.com/namecheap/terraform-provider-jenkins/releases/tag/v1.5.0) (4 weeks ago)
@@ -55,23 +55,23 @@ Recently committed to:
 
 ## Recent pull requests
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(nav): animate the tab icons on press and when a tab opens](https://github.com/aslafy-z/lookout/pull/259) (5 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(machines): warn on a machine only for its own trouble, not its pods](https://github.com/aslafy-z/lookout/pull/258) (5 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(search): where search lives and a catalog of kinds (SR1 study)](https://github.com/aslafy-z/lookout/pull/257) (7 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(nav): animate the tab icons on press and when a tab opens](https://github.com/aslafy-z/lookout/pull/259) (10 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(machines): warn on a machine only for its own trouble, not its pods](https://github.com/aslafy-z/lookout/pull/258) (10 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(search): where search lives and a catalog of kinds (SR1 study)](https://github.com/aslafy-z/lookout/pull/257) (12 hours ago)
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(logs): options for one picker of a log&apos;s run and window](https://github.com/aslafy-z/lookout/pull/256) (1 day ago)
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [perf(yaml): lay out only the lines around the screen in the editor](https://github.com/aslafy-z/lookout/pull/255) (1 day ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [perf(yaml): color only the lines around the screen in the editor](https://github.com/aslafy-z/lookout/pull/254) (1 day ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(ui): health glyphs as circles with their mark (D2)](https://github.com/aslafy-z/lookout/pull/253) (1 day ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(ui): keep words whole at font 2.0 in field details and kind menu](https://github.com/aslafy-z/lookout/pull/252) (1 day ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(talos): show the memory cache and swap in Right now](https://github.com/aslafy-z/lookout/pull/251) (1 day ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(health): options for the health glyph colors and shapes](https://github.com/aslafy-z/lookout/pull/250) (1 day ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [perf(yaml): color only the lines around the screen in the editor](https://github.com/aslafy-z/lookout/pull/254) (2 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(ui): health glyphs as circles with their mark (D2)](https://github.com/aslafy-z/lookout/pull/253) (2 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(ui): keep words whole at font 2.0 in field details and kind menu](https://github.com/aslafy-z/lookout/pull/252) (2 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(talos): show the memory cache and swap in Right now](https://github.com/aslafy-z/lookout/pull/251) (2 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(health): options for the health glyph colors and shapes](https://github.com/aslafy-z/lookout/pull/250) (2 days ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
 ## Recent stars
 
-- [storytold/pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust (18 hours ago)
-- [home-operations/kritika](https://github.com/home-operations/kritika) - Repository-aware AI pull request reviewer for GitHub, Forgejo, Gitea and GitLab (23 hours ago)
+- [storytold/pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust (23 hours ago)
+- [home-operations/kritika](https://github.com/home-operations/kritika) - Repository-aware AI pull request reviewer for GitHub, Forgejo, Gitea and GitLab (1 day ago)
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) - The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale &amp; LAN. (5 days ago)
 - [slatedb/slatedb-etcd](https://github.com/slatedb/slatedb-etcd) - Experimental etcd v3 service built with Raft and SlateDB (5 days ago)
 - [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) - Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. (5 days ago)
