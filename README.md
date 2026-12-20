@@ -29,7 +29,7 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 
 Recently committed to:
 
-- [aslafy-z/homie-dns](https://github.com/aslafy-z/homie-dns) - Pick the DNS server your Android TV uses, with the remote. A tiny DNS-only VPN: router DNS (IPv4 only), Cloudflare, Quad9, AdGuard or your own, over DNS, DoT or DoH. (now)
+- [aslafy-z/homie-dns](https://github.com/aslafy-z/homie-dns) - Pick the DNS server your Android TV uses, with the remote. A tiny DNS-only VPN: router DNS (IPv4 only), Cloudflare, Quad9, AdGuard or your own, over DNS, DoT or DoH. (3 hours ago)
 - [aslafy-z/telltaledns-qlog-scrub](https://github.com/aslafy-z/telltaledns-qlog-scrub) - Remove a domain&apos;s rows from TelltaleDNS query-log segments (1 week ago)
 - [aslafy-z/proton-drive-webdav-image](https://github.com/aslafy-z/proton-drive-webdav-image) - Container image of rclone-proton-drive-webdav, a WebDAV gateway on Proton&apos;s official Drive SDK (1 week ago)
 - [aslafy-z/athanor-images](https://github.com/aslafy-z/athanor-images) - Container images for Athanor (u2p-node, the U2P indexer and curator node on Nostr), its curator and Tor, built daily from upstream (1 week ago)
@@ -42,7 +42,7 @@ Recently committed to:
 
 ## Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (19 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (1 day ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (4 days ago)
 - [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (1 week ago)
 - [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (2 weeks ago)
@@ -55,9 +55,9 @@ Recently committed to:
 
 ## Recent pull requests
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(nav): animate the tab icons on press and when a tab opens](https://github.com/aslafy-z/lookout/pull/259) (20 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(machines): warn on a machine only for its own trouble, not its pods](https://github.com/aslafy-z/lookout/pull/258) (21 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(search): where search lives and a catalog of kinds (SR1 study)](https://github.com/aslafy-z/lookout/pull/257) (23 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(nav): animate the tab icons on press and when a tab opens](https://github.com/aslafy-z/lookout/pull/259) (1 day ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(machines): warn on a machine only for its own trouble, not its pods](https://github.com/aslafy-z/lookout/pull/258) (1 day ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(search): where search lives and a catalog of kinds (SR1 study)](https://github.com/aslafy-z/lookout/pull/257) (1 day ago)
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(logs): options for one picker of a log&apos;s run and window](https://github.com/aslafy-z/lookout/pull/256) (2 days ago)
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [perf(yaml): lay out only the lines around the screen in the editor](https://github.com/aslafy-z/lookout/pull/255) (2 days ago)
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [perf(yaml): color only the lines around the screen in the editor](https://github.com/aslafy-z/lookout/pull/254) (2 days ago)
@@ -70,16 +70,16 @@ Recently committed to:
 
 ## Recent stars
 
-- [jolabs40/TVSlim](https://github.com/jolabs40/TVSlim) - Debloat Android TV &amp; Google TV without root: disable ads, telemetry and bloatware from Windows, every change undoable. TCL, Philips, NVIDIA Shield, Xiaomi… Free and open source. (10 hours ago)
+- [githubnext/projections](https://github.com/githubnext/projections) - Review code changes (without reviewing code) (11 minutes ago)
+- [jolabs40/TVSlim](https://github.com/jolabs40/TVSlim) - Debloat Android TV &amp; Google TV without root: disable ads, telemetry and bloatware from Windows, every change undoable. TCL, Philips, NVIDIA Shield, Xiaomi… Free and open source. (18 hours ago)
 - [storytold/pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust (1 day ago)
 - [home-operations/kritika](https://github.com/home-operations/kritika) - Repository-aware AI pull request reviewer for GitHub, Forgejo, Gitea and GitLab (1 day ago)
-- [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) - The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale &amp; LAN. (5 days ago)
-- [slatedb/slatedb-etcd](https://github.com/slatedb/slatedb-etcd) - Experimental etcd v3 service built with Raft and SlateDB (5 days ago)
-- [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) - Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. (5 days ago)
-- [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) - The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu (5 days ago)
+- [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) - The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale &amp; LAN. (6 days ago)
+- [slatedb/slatedb-etcd](https://github.com/slatedb/slatedb-etcd) - Experimental etcd v3 service built with Raft and SlateDB (6 days ago)
+- [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) - Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. (6 days ago)
+- [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) - The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu (6 days ago)
 - [peteonrails/voxtype](https://github.com/peteonrails/voxtype) - Voice-to-text with push-to-talk for Wayland compositors (1 week ago)
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. (1 week ago)
-- [jordond/dfdu](https://github.com/jordond/dfdu) - A fast disk usage browser for the terminal: browse, sort and delete, with a treemap and cleanup recommendations. (1 week ago)
 
 [View all stars →](https://github.com/aslafy-z?tab=stars)
 
