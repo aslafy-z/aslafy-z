@@ -29,6 +29,8 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 
 Recently committed to:
 
+- [aslafy-z/promfana](https://github.com/aslafy-z/promfana) - Redirect Prometheus alert links to Grafana Explore, with stock nginx + njs (15 hours ago)
+- [aslafy-z/wiki-masters-companion](https://github.com/aslafy-z/wiki-masters-companion) - GNOME tray companion for Wiki Masters packs: counter and compact Chrome window, no automation (15 hours ago)
 - [aslafy-z/homie-dns](https://github.com/aslafy-z/homie-dns) - Pick the DNS server your Android TV uses, with the remote. A tiny DNS-only VPN: router DNS (IPv4 only), Cloudflare, Quad9, AdGuard or your own, over DNS, DoT or DoH. (1 day ago)
 - [aslafy-z/proton-drive-webdav-image](https://github.com/aslafy-z/proton-drive-webdav-image) - Container image of rclone-proton-drive-webdav, a WebDAV gateway on Proton&apos;s official Drive SDK (1 week ago)
 - [aslafy-z/telltaledns-qlog-scrub](https://github.com/aslafy-z/telltaledns-qlog-scrub) - Remove a domain&apos;s rows from TelltaleDNS query-log segments (1 week ago)
@@ -37,14 +39,12 @@ Recently committed to:
 - [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) - The app for watching your Streamline library on Android TV, desktop and the web, and the Rust HLS engine that streams it, transcoding with ffmpeg and VAAPI. (1 week ago)
 - [jellyfin/jellyfin-web](https://github.com/jellyfin/jellyfin-web) - The Free Software Media System - Official Web Client (2 weeks ago)
 - [cloudnativelabs/kube-router](https://github.com/cloudnativelabs/kube-router) - Kube-router, a turnkey solution for Kubernetes networking. (3 weeks ago)
-- [kubernetes-sigs/kro](https://github.com/kubernetes-sigs/kro) - kro | Kube Resource Orchestrator (3 weeks ago)
-- [metabrainz/musicbrainz-server](https://github.com/metabrainz/musicbrainz-server) - Server for the MusicBrainz project (website, API, database tools) (3 weeks ago)
 
 ## Latest releases I've contributed to
 
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.2.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.2.0) (14 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (2 days ago)
-- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (5 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (57 minutes ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.2.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.2.0) (1 day ago)
+- [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (6 days ago)
 - [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (1 week ago)
 - [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (2 weeks ago)
 - [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - [2026.11.3](https://github.com/aslafy-z/coreruleset-plugins-image/releases/tag/2026.11.3) (3 weeks ago)
@@ -55,31 +55,31 @@ Recently committed to:
 
 ## Recent pull requests
 
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(alerts): keep red for critical alerts, told on their object](https://github.com/aslafy-z/lookout/pull/268) (37 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(objects): show conditions as a table that folds what is fine](https://github.com/aslafy-z/lookout/pull/267) (59 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(demo): give each Helm revision its own age](https://github.com/aslafy-z/lookout/pull/266) (2 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(objects): unpack a gzip value of a ConfigMap or a Secret](https://github.com/aslafy-z/lookout/pull/265) (2 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(admission): tell a CronJob whose pods a down webhook turns away](https://github.com/aslafy-z/lookout/pull/264) (2 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(objects): tell owners, claim fills and Flux resources on pages](https://github.com/aslafy-z/lookout/pull/262) (2 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(demo): answer scale checks and refuse what a down webhook would](https://github.com/aslafy-z/lookout/pull/261) (3 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(yaml): keep the editor where a person scrolled it](https://github.com/aslafy-z/lookout/pull/260) (3 hours ago)
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(nav): animate the tab icons on press and when a tab opens](https://github.com/aslafy-z/lookout/pull/259) (2 days ago)
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(machines): warn on a machine only for its own trouble, not its pods](https://github.com/aslafy-z/lookout/pull/258) (2 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(search): where search lives and a catalog of kinds (SR1 study)](https://github.com/aslafy-z/lookout/pull/257) (2 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(logs): options for one picker of a log&apos;s run and window](https://github.com/aslafy-z/lookout/pull/256) (3 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [perf(yaml): lay out only the lines around the screen in the editor](https://github.com/aslafy-z/lookout/pull/255) (3 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [perf(yaml): color only the lines around the screen in the editor](https://github.com/aslafy-z/lookout/pull/254) (3 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(ui): health glyphs as circles with their mark (D2)](https://github.com/aslafy-z/lookout/pull/253) (3 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(ui): keep words whole at font 2.0 in field details and kind menu](https://github.com/aslafy-z/lookout/pull/252) (4 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(talos): show the memory cache and swap in Right now](https://github.com/aslafy-z/lookout/pull/251) (4 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [design(health): options for the health glyph colors and shapes](https://github.com/aslafy-z/lookout/pull/250) (4 days ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
 ## Recent stars
 
+- [emberian/swarmholler](https://github.com/emberian/swarmholler) - Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI. (3 hours ago)
 - [githubnext/projections](https://github.com/githubnext/projections) - Review code changes (without reviewing code) (1 day ago)
-- [jolabs40/TVSlim](https://github.com/jolabs40/TVSlim) - Debloat Android TV &amp; Google TV without root: disable ads, telemetry and bloatware from Windows, every change undoable. TCL, Philips, NVIDIA Shield, Xiaomi… Free and open source. (1 day ago)
-- [storytold/pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust (2 days ago)
+- [jolabs40/TVSlim](https://github.com/jolabs40/TVSlim) - Debloat Android TV &amp; Google TV without root: disable ads, telemetry and bloatware from Windows, every change undoable. TCL, Philips, NVIDIA Shield, Xiaomi… Free and open source. (2 days ago)
+- [storytold/pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust (3 days ago)
 - [home-operations/kritika](https://github.com/home-operations/kritika) - Repository-aware AI pull request reviewer for GitHub, Forgejo, Gitea and GitLab (3 days ago)
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) - The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale &amp; LAN. (1 week ago)
 - [slatedb/slatedb-etcd](https://github.com/slatedb/slatedb-etcd) - Experimental etcd v3 service built with Raft and SlateDB (1 week ago)
 - [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) - Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. (1 week ago)
 - [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) - The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu (1 week ago)
 - [peteonrails/voxtype](https://github.com/peteonrails/voxtype) - Voice-to-text with push-to-talk for Wayland compositors (1 week ago)
-- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. (1 week ago)
 
 [View all stars →](https://github.com/aslafy-z?tab=stars)
 
