@@ -29,11 +29,11 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 
 Recently committed to:
 
-- [aslafy-z/promfana](https://github.com/aslafy-z/promfana) - Redirect Prometheus alert links to Grafana Explore, with stock nginx + njs (15 hours ago)
-- [aslafy-z/wiki-masters-companion](https://github.com/aslafy-z/wiki-masters-companion) - GNOME tray companion for Wiki Masters packs: counter and compact Chrome window, no automation (15 hours ago)
+- [aslafy-z/promfana](https://github.com/aslafy-z/promfana) - Redirect Prometheus alert links to Grafana Explore, with stock nginx + njs (20 hours ago)
+- [aslafy-z/wiki-masters-companion](https://github.com/aslafy-z/wiki-masters-companion) - GNOME tray companion for Wiki Masters packs: counter and compact Chrome window, no automation (20 hours ago)
 - [aslafy-z/homie-dns](https://github.com/aslafy-z/homie-dns) - Pick the DNS server your Android TV uses, with the remote. A tiny DNS-only VPN: router DNS (IPv4 only), Cloudflare, Quad9, AdGuard or your own, over DNS, DoT or DoH. (1 day ago)
-- [aslafy-z/proton-drive-webdav-image](https://github.com/aslafy-z/proton-drive-webdav-image) - Container image of rclone-proton-drive-webdav, a WebDAV gateway on Proton&apos;s official Drive SDK (1 week ago)
 - [aslafy-z/telltaledns-qlog-scrub](https://github.com/aslafy-z/telltaledns-qlog-scrub) - Remove a domain&apos;s rows from TelltaleDNS query-log segments (1 week ago)
+- [aslafy-z/proton-drive-webdav-image](https://github.com/aslafy-z/proton-drive-webdav-image) - Container image of rclone-proton-drive-webdav, a WebDAV gateway on Proton&apos;s official Drive SDK (1 week ago)
 - [aslafy-z/athanor-images](https://github.com/aslafy-z/athanor-images) - Container images for Athanor (u2p-node, the U2P indexer and curator node on Nostr), its curator and Tor, built daily from upstream (1 week ago)
 - [aslafy-z/remarkable-apps](https://github.com/aslafy-z/remarkable-apps) - AppLoad apps, tooling and notes for the reMarkable 2 (1 week ago)
 - [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) - The app for watching your Streamline library on Android TV, desktop and the web, and the Rust HLS engine that streams it, transcoding with ffmpeg and VAAPI. (1 week ago)
@@ -42,7 +42,7 @@ Recently committed to:
 
 ## Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (57 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (56 minutes ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.2.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.2.0) (1 day ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (6 days ago)
 - [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (1 week ago)
@@ -55,22 +55,22 @@ Recently committed to:
 
 ## Recent pull requests
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(alerts): keep red for critical alerts, told on their object](https://github.com/aslafy-z/lookout/pull/268) (37 minutes ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(objects): show conditions as a table that folds what is fine](https://github.com/aslafy-z/lookout/pull/267) (59 minutes ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(demo): give each Helm revision its own age](https://github.com/aslafy-z/lookout/pull/266) (2 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(objects): unpack a gzip value of a ConfigMap or a Secret](https://github.com/aslafy-z/lookout/pull/265) (2 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(admission): tell a CronJob whose pods a down webhook turns away](https://github.com/aslafy-z/lookout/pull/264) (2 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(objects): tell owners, claim fills and Flux resources on pages](https://github.com/aslafy-z/lookout/pull/262) (2 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(demo): answer scale checks and refuse what a down webhook would](https://github.com/aslafy-z/lookout/pull/261) (3 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(yaml): keep the editor where a person scrolled it](https://github.com/aslafy-z/lookout/pull/260) (3 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(nav): animate the tab icons on press and when a tab opens](https://github.com/aslafy-z/lookout/pull/259) (2 days ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(machines): warn on a machine only for its own trouble, not its pods](https://github.com/aslafy-z/lookout/pull/258) (2 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(objects): fold the schema of built-in kinds, put the namespace last](https://github.com/aslafy-z/lookout/pull/285) (1 hour ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(crossplane): tell its problems in Now, pause and resume](https://github.com/aslafy-z/lookout/pull/284) (1 hour ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(objects): link every page of an object to its namespace](https://github.com/aslafy-z/lookout/pull/283) (1 hour ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(crossplane): tell what a composite is made of and what holds it back](https://github.com/aslafy-z/lookout/pull/282) (1 hour ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(onboarding): open on a welcome, then the clusters found in the file](https://github.com/aslafy-z/lookout/pull/281) (2 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(ui): let a scrolling screenshot scroll a page once](https://github.com/aslafy-z/lookout/pull/280) (2 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(search): keep recent objects in one place on Browse](https://github.com/aslafy-z/lookout/pull/279) (2 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(objects): name the Crossplane composite that made an object](https://github.com/aslafy-z/lookout/pull/278) (2 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(pods): a pod that was replaced is no trouble](https://github.com/aslafy-z/lookout/pull/277) (3 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(clusters): edit or add a cluster from the switcher](https://github.com/aslafy-z/lookout/pull/276) (3 hours ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
 ## Recent stars
 
-- [emberian/swarmholler](https://github.com/emberian/swarmholler) - Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI. (3 hours ago)
+- [emberian/swarmholler](https://github.com/emberian/swarmholler) - Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI. (8 hours ago)
 - [githubnext/projections](https://github.com/githubnext/projections) - Review code changes (without reviewing code) (1 day ago)
 - [jolabs40/TVSlim](https://github.com/jolabs40/TVSlim) - Debloat Android TV &amp; Google TV without root: disable ads, telemetry and bloatware from Windows, every change undoable. TCL, Philips, NVIDIA Shield, Xiaomi… Free and open source. (2 days ago)
 - [storytold/pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust (3 days ago)
