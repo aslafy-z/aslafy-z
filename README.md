@@ -29,10 +29,10 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 
 Recently committed to:
 
-- [aslafy-z/docker-camouwolf](https://github.com/aslafy-z/docker-camouwolf) - Camouwolf, a Chromium that looks like an ordinary device, driven over CDP, with an optional screen in a web page (4 hours ago)
-- [aslafy-z/docker-camoucat](https://github.com/aslafy-z/docker-camoucat) - camofox-browser with the latest Camoucat (Camoufox) and paste in its screen, rebuilt every day (4 hours ago)
+- [aslafy-z/docker-camouwolf](https://github.com/aslafy-z/docker-camouwolf) - Camouwolf, a Chromium that looks like an ordinary device, driven over CDP, with an optional screen in a web page (14 hours ago)
+- [aslafy-z/docker-camoucat](https://github.com/aslafy-z/docker-camoucat) - camofox-browser with the latest Camoucat (Camoufox) and paste in its screen, rebuilt every day (14 hours ago)
+- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - Run Claude Code, Codex and opencode on your own server and drive them from your phone. Sandboxed, one binary, no database. (14 hours ago)
 - [netbirdio/kubernetes-operator](https://github.com/netbirdio/kubernetes-operator) - Kubernetes operator for Netbird (1 day ago)
-- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - Run Claude Code, Codex and opencode on your own server and drive them from your phone. Sandboxed, one binary, no database. (1 day ago)
 - [aslafy-z/wiki-masters-companion](https://github.com/aslafy-z/wiki-masters-companion) - GNOME tray companion for Wiki Masters packs: counter and compact Chrome window, no automation (2 days ago)
 - [aslafy-z/promfana](https://github.com/aslafy-z/promfana) - Redirect Prometheus alert links to Grafana Explore, with stock nginx + njs (3 days ago)
 - [aslafy-z/homie-dns](https://github.com/aslafy-z/homie-dns) - Pick the DNS server your Android TV uses, with the remote. A tiny DNS-only VPN: router DNS (IPv4 only), Cloudflare, Quad9, AdGuard or your own, over DNS, DoT or DoH. (4 days ago)
@@ -42,29 +42,29 @@ Recently committed to:
 
 ## Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (5 minutes ago)
-- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - [v0.2.0](https://github.com/aslafy-z/hauth/releases/tag/v0.2.0) (21 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (1 minute ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) - [release-2026-12-24](https://github.com/aslafy-z/plein/releases/tag/release-2026-12-24) (7 hours ago)
+- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - [v0.2.0](https://github.com/aslafy-z/hauth/releases/tag/v0.2.0) (1 day ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.2.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.2.0) (3 days ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (1 week ago)
-- [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (1 week ago)
+- [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (2 weeks ago)
 - [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (2 weeks ago)
-- [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - [2026.11.3](https://github.com/aslafy-z/coreruleset-plugins-image/releases/tag/2026.11.3) (4 weeks ago)
+- [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - [2026.11.3](https://github.com/aslafy-z/coreruleset-plugins-image/releases/tag/2026.11.3) (1 month ago)
 - [namecheap/terraform-provider-jenkins](https://github.com/namecheap/terraform-provider-jenkins) - [v1.5.0](https://github.com/namecheap/terraform-provider-jenkins/releases/tag/v1.5.0) (1 month ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) - [release-2026-11-18](https://github.com/aslafy-z/plein/releases/tag/release-2026-11-18) (1 month ago)
 - [anacrolix/torrent](https://github.com/anacrolix/torrent) - [v1.62.0](https://github.com/anacrolix/torrent/releases/tag/v1.62.0) (1 month ago)
 
 ## Recent pull requests
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(objects): keep the pods of the Resources tab current](https://github.com/aslafy-z/lookout/pull/487) (34 minutes ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(search): keep the rows still when the last country answers](https://github.com/aslafy-z/plein/pull/475) (2 hours ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(route): plan no stop for a few litres unless the trip needs it](https://github.com/aslafy-z/plein/pull/474) (2 hours ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [feat(route): title a picked stop as chosen, not recommended](https://github.com/aslafy-z/plein/pull/473) (2 hours ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(search): leave no map between the search and the keyboard](https://github.com/aslafy-z/plein/pull/472) (2 hours ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [feat(route): weigh a price on a full tank in Best trade-off](https://github.com/aslafy-z/plein/pull/471) (2 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(logs): follow the next pod of a workload that has one](https://github.com/aslafy-z/lookout/pull/486) (6 hours ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(route): let a picked station take the advised stop&apos;s place](https://github.com/aslafy-z/plein/pull/470) (7 hours ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(route): give no pump the credit of a shorter road](https://github.com/aslafy-z/plein/pull/469) (7 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(search): count the resources of a Talos type](https://github.com/aslafy-z/lookout/pull/485) (8 hours ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(favorites): take the name the station has now](https://github.com/aslafy-z/plein/pull/561) (3 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(edit): open the memory limit from the card of a memory kill](https://github.com/aslafy-z/lookout/pull/700) (4 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(objects): say what a delete does to the data of the claims](https://github.com/aslafy-z/lookout/pull/699) (5 minutes ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(search): put a town first under any of its names](https://github.com/aslafy-z/plein/pull/560) (5 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(flux): say what goes with a Kustomization or a HelmRelease](https://github.com/aslafy-z/lookout/pull/698) (5 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(now): list workloads whose containers keep failing between two runs](https://github.com/aslafy-z/lookout/pull/697) (9 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(metrics): say when the data of a chart stopped](https://github.com/aslafy-z/lookout/pull/696) (13 minutes ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(route): say on the folded sheet that the stations are missing](https://github.com/aslafy-z/plein/pull/559) (14 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(argocd): open what came in with a sync of an app](https://github.com/aslafy-z/lookout/pull/695) (14 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(objects): say when a LimitRange refuses the pods of a change](https://github.com/aslafy-z/lookout/pull/694) (15 minutes ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
@@ -72,10 +72,10 @@ Recently committed to:
 
 - [spinningfactory/kloak](https://github.com/spinningfactory/kloak) - Cloud native zero trust security for AI agents run environments (2 days ago)
 - [RafPe/pod-certificate-signer](https://github.com/RafPe/pod-certificate-signer) - Kubernetes operator for PodCertificateRequests (2 days ago)
-- [emberian/swarmholler](https://github.com/emberian/swarmholler) - Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI. (2 days ago)
+- [emberian/swarmholler](https://github.com/emberian/swarmholler) - Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI. (3 days ago)
 - [githubnext/projections](https://github.com/githubnext/projections) - Review code changes (without reviewing code) (4 days ago)
-- [jolabs40/TVSlim](https://github.com/jolabs40/TVSlim) - Debloat Android TV &amp; Google TV without root: disable ads, telemetry and bloatware from Windows, every change undoable. TCL, Philips, NVIDIA Shield, Xiaomi… Free and open source. (4 days ago)
-- [storytold/pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust (5 days ago)
+- [jolabs40/TVSlim](https://github.com/jolabs40/TVSlim) - Debloat Android TV &amp; Google TV without root: disable ads, telemetry and bloatware from Windows, every change undoable. TCL, Philips, NVIDIA Shield, Xiaomi… Free and open source. (5 days ago)
+- [storytold/pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust (6 days ago)
 - [home-operations/kritika](https://github.com/home-operations/kritika) - Repository-aware AI pull request reviewer for GitHub, Forgejo, Gitea and GitLab (6 days ago)
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) - The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale &amp; LAN. (1 week ago)
 - [slatedb/slatedb-etcd](https://github.com/slatedb/slatedb-etcd) - Experimental etcd v3 service built with Raft and SlateDB (1 week ago)
