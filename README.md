@@ -29,22 +29,22 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 
 Recently committed to:
 
-- [netbirdio/kubernetes-operator](https://github.com/netbirdio/kubernetes-operator) - Kubernetes operator for Netbird (14 hours ago)
-- [aslafy-z/docker-camoucat](https://github.com/aslafy-z/docker-camoucat) - camofox-browser with the latest Camoucat (Camoufox) and paste in its screen, rebuilt every day (14 hours ago)
-- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - Run Claude Code, Codex and opencode on your own server and drive them from your phone. Sandboxed, one binary, no database. (14 hours ago)
+- [aslafy-z/docker-camouwolf](https://github.com/aslafy-z/docker-camouwolf) - Camouwolf, a Chromium that looks like an ordinary device, driven over CDP, with an optional screen in a web page (now)
+- [netbirdio/kubernetes-operator](https://github.com/netbirdio/kubernetes-operator) - Kubernetes operator for Netbird (19 hours ago)
+- [aslafy-z/docker-camoucat](https://github.com/aslafy-z/docker-camoucat) - camofox-browser with the latest Camoucat (Camoufox) and paste in its screen, rebuilt every day (19 hours ago)
+- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - Run Claude Code, Codex and opencode on your own server and drive them from your phone. Sandboxed, one binary, no database. (19 hours ago)
 - [aslafy-z/wiki-masters-companion](https://github.com/aslafy-z/wiki-masters-companion) - GNOME tray companion for Wiki Masters packs: counter and compact Chrome window, no automation (1 day ago)
 - [aslafy-z/promfana](https://github.com/aslafy-z/promfana) - Redirect Prometheus alert links to Grafana Explore, with stock nginx + njs (2 days ago)
 - [aslafy-z/homie-dns](https://github.com/aslafy-z/homie-dns) - Pick the DNS server your Android TV uses, with the remote. A tiny DNS-only VPN: router DNS (IPv4 only), Cloudflare, Quad9, AdGuard or your own, over DNS, DoT or DoH. (3 days ago)
 - [aslafy-z/proton-drive-webdav-image](https://github.com/aslafy-z/proton-drive-webdav-image) - Container image of rclone-proton-drive-webdav, a WebDAV gateway on Proton&apos;s official Drive SDK (1 week ago)
 - [aslafy-z/telltaledns-qlog-scrub](https://github.com/aslafy-z/telltaledns-qlog-scrub) - Remove a domain&apos;s rows from TelltaleDNS query-log segments (1 week ago)
 - [aslafy-z/athanor-images](https://github.com/aslafy-z/athanor-images) - Container images for Athanor (u2p-node, the U2P indexer and curator node on Nostr), its curator and Tor, built daily from upstream (2 weeks ago)
-- [aslafy-z/remarkable-apps](https://github.com/aslafy-z/remarkable-apps) - AppLoad apps, tooling and notes for the reMarkable 2 (2 weeks ago)
 
 ## Latest releases I've contributed to
 
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (2 hours ago)
-- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - [v0.2.0](https://github.com/aslafy-z/hauth/releases/tag/v0.2.0) (7 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.2.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.2.0) (2 days ago)
+- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - [v0.2.0](https://github.com/aslafy-z/hauth/releases/tag/v0.2.0) (12 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.2.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.2.0) (3 days ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (1 week ago)
 - [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (1 week ago)
 - [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (2 weeks ago)
@@ -55,16 +55,16 @@ Recently committed to:
 
 ## Recent pull requests
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(integrations): show the designed page of their objects again](https://github.com/aslafy-z/lookout/pull/478) (2 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [refactor(widget): open an item on the page Now opens it on](https://github.com/aslafy-z/lookout/pull/477) (3 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [refactor(data): move silences and Helm payloads to their modules](https://github.com/aslafy-z/lookout/pull/476) (3 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(demo): give the Crossplane kinds their schemas](https://github.com/aslafy-z/lookout/pull/475) (3 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(now): tell a broken Crossplane resource nobody composed](https://github.com/aslafy-z/lookout/pull/474) (3 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [refactor(now): take the parts of the modules from their list](https://github.com/aslafy-z/lookout/pull/473) (3 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [refactor(integrations): move the Argo CD watch and the VPA pages](https://github.com/aslafy-z/lookout/pull/472) (4 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [refactor(velero): read its files outside ClusterData](https://github.com/aslafy-z/lookout/pull/471) (4 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [refactor(integrations): split IntegrationPages by integration](https://github.com/aslafy-z/lookout/pull/470) (4 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [refactor(integrations): move the Monitoring and Helm files](https://github.com/aslafy-z/lookout/pull/469) (4 hours ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(favorites): leave no dot alone at the end of a line](https://github.com/aslafy-z/plein/pull/468) (49 minutes ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(es): drop the stray commas of the addresses](https://github.com/aslafy-z/plein/pull/467) (56 minutes ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(map): bring the zone home when the position comes late](https://github.com/aslafy-z/plein/pull/466) (56 minutes ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(settings): save the fuel picked when a link had the same](https://github.com/aslafy-z/plein/pull/465) (57 minutes ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [style(copy): one word per thing, no break before a unit](https://github.com/aslafy-z/plein/pull/464) (1 hour ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [ci(screenshots): take the README pictures and films on emulators](https://github.com/aslafy-z/lookout/pull/484) (1 hour ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [feat(route): zoom buttons on the trip map in a window](https://github.com/aslafy-z/plein/pull/463) (1 hour ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(app): correct small slips of the interface](https://github.com/aslafy-z/plein/pull/462) (1 hour ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(a11y): raise the contrast and the touch areas left short](https://github.com/aslafy-z/plein/pull/461) (1 hour ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(stations): wait for the brands, keep a late country](https://github.com/aslafy-z/plein/pull/460) (1 hour ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
