@@ -29,21 +29,21 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 
 Recently committed to:
 
-- [aslafy-z/docker-camouwolf](https://github.com/aslafy-z/docker-camouwolf) - Camouwolf, a Chromium that looks like an ordinary device, driven over CDP, with an optional screen in a web page (now)
-- [netbirdio/kubernetes-operator](https://github.com/netbirdio/kubernetes-operator) - Kubernetes operator for Netbird (19 hours ago)
-- [aslafy-z/docker-camoucat](https://github.com/aslafy-z/docker-camoucat) - camofox-browser with the latest Camoucat (Camoufox) and paste in its screen, rebuilt every day (19 hours ago)
-- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - Run Claude Code, Codex and opencode on your own server and drive them from your phone. Sandboxed, one binary, no database. (19 hours ago)
-- [aslafy-z/wiki-masters-companion](https://github.com/aslafy-z/wiki-masters-companion) - GNOME tray companion for Wiki Masters packs: counter and compact Chrome window, no automation (1 day ago)
-- [aslafy-z/promfana](https://github.com/aslafy-z/promfana) - Redirect Prometheus alert links to Grafana Explore, with stock nginx + njs (2 days ago)
-- [aslafy-z/homie-dns](https://github.com/aslafy-z/homie-dns) - Pick the DNS server your Android TV uses, with the remote. A tiny DNS-only VPN: router DNS (IPv4 only), Cloudflare, Quad9, AdGuard or your own, over DNS, DoT or DoH. (3 days ago)
-- [aslafy-z/proton-drive-webdav-image](https://github.com/aslafy-z/proton-drive-webdav-image) - Container image of rclone-proton-drive-webdav, a WebDAV gateway on Proton&apos;s official Drive SDK (1 week ago)
-- [aslafy-z/telltaledns-qlog-scrub](https://github.com/aslafy-z/telltaledns-qlog-scrub) - Remove a domain&apos;s rows from TelltaleDNS query-log segments (1 week ago)
+- [aslafy-z/docker-camouwolf](https://github.com/aslafy-z/docker-camouwolf) - Camouwolf, a Chromium that looks like an ordinary device, driven over CDP, with an optional screen in a web page (4 hours ago)
+- [aslafy-z/docker-camoucat](https://github.com/aslafy-z/docker-camoucat) - camofox-browser with the latest Camoucat (Camoufox) and paste in its screen, rebuilt every day (4 hours ago)
+- [netbirdio/kubernetes-operator](https://github.com/netbirdio/kubernetes-operator) - Kubernetes operator for Netbird (1 day ago)
+- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - Run Claude Code, Codex and opencode on your own server and drive them from your phone. Sandboxed, one binary, no database. (1 day ago)
+- [aslafy-z/wiki-masters-companion](https://github.com/aslafy-z/wiki-masters-companion) - GNOME tray companion for Wiki Masters packs: counter and compact Chrome window, no automation (2 days ago)
+- [aslafy-z/promfana](https://github.com/aslafy-z/promfana) - Redirect Prometheus alert links to Grafana Explore, with stock nginx + njs (3 days ago)
+- [aslafy-z/homie-dns](https://github.com/aslafy-z/homie-dns) - Pick the DNS server your Android TV uses, with the remote. A tiny DNS-only VPN: router DNS (IPv4 only), Cloudflare, Quad9, AdGuard or your own, over DNS, DoT or DoH. (4 days ago)
+- [aslafy-z/proton-drive-webdav-image](https://github.com/aslafy-z/proton-drive-webdav-image) - Container image of rclone-proton-drive-webdav, a WebDAV gateway on Proton&apos;s official Drive SDK (2 weeks ago)
+- [aslafy-z/telltaledns-qlog-scrub](https://github.com/aslafy-z/telltaledns-qlog-scrub) - Remove a domain&apos;s rows from TelltaleDNS query-log segments (2 weeks ago)
 - [aslafy-z/athanor-images](https://github.com/aslafy-z/athanor-images) - Container images for Athanor (u2p-node, the U2P indexer and curator node on Nostr), its curator and Tor, built daily from upstream (2 weeks ago)
 
 ## Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (2 hours ago)
-- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - [v0.2.0](https://github.com/aslafy-z/hauth/releases/tag/v0.2.0) (12 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (5 minutes ago)
+- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - [v0.2.0](https://github.com/aslafy-z/hauth/releases/tag/v0.2.0) (21 hours ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.2.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.2.0) (3 days ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (1 week ago)
 - [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (1 week ago)
@@ -55,28 +55,28 @@ Recently committed to:
 
 ## Recent pull requests
 
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(favorites): leave no dot alone at the end of a line](https://github.com/aslafy-z/plein/pull/468) (49 minutes ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(es): drop the stray commas of the addresses](https://github.com/aslafy-z/plein/pull/467) (56 minutes ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(map): bring the zone home when the position comes late](https://github.com/aslafy-z/plein/pull/466) (56 minutes ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(settings): save the fuel picked when a link had the same](https://github.com/aslafy-z/plein/pull/465) (57 minutes ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [style(copy): one word per thing, no break before a unit](https://github.com/aslafy-z/plein/pull/464) (1 hour ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [ci(screenshots): take the README pictures and films on emulators](https://github.com/aslafy-z/lookout/pull/484) (1 hour ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [feat(route): zoom buttons on the trip map in a window](https://github.com/aslafy-z/plein/pull/463) (1 hour ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(app): correct small slips of the interface](https://github.com/aslafy-z/plein/pull/462) (1 hour ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(a11y): raise the contrast and the touch areas left short](https://github.com/aslafy-z/plein/pull/461) (1 hour ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(stations): wait for the brands, keep a late country](https://github.com/aslafy-z/plein/pull/460) (1 hour ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(objects): keep the pods of the Resources tab current](https://github.com/aslafy-z/lookout/pull/487) (34 minutes ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(search): keep the rows still when the last country answers](https://github.com/aslafy-z/plein/pull/475) (2 hours ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(route): plan no stop for a few litres unless the trip needs it](https://github.com/aslafy-z/plein/pull/474) (2 hours ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [feat(route): title a picked stop as chosen, not recommended](https://github.com/aslafy-z/plein/pull/473) (2 hours ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(search): leave no map between the search and the keyboard](https://github.com/aslafy-z/plein/pull/472) (2 hours ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [feat(route): weigh a price on a full tank in Best trade-off](https://github.com/aslafy-z/plein/pull/471) (2 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(logs): follow the next pod of a workload that has one](https://github.com/aslafy-z/lookout/pull/486) (6 hours ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(route): let a picked station take the advised stop&apos;s place](https://github.com/aslafy-z/plein/pull/470) (7 hours ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(route): give no pump the credit of a shorter road](https://github.com/aslafy-z/plein/pull/469) (7 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(search): count the resources of a Talos type](https://github.com/aslafy-z/lookout/pull/485) (8 hours ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
 ## Recent stars
 
-- [spinningfactory/kloak](https://github.com/spinningfactory/kloak) - Cloud native zero trust security for AI agents run environments (1 day ago)
-- [RafPe/pod-certificate-signer](https://github.com/RafPe/pod-certificate-signer) - Kubernetes operator for PodCertificateRequests (1 day ago)
+- [spinningfactory/kloak](https://github.com/spinningfactory/kloak) - Cloud native zero trust security for AI agents run environments (2 days ago)
+- [RafPe/pod-certificate-signer](https://github.com/RafPe/pod-certificate-signer) - Kubernetes operator for PodCertificateRequests (2 days ago)
 - [emberian/swarmholler](https://github.com/emberian/swarmholler) - Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI. (2 days ago)
-- [githubnext/projections](https://github.com/githubnext/projections) - Review code changes (without reviewing code) (3 days ago)
+- [githubnext/projections](https://github.com/githubnext/projections) - Review code changes (without reviewing code) (4 days ago)
 - [jolabs40/TVSlim](https://github.com/jolabs40/TVSlim) - Debloat Android TV &amp; Google TV without root: disable ads, telemetry and bloatware from Windows, every change undoable. TCL, Philips, NVIDIA Shield, Xiaomi… Free and open source. (4 days ago)
 - [storytold/pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust (5 days ago)
-- [home-operations/kritika](https://github.com/home-operations/kritika) - Repository-aware AI pull request reviewer for GitHub, Forgejo, Gitea and GitLab (5 days ago)
+- [home-operations/kritika](https://github.com/home-operations/kritika) - Repository-aware AI pull request reviewer for GitHub, Forgejo, Gitea and GitLab (6 days ago)
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) - The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale &amp; LAN. (1 week ago)
 - [slatedb/slatedb-etcd](https://github.com/slatedb/slatedb-etcd) - Experimental etcd v3 service built with Raft and SlateDB (1 week ago)
 - [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) - Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. (1 week ago)
