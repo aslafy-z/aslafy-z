@@ -29,9 +29,9 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 
 Recently committed to:
 
-- [aslafy-z/docker-camouwolf](https://github.com/aslafy-z/docker-camouwolf) - Camouwolf, a Chromium that looks like an ordinary device, driven over CDP, with an optional screen in a web page (14 hours ago)
-- [aslafy-z/docker-camoucat](https://github.com/aslafy-z/docker-camoucat) - camofox-browser with the latest Camoucat (Camoufox) and paste in its screen, rebuilt every day (14 hours ago)
-- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - Run Claude Code, Codex and opencode on your own server and drive them from your phone. Sandboxed, one binary, no database. (14 hours ago)
+- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - Run Claude Code, Codex and opencode on your own server and drive them from your phone. Sandboxed, one binary, no database. (now)
+- [aslafy-z/docker-camouwolf](https://github.com/aslafy-z/docker-camouwolf) - Camouwolf, a Chromium that looks like an ordinary device, driven over CDP, with an optional screen in a web page (19 hours ago)
+- [aslafy-z/docker-camoucat](https://github.com/aslafy-z/docker-camoucat) - camofox-browser with the latest Camoucat (Camoufox) and paste in its screen, rebuilt every day (19 hours ago)
 - [netbirdio/kubernetes-operator](https://github.com/netbirdio/kubernetes-operator) - Kubernetes operator for Netbird (1 day ago)
 - [aslafy-z/wiki-masters-companion](https://github.com/aslafy-z/wiki-masters-companion) - GNOME tray companion for Wiki Masters packs: counter and compact Chrome window, no automation (2 days ago)
 - [aslafy-z/promfana](https://github.com/aslafy-z/promfana) - Redirect Prometheus alert links to Grafana Explore, with stock nginx + njs (3 days ago)
@@ -42,10 +42,10 @@ Recently committed to:
 
 ## Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (1 minute ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) - [release-2026-12-24](https://github.com/aslafy-z/plein/releases/tag/release-2026-12-24) (7 hours ago)
-- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - [v0.2.0](https://github.com/aslafy-z/hauth/releases/tag/v0.2.0) (1 day ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.2.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.2.0) (3 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (9 minutes ago)
+- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - [v0.3.0](https://github.com/aslafy-z/hauth/releases/tag/v0.3.0) (1 hour ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) - [release-2026-12-25](https://github.com/aslafy-z/plein/releases/tag/release-2026-12-25) (4 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.2.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.2.0) (4 days ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (1 week ago)
 - [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (2 weeks ago)
 - [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (2 weeks ago)
@@ -55,16 +55,16 @@ Recently committed to:
 
 ## Recent pull requests
 
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(favorites): take the name the station has now](https://github.com/aslafy-z/plein/pull/561) (3 minutes ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(edit): open the memory limit from the card of a memory kill](https://github.com/aslafy-z/lookout/pull/700) (4 minutes ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(objects): say what a delete does to the data of the claims](https://github.com/aslafy-z/lookout/pull/699) (5 minutes ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(search): put a town first under any of its names](https://github.com/aslafy-z/plein/pull/560) (5 minutes ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(flux): say what goes with a Kustomization or a HelmRelease](https://github.com/aslafy-z/lookout/pull/698) (5 minutes ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(now): list workloads whose containers keep failing between two runs](https://github.com/aslafy-z/lookout/pull/697) (9 minutes ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(metrics): say when the data of a chart stopped](https://github.com/aslafy-z/lookout/pull/696) (13 minutes ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(route): say on the folded sheet that the stations are missing](https://github.com/aslafy-z/plein/pull/559) (14 minutes ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(argocd): open what came in with a sync of an app](https://github.com/aslafy-z/lookout/pull/695) (14 minutes ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(objects): say when a LimitRange refuses the pods of a change](https://github.com/aslafy-z/lookout/pull/694) (15 minutes ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(map): keep the opened station raised, and calm its Share button](https://github.com/aslafy-z/plein/pull/589) (4 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(objects): tell how a claim takes a kept volume again](https://github.com/aslafy-z/lookout/pull/827) (4 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(objects): name the unhealthy device of a container](https://github.com/aslafy-z/lookout/pull/826) (4 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(demo): serve the Gateway with a certificate that reads](https://github.com/aslafy-z/lookout/pull/825) (4 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(gateway): tell all a rule of a route matches and does](https://github.com/aslafy-z/lookout/pull/824) (6 minutes ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(app): complete saved brands, keep recent places of the map](https://github.com/aslafy-z/plein/pull/588) (8 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(objects): tell what needs a Secret on its page and its deletion](https://github.com/aslafy-z/lookout/pull/823) (9 minutes ago)
+- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) / [test(deploy): update the container from the published image](https://github.com/aslafy-z/hauth/pull/61) (10 minutes ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(map): wait for the services of Portugal before filtering on them](https://github.com/aslafy-z/plein/pull/587) (10 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(cnpg): tell the replicas that diverged, promote only a ready one](https://github.com/aslafy-z/lookout/pull/822) (10 minutes ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
