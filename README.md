@@ -42,13 +42,13 @@ Recently committed to:
 
 ## Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (18 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (1 day ago)
 - [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - [v0.3.0](https://github.com/aslafy-z/hauth/releases/tag/v0.3.0) (1 day ago)
 - [aslafy-z/plein](https://github.com/aslafy-z/plein) - [release-2026-12-25](https://github.com/aslafy-z/plein/releases/tag/release-2026-12-25) (1 day ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.2.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.2.0) (5 days ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (1 week ago)
 - [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (2 weeks ago)
-- [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (2 weeks ago)
+- [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (3 weeks ago)
 - [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - [2026.11.3](https://github.com/aslafy-z/coreruleset-plugins-image/releases/tag/2026.11.3) (1 month ago)
 - [namecheap/terraform-provider-jenkins](https://github.com/namecheap/terraform-provider-jenkins) - [v1.5.0](https://github.com/namecheap/terraform-provider-jenkins/releases/tag/v1.5.0) (1 month ago)
 - [anacrolix/torrent](https://github.com/anacrolix/torrent) - [v1.62.0](https://github.com/anacrolix/torrent/releases/tag/v1.62.0) (1 month ago)
@@ -70,11 +70,11 @@ Recently committed to:
 
 ## Recent stars
 
-- [spinningfactory/kloak](https://github.com/spinningfactory/kloak) - Cloud native zero trust security for AI agents run environments (3 days ago)
-- [RafPe/pod-certificate-signer](https://github.com/RafPe/pod-certificate-signer) - Kubernetes operator for PodCertificateRequests (3 days ago)
-- [emberian/swarmholler](https://github.com/emberian/swarmholler) - Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI. (4 days ago)
+- [spinningfactory/kloak](https://github.com/spinningfactory/kloak) - Cloud native zero trust security for AI agents run environments (4 days ago)
+- [RafPe/pod-certificate-signer](https://github.com/RafPe/pod-certificate-signer) - Kubernetes operator for PodCertificateRequests (4 days ago)
+- [emberian/swarmholler](https://github.com/emberian/swarmholler) - Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI. (5 days ago)
 - [githubnext/projections](https://github.com/githubnext/projections) - Review code changes (without reviewing code) (6 days ago)
-- [jolabs40/TVSlim](https://github.com/jolabs40/TVSlim) - Debloat Android TV &amp; Google TV without root: disable ads, telemetry and bloatware from Windows, every change undoable. TCL, Philips, NVIDIA Shield, Xiaomi… Free and open source. (6 days ago)
+- [jolabs40/TVSlim](https://github.com/jolabs40/TVSlim) - Debloat Android TV &amp; Google TV without root: disable ads, telemetry and bloatware from Windows, every change undoable. TCL, Philips, NVIDIA Shield, Xiaomi… Free and open source. (1 week ago)
 - [storytold/pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust (1 week ago)
 - [home-operations/kritika](https://github.com/home-operations/kritika) - Repository-aware AI pull request reviewer for GitHub, Forgejo, Gitea and GitLab (1 week ago)
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) - The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale &amp; LAN. (1 week ago)
