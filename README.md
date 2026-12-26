@@ -29,7 +29,7 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 
 Recently committed to:
 
-- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - Run Claude Code, Codex and opencode on your own server and drive them from your phone. Sandboxed, one binary, no database. (14 hours ago)
+- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - Run Claude Code, Codex and opencode on your own server and drive them from your phone. Sandboxed, one binary, no database. (19 hours ago)
 - [aslafy-z/docker-camouwolf](https://github.com/aslafy-z/docker-camouwolf) - Camouwolf, a Chromium that looks like an ordinary device, driven over CDP, with an optional screen in a web page (1 day ago)
 - [aslafy-z/docker-camoucat](https://github.com/aslafy-z/docker-camoucat) - camofox-browser with the latest Camoucat (Camoufox) and paste in its screen, rebuilt every day (1 day ago)
 - [netbirdio/kubernetes-operator](https://github.com/netbirdio/kubernetes-operator) - Kubernetes operator for Netbird (2 days ago)
@@ -42,10 +42,10 @@ Recently committed to:
 
 ## Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (4 hours ago)
-- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - [v0.3.0](https://github.com/aslafy-z/hauth/releases/tag/v0.3.0) (20 hours ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) - [release-2026-12-25](https://github.com/aslafy-z/plein/releases/tag/release-2026-12-25) (23 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.2.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.2.0) (4 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (10 hours ago)
+- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - [v0.3.0](https://github.com/aslafy-z/hauth/releases/tag/v0.3.0) (1 day ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) - [release-2026-12-25](https://github.com/aslafy-z/plein/releases/tag/release-2026-12-25) (1 day ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.2.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.2.0) (5 days ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (1 week ago)
 - [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (2 weeks ago)
 - [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (2 weeks ago)
@@ -55,16 +55,16 @@ Recently committed to:
 
 ## Recent pull requests
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(objects): say when a restart keeps the build of a moving tag](https://github.com/aslafy-z/lookout/pull/957) (10 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(deps): update core, activity, protobuf and zxing](https://github.com/aslafy-z/lookout/pull/956) (10 hours ago)
-- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) / [docs(server): the terminal of the page, and what follows an update](https://github.com/aslafy-z/hauth/pull/96) (10 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(now): machines that restarted among what changed](https://github.com/aslafy-z/lookout/pull/955) (11 hours ago)
-- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) / [fix(app): tell pages that saw an agent away that it is back](https://github.com/aslafy-z/hauth/pull/95) (11 hours ago)
-- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) / [fix(page): load in a seventh tab too](https://github.com/aslafy-z/hauth/pull/94) (11 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(navigation): keys of a hardware keyboard](https://github.com/aslafy-z/lookout/pull/954) (11 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(objects): give a pod its address, and read each way one is written](https://github.com/aslafy-z/lookout/pull/953) (11 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(machines): ask etcd through a control plane at its new address](https://github.com/aslafy-z/lookout/pull/952) (11 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(objects): one rule for the command lines of a container](https://github.com/aslafy-z/lookout/pull/951) (11 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(objects): say when a restart keeps the build of a moving tag](https://github.com/aslafy-z/lookout/pull/957) (16 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(deps): update core, activity, protobuf and zxing](https://github.com/aslafy-z/lookout/pull/956) (16 hours ago)
+- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) / [docs(server): the terminal of the page, and what follows an update](https://github.com/aslafy-z/hauth/pull/96) (16 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(now): machines that restarted among what changed](https://github.com/aslafy-z/lookout/pull/955) (16 hours ago)
+- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) / [fix(app): tell pages that saw an agent away that it is back](https://github.com/aslafy-z/hauth/pull/95) (16 hours ago)
+- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) / [fix(page): load in a seventh tab too](https://github.com/aslafy-z/hauth/pull/94) (16 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(navigation): keys of a hardware keyboard](https://github.com/aslafy-z/lookout/pull/954) (16 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [feat(objects): give a pod its address, and read each way one is written](https://github.com/aslafy-z/lookout/pull/953) (16 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(machines): ask etcd through a control plane at its new address](https://github.com/aslafy-z/lookout/pull/952) (16 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(objects): one rule for the command lines of a container](https://github.com/aslafy-z/lookout/pull/951) (16 hours ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
