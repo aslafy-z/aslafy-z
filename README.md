@@ -42,8 +42,8 @@ Recently committed to:
 
 ## Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (2 hours ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) - [release-2026-12-27](https://github.com/aslafy-z/plein/releases/tag/release-2026-12-27) (2 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (11 hours ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) - [release-2026-12-27](https://github.com/aslafy-z/plein/releases/tag/release-2026-12-27) (11 hours ago)
 - [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - [v0.3.0](https://github.com/aslafy-z/hauth/releases/tag/v0.3.0) (2 days ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.2.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.2.0) (6 days ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (1 week ago)
@@ -55,24 +55,24 @@ Recently committed to:
 
 ## Recent pull requests
 
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): ask for the secrets again when an edit moves the API host](https://github.com/DataHearth/streamline/pull/457) (1 hour ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [style(install): make the install button stand out in the bar](https://github.com/aslafy-z/plein/pull/603) (1 hour ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): accept download links on a built-in indexer&apos;s API host](https://github.com/DataHearth/streamline/pull/456) (1 hour ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(map): keep the map alive under a phone&apos;s station page](https://github.com/aslafy-z/plein/pull/602) (1 hour ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [style(whats-new): mark unread news with a gift](https://github.com/aslafy-z/plein/pull/601) (1 hour ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [feat(whats-new): announce the new filters and trips at your time](https://github.com/aslafy-z/plein/pull/600) (2 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(machines): tell a full disk on the page, and what to act on first](https://github.com/aslafy-z/lookout/pull/961) (2 hours ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [feat(filters): filter on toilets, food and truck lanes](https://github.com/aslafy-z/plein/pull/599) (3 hours ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(route): promise no full-tank saving on a price days old](https://github.com/aslafy-z/plein/pull/598) (3 hours ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [chore(data): refresh the French brand index](https://github.com/aslafy-z/plein/pull/597) (3 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(series): rate series from TMDB](https://github.com/DataHearth/streamline/pull/465) (5 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(web): link movies and series to IMDb](https://github.com/DataHearth/streamline/pull/464) (5 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(activity): link titles, events and torrents to their download](https://github.com/DataHearth/streamline/pull/463) (5 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): ask for the secrets again when an edit moves the API host](https://github.com/DataHearth/streamline/pull/457) (10 hours ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [style(install): make the install button stand out in the bar](https://github.com/aslafy-z/plein/pull/603) (10 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): accept download links on a built-in indexer&apos;s API host](https://github.com/DataHearth/streamline/pull/456) (10 hours ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(map): keep the map alive under a phone&apos;s station page](https://github.com/aslafy-z/plein/pull/602) (11 hours ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [style(whats-new): mark unread news with a gift](https://github.com/aslafy-z/plein/pull/601) (11 hours ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [feat(whats-new): announce the new filters and trips at your time](https://github.com/aslafy-z/plein/pull/600) (12 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(machines): tell a full disk on the page, and what to act on first](https://github.com/aslafy-z/lookout/pull/961) (12 hours ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
 ## Recent stars
 
-- [spinningfactory/kloak](https://github.com/spinningfactory/kloak) - Cloud native zero trust security for AI agents run environments (4 days ago)
+- [spinningfactory/kloak](https://github.com/spinningfactory/kloak) - Cloud native zero trust security for AI agents run environments (5 days ago)
 - [RafPe/pod-certificate-signer](https://github.com/RafPe/pod-certificate-signer) - Kubernetes operator for PodCertificateRequests (5 days ago)
-- [emberian/swarmholler](https://github.com/emberian/swarmholler) - Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI. (5 days ago)
+- [emberian/swarmholler](https://github.com/emberian/swarmholler) - Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI. (6 days ago)
 - [githubnext/projections](https://github.com/githubnext/projections) - Review code changes (without reviewing code) (1 week ago)
 - [jolabs40/TVSlim](https://github.com/jolabs40/TVSlim) - Debloat Android TV &amp; Google TV without root: disable ads, telemetry and bloatware from Windows, every change undoable. TCL, Philips, NVIDIA Shield, Xiaomi… Free and open source. (1 week ago)
 - [storytold/pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust (1 week ago)
