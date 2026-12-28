@@ -42,10 +42,10 @@ Recently committed to:
 
 ## Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (11 hours ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) - [release-2026-12-27](https://github.com/aslafy-z/plein/releases/tag/release-2026-12-27) (11 hours ago)
-- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - [v0.3.0](https://github.com/aslafy-z/hauth/releases/tag/v0.3.0) (2 days ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.2.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.2.0) (6 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (17 hours ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) - [release-2026-12-27](https://github.com/aslafy-z/plein/releases/tag/release-2026-12-27) (17 hours ago)
+- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - [v0.3.0](https://github.com/aslafy-z/hauth/releases/tag/v0.3.0) (3 days ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.2.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.2.0) (1 week ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (1 week ago)
 - [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (2 weeks ago)
 - [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (3 weeks ago)
@@ -55,16 +55,16 @@ Recently committed to:
 
 ## Recent pull requests
 
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(series): rate series from TMDB](https://github.com/DataHearth/streamline/pull/465) (5 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(web): link movies and series to IMDb](https://github.com/DataHearth/streamline/pull/464) (5 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(activity): link titles, events and torrents to their download](https://github.com/DataHearth/streamline/pull/463) (5 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): ask for the secrets again when an edit moves the API host](https://github.com/DataHearth/streamline/pull/457) (10 hours ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [style(install): make the install button stand out in the bar](https://github.com/aslafy-z/plein/pull/603) (10 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): accept download links on a built-in indexer&apos;s API host](https://github.com/DataHearth/streamline/pull/456) (10 hours ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [fix(map): keep the map alive under a phone&apos;s station page](https://github.com/aslafy-z/plein/pull/602) (11 hours ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [style(whats-new): mark unread news with a gift](https://github.com/aslafy-z/plein/pull/601) (11 hours ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [feat(whats-new): announce the new filters and trips at your time](https://github.com/aslafy-z/plein/pull/600) (12 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(machines): tell a full disk on the page, and what to act on first](https://github.com/aslafy-z/lookout/pull/961) (12 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): hold a definition update that moves the API host](https://github.com/DataHearth/streamline/pull/472) (3 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): fetch a release through the indexer it was found on](https://github.com/DataHearth/streamline/pull/471) (3 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): hold a definition update that drops a setting](https://github.com/DataHearth/streamline/pull/470) (3 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): keep a tracker&apos;s headers from third-party redirects](https://github.com/DataHearth/streamline/pull/469) (3 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(metadata): skip a malformed IMDb id from TVDB](https://github.com/DataHearth/streamline/pull/468) (4 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(series): rate series from TMDB](https://github.com/DataHearth/streamline/pull/465) (11 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(web): link movies and series to IMDb](https://github.com/DataHearth/streamline/pull/464) (11 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(activity): link titles, events and torrents to their download](https://github.com/DataHearth/streamline/pull/463) (11 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): ask for the secrets again when an edit moves the API host](https://github.com/DataHearth/streamline/pull/457) (16 hours ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) / [style(install): make the install button stand out in the bar](https://github.com/aslafy-z/plein/pull/603) (16 hours ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
