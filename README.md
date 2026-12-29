@@ -55,14 +55,14 @@ Recently committed to:
 
 ## Recent pull requests
 
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): hold a definition update that moves the API host](https://github.com/DataHearth/streamline/pull/472) (14 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): fetch a release through the indexer it was found on](https://github.com/DataHearth/streamline/pull/471) (14 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): hold a definition update that drops a setting](https://github.com/DataHearth/streamline/pull/470) (14 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): keep a tracker&apos;s headers from third-party redirects](https://github.com/DataHearth/streamline/pull/469) (14 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(metadata): skip a malformed IMDb id from TVDB](https://github.com/DataHearth/streamline/pull/468) (15 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(series): rate series from TMDB](https://github.com/DataHearth/streamline/pull/465) (22 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(web): link movies and series to IMDb](https://github.com/DataHearth/streamline/pull/464) (22 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(activity): link titles, events and torrents to their download](https://github.com/DataHearth/streamline/pull/463) (22 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): hold a definition update that moves the API host](https://github.com/DataHearth/streamline/pull/472) (1 day ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): fetch a release through the indexer it was found on](https://github.com/DataHearth/streamline/pull/471) (1 day ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): hold a definition update that drops a setting](https://github.com/DataHearth/streamline/pull/470) (1 day ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): keep a tracker&apos;s headers from third-party redirects](https://github.com/DataHearth/streamline/pull/469) (1 day ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(metadata): skip a malformed IMDb id from TVDB](https://github.com/DataHearth/streamline/pull/468) (1 day ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(series): rate series from TMDB](https://github.com/DataHearth/streamline/pull/465) (1 day ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(web): link movies and series to IMDb](https://github.com/DataHearth/streamline/pull/464) (1 day ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(activity): link titles, events and torrents to their download](https://github.com/DataHearth/streamline/pull/463) (1 day ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): ask for the secrets again when an edit moves the API host](https://github.com/DataHearth/streamline/pull/457) (1 day ago)
 - [aslafy-z/plein](https://github.com/aslafy-z/plein) / [style(install): make the install button stand out in the bar](https://github.com/aslafy-z/plein/pull/603) (1 day ago)
 
@@ -70,16 +70,16 @@ Recently committed to:
 
 ## Recent stars
 
+- [trentas/ptop](https://github.com/trentas/ptop) - Interactive TUI that uses eBPF to live-inspect any Linux process — CPU, syscalls, network, I/O, memory, threads, and file descriptors. (9 hours ago)
 - [spinningfactory/kloak](https://github.com/spinningfactory/kloak) - Cloud native zero trust security for AI agents run environments (6 days ago)
 - [RafPe/pod-certificate-signer](https://github.com/RafPe/pod-certificate-signer) - Kubernetes operator for PodCertificateRequests (6 days ago)
-- [emberian/swarmholler](https://github.com/emberian/swarmholler) - Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI. (6 days ago)
+- [emberian/swarmholler](https://github.com/emberian/swarmholler) - Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI. (1 week ago)
 - [githubnext/projections](https://github.com/githubnext/projections) - Review code changes (without reviewing code) (1 week ago)
 - [jolabs40/TVSlim](https://github.com/jolabs40/TVSlim) - Debloat Android TV &amp; Google TV without root: disable ads, telemetry and bloatware from Windows, every change undoable. TCL, Philips, NVIDIA Shield, Xiaomi… Free and open source. (1 week ago)
 - [storytold/pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust (1 week ago)
 - [home-operations/kritika](https://github.com/home-operations/kritika) - Repository-aware AI pull request reviewer for GitHub, Forgejo, Gitea and GitLab (1 week ago)
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) - The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale &amp; LAN. (2 weeks ago)
 - [slatedb/slatedb-etcd](https://github.com/slatedb/slatedb-etcd) - Experimental etcd v3 service built with Raft and SlateDB (2 weeks ago)
-- [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) - Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. (2 weeks ago)
 
 [View all stars →](https://github.com/aslafy-z?tab=stars)
 
