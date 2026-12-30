@@ -44,7 +44,7 @@ Recently committed to:
 
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (2 days ago)
 - [aslafy-z/plein](https://github.com/aslafy-z/plein) - [release-2026-12-27](https://github.com/aslafy-z/plein/releases/tag/release-2026-12-27) (2 days ago)
-- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - [v0.3.0](https://github.com/aslafy-z/hauth/releases/tag/v0.3.0) (4 days ago)
+- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - [v0.3.0](https://github.com/aslafy-z/hauth/releases/tag/v0.3.0) (5 days ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.2.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.2.0) (1 week ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (2 weeks ago)
 - [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (2 weeks ago)
@@ -55,22 +55,22 @@ Recently committed to:
 
 ## Recent pull requests
 
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [docs(agents): put one sentence per line in the busiest docs](https://github.com/DataHearth/streamline/pull/483) (5 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(test): build the echo extension from the specs that load it](https://github.com/DataHearth/streamline/pull/481) (6 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(bittorrent): cap how many torrents download at once](https://github.com/DataHearth/streamline/pull/479) (6 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(search): keep a people search from stalling the app](https://github.com/DataHearth/streamline/pull/478) (7 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): hold a definition update that moves the API host](https://github.com/DataHearth/streamline/pull/472) (1 day ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): fetch a release through the indexer it was found on](https://github.com/DataHearth/streamline/pull/471) (1 day ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): hold a definition update that drops a setting](https://github.com/DataHearth/streamline/pull/470) (1 day ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): keep a tracker&apos;s headers from third-party redirects](https://github.com/DataHearth/streamline/pull/469) (1 day ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(metadata): skip a malformed IMDb id from TVDB](https://github.com/DataHearth/streamline/pull/468) (1 day ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(series): rate series from TMDB](https://github.com/DataHearth/streamline/pull/465) (2 days ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [docs(agents): move the subsystem detail out of CLAUDE.md](https://github.com/DataHearth/streamline/pull/486) (2 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [docs(agents): put one sentence per line in the busiest docs](https://github.com/DataHearth/streamline/pull/483) (10 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(test): build the echo extension from the specs that load it](https://github.com/DataHearth/streamline/pull/481) (11 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(bittorrent): cap how many torrents download at once](https://github.com/DataHearth/streamline/pull/479) (11 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(search): keep a people search from stalling the app](https://github.com/DataHearth/streamline/pull/478) (12 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): hold a definition update that moves the API host](https://github.com/DataHearth/streamline/pull/472) (2 days ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): fetch a release through the indexer it was found on](https://github.com/DataHearth/streamline/pull/471) (2 days ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): hold a definition update that drops a setting](https://github.com/DataHearth/streamline/pull/470) (2 days ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): keep a tracker&apos;s headers from third-party redirects](https://github.com/DataHearth/streamline/pull/469) (2 days ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(metadata): skip a malformed IMDb id from TVDB](https://github.com/DataHearth/streamline/pull/468) (2 days ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
 ## Recent stars
 
-- [orhun/ratspace](https://github.com/orhun/ratspace) - Your terminals and apps, together in one space 🐀🌌 (9 hours ago)
+- [orhun/ratspace](https://github.com/orhun/ratspace) - Your terminals and apps, together in one space 🐀🌌 (14 hours ago)
 - [trentas/ptop](https://github.com/trentas/ptop) - Interactive TUI that uses eBPF to live-inspect any Linux process — CPU, syscalls, network, I/O, memory, threads, and file descriptors. (1 day ago)
 - [spinningfactory/kloak](https://github.com/spinningfactory/kloak) - Cloud native zero trust security for AI agents run environments (1 week ago)
 - [RafPe/pod-certificate-signer](https://github.com/RafPe/pod-certificate-signer) - Kubernetes operator for PodCertificateRequests (1 week ago)
