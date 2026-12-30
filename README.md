@@ -29,21 +29,21 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 
 Recently committed to:
 
-- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - Run Claude Code, Codex and opencode on your own server and drive them from your phone. Sandboxed, one binary, no database. (4 days ago)
-- [aslafy-z/docker-camouwolf](https://github.com/aslafy-z/docker-camouwolf) - Camouwolf, a Chromium that looks like an ordinary device, driven over CDP, with an optional screen in a web page (5 days ago)
-- [aslafy-z/docker-camoucat](https://github.com/aslafy-z/docker-camoucat) - camofox-browser with the latest Camoucat (Camoufox) and paste in its screen, rebuilt every day (5 days ago)
-- [netbirdio/kubernetes-operator](https://github.com/netbirdio/kubernetes-operator) - Kubernetes operator for Netbird (6 days ago)
+- [aslafy-z/docker-camoucat](https://github.com/aslafy-z/docker-camoucat) - camofox-browser with the latest Camoucat (Camoufox) and paste in its screen, rebuilt every day (5 hours ago)
+- [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - Run Claude Code, Codex and opencode on your own server and drive them from your phone. Sandboxed, one binary, no database. (5 days ago)
+- [aslafy-z/docker-camouwolf](https://github.com/aslafy-z/docker-camouwolf) - Camouwolf, a Chromium that looks like an ordinary device, driven over CDP, with an optional screen in a web page (6 days ago)
+- [netbirdio/kubernetes-operator](https://github.com/netbirdio/kubernetes-operator) - Kubernetes operator for Netbird (1 week ago)
 - [aslafy-z/wiki-masters-companion](https://github.com/aslafy-z/wiki-masters-companion) - GNOME tray companion for Wiki Masters packs: counter and compact Chrome window, no automation (1 week ago)
 - [aslafy-z/promfana](https://github.com/aslafy-z/promfana) - Redirect Prometheus alert links to Grafana Explore, with stock nginx + njs (1 week ago)
 - [aslafy-z/homie-dns](https://github.com/aslafy-z/homie-dns) - Pick the DNS server your Android TV uses, with the remote. A tiny DNS-only VPN: router DNS (IPv4 only), Cloudflare, Quad9, AdGuard or your own, over DNS, DoT or DoH. (1 week ago)
 - [aslafy-z/proton-drive-webdav-image](https://github.com/aslafy-z/proton-drive-webdav-image) - Container image of rclone-proton-drive-webdav, a WebDAV gateway on Proton&apos;s official Drive SDK (2 weeks ago)
 - [aslafy-z/telltaledns-qlog-scrub](https://github.com/aslafy-z/telltaledns-qlog-scrub) - Remove a domain&apos;s rows from TelltaleDNS query-log segments (2 weeks ago)
-- [aslafy-z/athanor-images](https://github.com/aslafy-z/athanor-images) - Container images for Athanor (u2p-node, the U2P indexer and curator node on Nostr), its curator and Tor, built daily from upstream (2 weeks ago)
+- [aslafy-z/athanor-images](https://github.com/aslafy-z/athanor-images) - Container images for Athanor (u2p-node, the U2P indexer and curator node on Nostr), its curator and Tor, built daily from upstream (3 weeks ago)
 
 ## Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (2 days ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) - [release-2026-12-27](https://github.com/aslafy-z/plein/releases/tag/release-2026-12-27) (2 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (3 days ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) - [release-2026-12-27](https://github.com/aslafy-z/plein/releases/tag/release-2026-12-27) (3 days ago)
 - [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - [v0.3.0](https://github.com/aslafy-z/hauth/releases/tag/v0.3.0) (5 days ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.2.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.2.0) (1 week ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (2 weeks ago)
@@ -55,22 +55,22 @@ Recently committed to:
 
 ## Recent pull requests
 
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [docs(agents): move the subsystem detail out of CLAUDE.md](https://github.com/DataHearth/streamline/pull/486) (2 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [docs(agents): put one sentence per line in the busiest docs](https://github.com/DataHearth/streamline/pull/483) (10 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(test): build the echo extension from the specs that load it](https://github.com/DataHearth/streamline/pull/481) (11 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(bittorrent): cap how many torrents download at once](https://github.com/DataHearth/streamline/pull/479) (11 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(search): keep a people search from stalling the app](https://github.com/DataHearth/streamline/pull/478) (12 hours ago)
+- [redf0x1/camofox-browser](https://github.com/redf0x1/camofox-browser) / [feat(click): accept viewport coordinates](https://github.com/redf0x1/camofox-browser/pull/47) (25 minutes ago)
+- [aslafy-z/docker-camoucat](https://github.com/aslafy-z/docker-camoucat) / [feat(image)!: move to the camofox-browser of redf0x1](https://github.com/aslafy-z/docker-camoucat/pull/5) (1 hour ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [docs(agents): move the subsystem detail out of CLAUDE.md](https://github.com/DataHearth/streamline/pull/486) (12 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [docs(agents): put one sentence per line in the busiest docs](https://github.com/DataHearth/streamline/pull/483) (19 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(test): build the echo extension from the specs that load it](https://github.com/DataHearth/streamline/pull/481) (21 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(bittorrent): cap how many torrents download at once](https://github.com/DataHearth/streamline/pull/479) (21 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(search): keep a people search from stalling the app](https://github.com/DataHearth/streamline/pull/478) (21 hours ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): hold a definition update that moves the API host](https://github.com/DataHearth/streamline/pull/472) (2 days ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): fetch a release through the indexer it was found on](https://github.com/DataHearth/streamline/pull/471) (2 days ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): hold a definition update that drops a setting](https://github.com/DataHearth/streamline/pull/470) (2 days ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): keep a tracker&apos;s headers from third-party redirects](https://github.com/DataHearth/streamline/pull/469) (2 days ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(metadata): skip a malformed IMDb id from TVDB](https://github.com/DataHearth/streamline/pull/468) (2 days ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
 ## Recent stars
 
-- [orhun/ratspace](https://github.com/orhun/ratspace) - Your terminals and apps, together in one space 🐀🌌 (14 hours ago)
+- [orhun/ratspace](https://github.com/orhun/ratspace) - A programmable desktop that is accessible from anywhere 🐀🌌 (1 day ago)
 - [trentas/ptop](https://github.com/trentas/ptop) - Interactive TUI that uses eBPF to live-inspect any Linux process — CPU, syscalls, network, I/O, memory, threads, and file descriptors. (1 day ago)
 - [spinningfactory/kloak](https://github.com/spinningfactory/kloak) - Cloud native zero trust security for AI agents run environments (1 week ago)
 - [RafPe/pod-certificate-signer](https://github.com/RafPe/pod-certificate-signer) - Kubernetes operator for PodCertificateRequests (1 week ago)
