@@ -29,7 +29,7 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 
 Recently committed to:
 
-- [aslafy-z/docker-camoucat](https://github.com/aslafy-z/docker-camoucat) - camofox-browser with the latest Camoucat (Camoufox) and paste in its screen, rebuilt every day (5 hours ago)
+- [aslafy-z/docker-camoucat](https://github.com/aslafy-z/docker-camoucat) - camofox-browser with the latest Camoucat (Camoufox) and paste in its screen, rebuilt every day (15 hours ago)
 - [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - Run Claude Code, Codex and opencode on your own server and drive them from your phone. Sandboxed, one binary, no database. (5 days ago)
 - [aslafy-z/docker-camouwolf](https://github.com/aslafy-z/docker-camouwolf) - Camouwolf, a Chromium that looks like an ordinary device, driven over CDP, with an optional screen in a web page (6 days ago)
 - [netbirdio/kubernetes-operator](https://github.com/netbirdio/kubernetes-operator) - Kubernetes operator for Netbird (1 week ago)
@@ -42,6 +42,7 @@ Recently committed to:
 
 ## Latest releases I've contributed to
 
+- [kubernetes-sigs/kro](https://github.com/kubernetes-sigs/kro) - [v0.11.0](https://github.com/kubernetes-sigs/kro/releases/tag/v0.11.0) (3 hours ago)
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (3 days ago)
 - [aslafy-z/plein](https://github.com/aslafy-z/plein) - [release-2026-12-27](https://github.com/aslafy-z/plein/releases/tag/release-2026-12-27) (3 days ago)
 - [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - [v0.3.0](https://github.com/aslafy-z/hauth/releases/tag/v0.3.0) (5 days ago)
@@ -51,27 +52,26 @@ Recently committed to:
 - [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (3 weeks ago)
 - [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - [2026.11.3](https://github.com/aslafy-z/coreruleset-plugins-image/releases/tag/2026.11.3) (1 month ago)
 - [namecheap/terraform-provider-jenkins](https://github.com/namecheap/terraform-provider-jenkins) - [v1.5.0](https://github.com/namecheap/terraform-provider-jenkins/releases/tag/v1.5.0) (1 month ago)
-- [anacrolix/torrent](https://github.com/anacrolix/torrent) - [v1.62.0](https://github.com/anacrolix/torrent/releases/tag/v1.62.0) (1 month ago)
 
 ## Recent pull requests
 
-- [redf0x1/camofox-browser](https://github.com/redf0x1/camofox-browser) / [feat(click): accept viewport coordinates](https://github.com/redf0x1/camofox-browser/pull/47) (25 minutes ago)
-- [aslafy-z/docker-camoucat](https://github.com/aslafy-z/docker-camoucat) / [feat(image)!: move to the camofox-browser of redf0x1](https://github.com/aslafy-z/docker-camoucat/pull/5) (1 hour ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [docs(agents): move the subsystem detail out of CLAUDE.md](https://github.com/DataHearth/streamline/pull/486) (12 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [docs(agents): put one sentence per line in the busiest docs](https://github.com/DataHearth/streamline/pull/483) (19 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(test): build the echo extension from the specs that load it](https://github.com/DataHearth/streamline/pull/481) (21 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(bittorrent): cap how many torrents download at once](https://github.com/DataHearth/streamline/pull/479) (21 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(search): keep a people search from stalling the app](https://github.com/DataHearth/streamline/pull/478) (21 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(transcoding): keep the page from crashing when it opens](https://github.com/DataHearth/streamline/pull/488) (8 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(i18n): say in French that a held download needs approval](https://github.com/DataHearth/streamline/pull/487) (8 hours ago)
+- [redf0x1/camofox-browser](https://github.com/redf0x1/camofox-browser) / [feat(click): accept viewport coordinates](https://github.com/redf0x1/camofox-browser/pull/47) (10 hours ago)
+- [aslafy-z/docker-camoucat](https://github.com/aslafy-z/docker-camoucat) / [feat(image)!: move to the camofox-browser of redf0x1](https://github.com/aslafy-z/docker-camoucat/pull/5) (10 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [docs(agents): move the subsystem detail out of CLAUDE.md](https://github.com/DataHearth/streamline/pull/486) (21 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [docs(agents): put one sentence per line in the busiest docs](https://github.com/DataHearth/streamline/pull/483) (1 day ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(test): build the echo extension from the specs that load it](https://github.com/DataHearth/streamline/pull/481) (1 day ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(bittorrent): cap how many torrents download at once](https://github.com/DataHearth/streamline/pull/479) (1 day ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(search): keep a people search from stalling the app](https://github.com/DataHearth/streamline/pull/478) (1 day ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): hold a definition update that moves the API host](https://github.com/DataHearth/streamline/pull/472) (2 days ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): fetch a release through the indexer it was found on](https://github.com/DataHearth/streamline/pull/471) (2 days ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(indexer): hold a definition update that drops a setting](https://github.com/DataHearth/streamline/pull/470) (2 days ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
 ## Recent stars
 
-- [orhun/ratspace](https://github.com/orhun/ratspace) - A programmable desktop that is accessible from anywhere 🐀🌌 (1 day ago)
-- [trentas/ptop](https://github.com/trentas/ptop) - Interactive TUI that uses eBPF to live-inspect any Linux process — CPU, syscalls, network, I/O, memory, threads, and file descriptors. (1 day ago)
+- [orhun/ratspace](https://github.com/orhun/ratspace) - A programmable desktop accessible from anywhere 🐀🌌 (1 day ago)
+- [trentas/ptop](https://github.com/trentas/ptop) - Interactive TUI that uses eBPF to live-inspect any Linux process — CPU, syscalls, network, I/O, memory, threads, and file descriptors. (2 days ago)
 - [spinningfactory/kloak](https://github.com/spinningfactory/kloak) - Cloud native zero trust security for AI agents run environments (1 week ago)
 - [RafPe/pod-certificate-signer](https://github.com/RafPe/pod-certificate-signer) - Kubernetes operator for PodCertificateRequests (1 week ago)
 - [emberian/swarmholler](https://github.com/emberian/swarmholler) - Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI. (1 week ago)
