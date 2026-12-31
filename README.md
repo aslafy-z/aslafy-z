@@ -42,36 +42,36 @@ Recently committed to:
 
 ## Latest releases I've contributed to
 
-- [kubernetes-sigs/kro](https://github.com/kubernetes-sigs/kro) - [v0.11.0](https://github.com/kubernetes-sigs/kro/releases/tag/v0.11.0) (18 hours ago)
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (4 days ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (7 hours ago)
+- [kubernetes-sigs/kro](https://github.com/kubernetes-sigs/kro) - [v0.11.0](https://github.com/kubernetes-sigs/kro/releases/tag/v0.11.0) (1 day ago)
 - [aslafy-z/plein](https://github.com/aslafy-z/plein) - [release-2026-12-27](https://github.com/aslafy-z/plein/releases/tag/release-2026-12-27) (4 days ago)
 - [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - [v0.3.0](https://github.com/aslafy-z/hauth/releases/tag/v0.3.0) (6 days ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.2.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.2.0) (1 week ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (2 weeks ago)
-- [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (2 weeks ago)
+- [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (3 weeks ago)
 - [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (3 weeks ago)
 - [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - [2026.11.3](https://github.com/aslafy-z/coreruleset-plugins-image/releases/tag/2026.11.3) (1 month ago)
 - [namecheap/terraform-provider-jenkins](https://github.com/namecheap/terraform-provider-jenkins) - [v1.5.0](https://github.com/namecheap/terraform-provider-jenkins/releases/tag/v1.5.0) (1 month ago)
 
 ## Recent pull requests
 
-- [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) / [fix(helm): keep the image digest out of the version label](https://github.com/Streamline-HQ/streamline-player/pull/46) (18 minutes ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(helm): keep the image digest out of the version label](https://github.com/DataHearth/streamline/pull/495) (21 minutes ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(music): follow the edition the downloaded files are of](https://github.com/DataHearth/streamline/pull/493) (4 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(music): accept a track title written in another spelling](https://github.com/DataHearth/streamline/pull/492) (4 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(transcoding): keep the page from crashing when it opens](https://github.com/DataHearth/streamline/pull/488) (22 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(i18n): say in French that a held download needs approval](https://github.com/DataHearth/streamline/pull/487) (22 hours ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(logs): wait for a container that has not started](https://github.com/aslafy-z/lookout/pull/962) (7 hours ago)
+- [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) / [fix(helm): keep the image digest out of the version label](https://github.com/Streamline-HQ/streamline-player/pull/46) (9 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(helm): keep the image digest out of the version label](https://github.com/DataHearth/streamline/pull/495) (9 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(music): follow the edition the downloaded files are of](https://github.com/DataHearth/streamline/pull/493) (13 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(music): accept a track title written in another spelling](https://github.com/DataHearth/streamline/pull/492) (13 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(transcoding): keep the page from crashing when it opens](https://github.com/DataHearth/streamline/pull/488) (1 day ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(i18n): say in French that a held download needs approval](https://github.com/DataHearth/streamline/pull/487) (1 day ago)
 - [redf0x1/camofox-browser](https://github.com/redf0x1/camofox-browser) / [feat(click): accept viewport coordinates](https://github.com/redf0x1/camofox-browser/pull/47) (1 day ago)
 - [aslafy-z/docker-camoucat](https://github.com/aslafy-z/docker-camoucat) / [feat(image)!: move to the camofox-browser of redf0x1](https://github.com/aslafy-z/docker-camoucat/pull/5) (1 day ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) / [docs(agents): move the subsystem detail out of CLAUDE.md](https://github.com/DataHearth/streamline/pull/486) (1 day ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [docs(agents): put one sentence per line in the busiest docs](https://github.com/DataHearth/streamline/pull/483) (1 day ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
 ## Recent stars
 
 - [orhun/ratspace](https://github.com/orhun/ratspace) - A programmable desktop accessible from anywhere 🐀🌌 (2 days ago)
-- [trentas/ptop](https://github.com/trentas/ptop) - Interactive TUI that uses eBPF to live-inspect any Linux process — CPU, syscalls, network, I/O, memory, threads, and file descriptors. (2 days ago)
+- [trentas/ptop](https://github.com/trentas/ptop) - Interactive TUI that uses eBPF to live-inspect any Linux process — CPU, syscalls, network, I/O, memory, threads, and file descriptors. (3 days ago)
 - [spinningfactory/kloak](https://github.com/spinningfactory/kloak) - Cloud native zero trust security for AI agents run environments (1 week ago)
 - [RafPe/pod-certificate-signer](https://github.com/RafPe/pod-certificate-signer) - Kubernetes operator for PodCertificateRequests (1 week ago)
 - [emberian/swarmholler](https://github.com/emberian/swarmholler) - Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI. (1 week ago)
