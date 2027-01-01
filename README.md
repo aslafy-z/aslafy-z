@@ -42,8 +42,8 @@ Recently committed to:
 
 ## Latest releases I've contributed to
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (22 hours ago)
-- [kubernetes-sigs/kro](https://github.com/kubernetes-sigs/kro) - [v0.11.0](https://github.com/kubernetes-sigs/kro/releases/tag/v0.11.0) (1 day ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (1 day ago)
+- [kubernetes-sigs/kro](https://github.com/kubernetes-sigs/kro) - [v0.11.0](https://github.com/kubernetes-sigs/kro/releases/tag/v0.11.0) (2 days ago)
 - [aslafy-z/plein](https://github.com/aslafy-z/plein) - [release-2026-12-27](https://github.com/aslafy-z/plein/releases/tag/release-2026-12-27) (5 days ago)
 - [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - [v0.3.0](https://github.com/aslafy-z/hauth/releases/tag/v0.3.0) (1 week ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.2.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.2.0) (1 week ago)
@@ -55,29 +55,29 @@ Recently committed to:
 
 ## Recent pull requests
 
-- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(logs): wait for a container that has not started](https://github.com/aslafy-z/lookout/pull/962) (22 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(music): list a held album&apos;s editions ahead of the dialog](https://github.com/DataHearth/streamline/pull/499) (5 minutes ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(activity): offer to replace a download that has not stalled](https://github.com/DataHearth/streamline/pull/498) (5 minutes ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(music): name the downloaded release when changing edition](https://github.com/DataHearth/streamline/pull/497) (11 minutes ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(music): open every held album on its own page](https://github.com/DataHearth/streamline/pull/496) (25 minutes ago)
+- [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(logs): wait for a container that has not started](https://github.com/aslafy-z/lookout/pull/962) (1 day ago)
 - [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) / [fix(helm): keep the image digest out of the version label](https://github.com/Streamline-HQ/streamline-player/pull/46) (1 day ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(helm): keep the image digest out of the version label](https://github.com/DataHearth/streamline/pull/495) (1 day ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(music): follow the edition the downloaded files are of](https://github.com/DataHearth/streamline/pull/493) (1 day ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(music): accept a track title written in another spelling](https://github.com/DataHearth/streamline/pull/492) (1 day ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(transcoding): keep the page from crashing when it opens](https://github.com/DataHearth/streamline/pull/488) (1 day ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(i18n): say in French that a held download needs approval](https://github.com/DataHearth/streamline/pull/487) (1 day ago)
-- [redf0x1/camofox-browser](https://github.com/redf0x1/camofox-browser) / [feat(click): accept viewport coordinates](https://github.com/redf0x1/camofox-browser/pull/47) (2 days ago)
-- [aslafy-z/docker-camoucat](https://github.com/aslafy-z/docker-camoucat) / [feat(image)!: move to the camofox-browser of redf0x1](https://github.com/aslafy-z/docker-camoucat/pull/5) (2 days ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [docs(agents): move the subsystem detail out of CLAUDE.md](https://github.com/DataHearth/streamline/pull/486) (2 days ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(transcoding): keep the page from crashing when it opens](https://github.com/DataHearth/streamline/pull/488) (2 days ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
 ## Recent stars
 
 - [orhun/ratspace](https://github.com/orhun/ratspace) - A programmable desktop accessible from anywhere 🐀🌌 (3 days ago)
-- [trentas/ptop](https://github.com/trentas/ptop) - Interactive TUI that uses eBPF to live-inspect any Linux process — CPU, syscalls, network, I/O, memory, threads, and file descriptors. (3 days ago)
+- [trentas/ptop](https://github.com/trentas/ptop) - Interactive TUI that uses eBPF to live-inspect any Linux process — CPU, syscalls, network, I/O, memory, threads, and file descriptors. (4 days ago)
 - [spinningfactory/kloak](https://github.com/spinningfactory/kloak) - Cloud native zero trust security for AI agents run environments (1 week ago)
 - [RafPe/pod-certificate-signer](https://github.com/RafPe/pod-certificate-signer) - Kubernetes operator for PodCertificateRequests (1 week ago)
 - [emberian/swarmholler](https://github.com/emberian/swarmholler) - Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI. (1 week ago)
 - [githubnext/projections](https://github.com/githubnext/projections) - Review code changes (without reviewing code) (1 week ago)
 - [jolabs40/TVSlim](https://github.com/jolabs40/TVSlim) - Debloat Android TV &amp; Google TV without root: disable ads, telemetry and bloatware from Windows, every change undoable. TCL, Philips, NVIDIA Shield, Xiaomi… Free and open source. (1 week ago)
-- [storytold/pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust (1 week ago)
+- [storytold/pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust (2 weeks ago)
 - [home-operations/kritika](https://github.com/home-operations/kritika) - Repository-aware AI pull request reviewer for GitHub, Forgejo, Gitea and GitLab (2 weeks ago)
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) - The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale &amp; LAN. (2 weeks ago)
 
