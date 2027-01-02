@@ -29,7 +29,7 @@ Linux lover, cloud native builder and open source maintainer from Toulouse, Fran
 
 Recently committed to:
 
-- [aslafy-z/docker-camoucat](https://github.com/aslafy-z/docker-camoucat) - camofox-browser with the latest Camoucat (Camoufox) and paste in its screen, rebuilt every day (2 days ago)
+- [aslafy-z/docker-camoucat](https://github.com/aslafy-z/docker-camoucat) - camofox-browser with the latest Camoucat (Camoufox) and paste in its screen, rebuilt every day (3 days ago)
 - [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - Run Claude Code, Codex and opencode on your own server and drive them from your phone. Sandboxed, one binary, no database. (1 week ago)
 - [aslafy-z/docker-camouwolf](https://github.com/aslafy-z/docker-camouwolf) - Camouwolf, a Chromium that looks like an ordinary device, driven over CDP, with an optional screen in a web page (1 week ago)
 - [netbirdio/kubernetes-operator](https://github.com/netbirdio/kubernetes-operator) - Kubernetes operator for Netbird (1 week ago)
@@ -44,27 +44,27 @@ Recently committed to:
 
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) - [edge](https://github.com/aslafy-z/lookout/releases/tag/edge) (1 day ago)
 - [kubernetes-sigs/kro](https://github.com/kubernetes-sigs/kro) - [v0.11.0](https://github.com/kubernetes-sigs/kro/releases/tag/v0.11.0) (2 days ago)
-- [aslafy-z/plein](https://github.com/aslafy-z/plein) - [release-2026-12-27](https://github.com/aslafy-z/plein/releases/tag/release-2026-12-27) (5 days ago)
+- [aslafy-z/plein](https://github.com/aslafy-z/plein) - [release-2026-12-27](https://github.com/aslafy-z/plein/releases/tag/release-2026-12-27) (6 days ago)
 - [aslafy-z/hauth](https://github.com/aslafy-z/hauth) - [v0.3.0](https://github.com/aslafy-z/hauth/releases/tag/v0.3.0) (1 week ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) - [chart-v3.2.0](https://github.com/DataHearth/streamline/releases/tag/chart-v3.2.0) (1 week ago)
 - [paimonsoror/telltaledns](https://github.com/paimonsoror/telltaledns) - [v0.12.0](https://github.com/paimonsoror/telltaledns/releases/tag/v0.12.0) (2 weeks ago)
 - [scaleway/packer-plugin-scaleway](https://github.com/scaleway/packer-plugin-scaleway) - [v1.6.0](https://github.com/scaleway/packer-plugin-scaleway/releases/tag/v1.6.0) (3 weeks ago)
-- [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (3 weeks ago)
+- [bndr/gojenkins](https://github.com/bndr/gojenkins) - [v1.3.0](https://github.com/bndr/gojenkins/releases/tag/v1.3.0) (4 weeks ago)
 - [aslafy-z/coreruleset-plugins-image](https://github.com/aslafy-z/coreruleset-plugins-image) - [2026.11.3](https://github.com/aslafy-z/coreruleset-plugins-image/releases/tag/2026.11.3) (1 month ago)
 - [namecheap/terraform-provider-jenkins](https://github.com/namecheap/terraform-provider-jenkins) - [v1.5.0](https://github.com/namecheap/terraform-provider-jenkins/releases/tag/v1.5.0) (1 month ago)
 
 ## Recent pull requests
 
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [build(images): pull linuxserver images from Docker Hub](https://github.com/DataHearth/streamline/pull/500) (4 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(music): list a held album&apos;s editions ahead of the dialog](https://github.com/DataHearth/streamline/pull/499) (5 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(activity): offer to replace a download that has not stalled](https://github.com/DataHearth/streamline/pull/498) (5 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(music): name the downloaded release when changing edition](https://github.com/DataHearth/streamline/pull/497) (5 hours ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(music): open every held album on its own page](https://github.com/DataHearth/streamline/pull/496) (5 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [build(images): pull linuxserver images from Docker Hub](https://github.com/DataHearth/streamline/pull/500) (13 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(music): list a held album&apos;s editions ahead of the dialog](https://github.com/DataHearth/streamline/pull/499) (13 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(activity): offer to replace a download that has not stalled](https://github.com/DataHearth/streamline/pull/498) (13 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(music): name the downloaded release when changing edition](https://github.com/DataHearth/streamline/pull/497) (13 hours ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(music): open every held album on its own page](https://github.com/DataHearth/streamline/pull/496) (14 hours ago)
 - [aslafy-z/lookout](https://github.com/aslafy-z/lookout) / [fix(logs): wait for a container that has not started](https://github.com/aslafy-z/lookout/pull/962) (1 day ago)
 - [Streamline-HQ/streamline-player](https://github.com/Streamline-HQ/streamline-player) / [fix(helm): keep the image digest out of the version label](https://github.com/Streamline-HQ/streamline-player/pull/46) (1 day ago)
 - [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(helm): keep the image digest out of the version label](https://github.com/DataHearth/streamline/pull/495) (1 day ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(music): follow the edition the downloaded files are of](https://github.com/DataHearth/streamline/pull/493) (1 day ago)
-- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(music): accept a track title written in another spelling](https://github.com/DataHearth/streamline/pull/492) (1 day ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [feat(music): follow the edition the downloaded files are of](https://github.com/DataHearth/streamline/pull/493) (2 days ago)
+- [DataHearth/streamline](https://github.com/DataHearth/streamline) / [fix(music): accept a track title written in another spelling](https://github.com/DataHearth/streamline/pull/492) (2 days ago)
 
 [View all pull requests →](https://github.com/search?q=is%3Apr+author%3Aaslafy-z+-user%3Aaslafy-z&type=pullrequests)
 
